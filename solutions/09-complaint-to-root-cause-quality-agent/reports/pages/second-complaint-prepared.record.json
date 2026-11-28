@@ -1,6 +1,6 @@
 {
  "record_of": "the page as built",
- "page_sha256": "db8395a33266e9fe4436010d84d5e978c0bcef904ab268e9eb110bdaf1e97e68",
+ "page_sha256": "2eb236400238d8d4ba7793813f54b40816c8fded35d2f51f355dbf22907840ce",
  "hash_covers": "the heading and sections 1 to 7, as text, UTF-8, everything before the record section",
  "case": "CASE-0241",
  "scenario": "second-complaint",

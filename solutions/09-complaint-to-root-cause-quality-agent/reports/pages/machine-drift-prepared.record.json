@@ -1,6 +1,6 @@
 {
  "record_of": "the page as built",
- "page_sha256": "0043d0d892721ae4ae9aa2a84bcf44d65b54319d381ca5b605fe30ec28c72d60",
+ "page_sha256": "74c22b31e51c334a3620a06458a430b9a96e2ab9a18cc439057467f27fcccabd",
  "hash_covers": "the heading and sections 1 to 7, as text, UTF-8, everything before the record section",
  "case": "CASE-0243",
  "scenario": "machine-drift",

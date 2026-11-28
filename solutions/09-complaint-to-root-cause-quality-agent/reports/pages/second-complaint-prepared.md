@@ -6,6 +6,18 @@ For the Head of Quality Assurance. Case CASE-0241: A second complaint arrives wh
 
 **The question:** Does the first scope still hold, and what changes for the lots already blocked?
 
+## At a glance
+
+Built by fixed code from the sections below; no agent wrote these lines.
+
+- **To decide:** which lots to contain for case CASE-0241. Decider: the Head of Quality Assurance.
+- **The investigator recommends** the middle option: 4 lots, EUR 41,118 to contain. The three options range from EUR 20,258 to EUR 41,478 (section 2).
+- **Outside the broadest option:** Lots outside the broadest option ('broad', 5 lots) are not priced. Its exposure is not zero; it is not known.
+- **The challenger, against the Traceability Investigator:** an alternative of 5 lots, EUR 41,478 to contain; it adds 1 and drops 0 lot(s) (section 5).
+- **What rests on a guess:** of the lot routes named on this page, 7 verified (section 3).
+- **Already blocked:** 3 hold(s), 1 waiting for your confirmation, the value of the stock held and the cost per day in section 4. Nothing releases by itself.
+- **Needs your signature:** the scope, 1 hold confirmation(s), 1 release proposal(s) (section 7). The record of this page is section 8.
+
 ## 1. The complaint
 
 **QC-2026-0241**, received 2026-11-24T09:10 from customer CU-H: product PC-125 (standard part), delivery DL-00226, lot FL-05-0060; tied to its lot by a recorded delivery: yes. Read from the ERP, not from the complaint.
@@ -126,7 +138,7 @@ Nothing below happens without you. No agent can do any of it.
 
 ## 8. The record
 
-- Page hash (SHA-256 of everything above this section): `db8395a33266e9fe4436010d84d5e978c0bcef904ab268e9eb110bdaf1e97e68`.
+- Page hash (SHA-256 of everything above this section): `2eb236400238d8d4ba7793813f54b40816c8fded35d2f51f355dbf22907840ce`.
 - Time: 2026-11-27T10:40, simulated: the scenario's clock, not the wall clock.
 - Model behind each agent: quality-traceability: scripted stand-in (no model); quality-challenger against investigator: scripted stand-in (no model).
 - Company briefing version: 2026-11-28.2. Ladder rungs in force: hold warehouse lot: Act with check; hold delivery lot: Propose; confirm or release hold: Watch; shipped lot action: Watch; external message: Watch.

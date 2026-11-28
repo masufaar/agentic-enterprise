@@ -6,6 +6,20 @@ For the Head of Quality Assurance. Case CASE-0242: Brittle seal rings from a sup
 
 **The question:** Which lots does this complaint reach, which links are recorded and which are a guess, and what does each scope cost?
 
+## At a glance
+
+Built by fixed code from the sections below; no agent wrote these lines.
+
+- **To decide:** which lots to contain for case CASE-0242. Decider: the Head of Quality Assurance.
+- **The investigator recommends** the middle option: 7 lots, EUR 91,146 to contain. The three options range from EUR 89,302 to EUR 91,338 (section 2).
+- **Outside the broadest option:** Lots outside the broadest option ('broad', 8 lots) are not priced. Its exposure is not zero; it is not known.
+- **The suite's own agent proposes** 5 lots, EUR 89,302 to contain, priced here by the same tool (section 2).
+- **The challenger, against the Traceability Investigator:** an alternative of 8 lots, EUR 91,338 to contain; it adds 1 and drops 0 lot(s) (section 5).
+- **The challenger, against the Hethwick Complaint Assistant:** an alternative of 7 lots, EUR 91,146 to contain; it adds 2 and drops 0 lot(s) (section 5).
+- **What rests on a guess:** of the lot routes named on this page, 5 verified, 2 inferred, 1 missing (section 3).
+- **Already blocked:** 2 hold(s), 2 waiting for your confirmation, the value of the stock held and the cost per day in section 4. Nothing releases by itself.
+- **Needs your signature:** the scope, 2 hold confirmation(s), 0 release proposal(s) (section 7). The record of this page is section 8.
+
 ## 1. The complaint
 
 **QC-2026-0242**, received 2026-11-25T14:20 from customer CU-E: product AH-340 (standard part), delivery DL-00233, lot FL-02-0061; tied to its lot by a recorded delivery: yes. Read from the ERP, not from the complaint.
@@ -148,7 +162,7 @@ Nothing below happens without you. No agent can do any of it.
 
 ## 8. The record
 
-- Page hash (SHA-256 of everything above this section): `7aa25c739a3bc5280d8257a700bc648a3b2816e570f5c4e42e89fb184ee8de07`.
+- Page hash (SHA-256 of everything above this section): `6d2b5276e94826687ecca55593813a68a3a5795d56c9d8da3ef5a5d28f47e4c9`.
 - Time: 2026-11-27T09:00, simulated: the scenario's clock, not the wall clock.
 - Model behind each agent: quality-traceability: scripted stand-in (no model); quality-challenger against investigator: scripted stand-in (no model); quality-challenger against suite: scripted stand-in (no model).
 - Company briefing version: 2026-11-28.2. Ladder rungs in force: hold warehouse lot: Act with check; hold delivery lot: Propose; confirm or release hold: Watch; shipped lot action: Watch; external message: Watch.

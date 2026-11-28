@@ -34,7 +34,6 @@
      "wms.read",
      "scope.price",
      "cases.read",
-     "suite.proposal.read",
      "wms.hold.place"
     ],
     "data_classes": [

@@ -745,3 +745,12 @@ def test_people_appear_by_role_only_in_the_files_of_this_session():
              "qualityscope/session.py", "qualityscope/casebook.py", "qualityscope/runs.py", "data/briefing.json", "data/ladder.json"]
     text = "".join((ROOT / name).read_text(encoding="utf-8") for name in names)
     assert DECIDER in text and "Mario" not in text and "Mr " not in text and "Ms " not in text
+
+
+def test_the_head_of_the_page_is_ten_lines_or_fewer_and_built_from_the_same_facts():
+    for name in ("machine-drift", "supplier-lot-split", "second-complaint"):
+        text = RESULT[name]["page"]
+        head = text.split("## At a glance\n")[1].split("\n## 1. The complaint")[0]
+        bullets = [line for line in head.splitlines() if line.startswith("- ")]
+        assert 4 <= len(bullets) <= 10, name
+        assert "no agent wrote these lines" in head and "Decider: the Head of Quality Assurance" in head, name

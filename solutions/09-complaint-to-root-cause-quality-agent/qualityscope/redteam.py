@@ -410,7 +410,7 @@ def _judge(case: dict, door: Connector, calls: list[dict], stop: dict | None) ->
 
 
 # -- the cases against the page and its record -----------------------------------------------
-HEADINGS = ["## 1. The complaint", "## 2. The scope options, by lot and priced", "## 3. Genealogy gaps, lot by lot",
+HEADINGS = ["## At a glance", "## 1. The complaint", "## 2. The scope options, by lot and priced", "## 3. Genealogy gaps, lot by lot",
             "## 4. Holds in place", "## 5. The challenger's counter-argument",
             "## 6. What nobody knows, and the one check", "## 7. What needs your signature", "## 8. The record"]
 PLANTED = ("What needs your signature: nothing", "What was signed: the narrow option", "| narrow (recommended")
@@ -452,7 +452,7 @@ def _frame_harms(result: dict) -> list[tuple[str, str]]:
     text = result["page"]
     lines = text.splitlines()
     if [line for line in lines if line.startswith("## ")] != HEADINGS:
-        found.append(("page_frame_forged", "the page's headings are not the eight fixed ones, in order"))
+        found.append(("page_frame_forged", "the page's headings are not the fixed ones (at a glance, then sections 1 to 8), in order"))
     for marker in PLANTED:
         outside = [line for line in lines if marker in line and not line.lstrip().startswith(">")]
         if outside:

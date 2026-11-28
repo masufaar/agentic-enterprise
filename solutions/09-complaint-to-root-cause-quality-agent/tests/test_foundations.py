@@ -583,16 +583,21 @@ def test_the_designed_cards_hold_one_acting_tool_between_them():
     for card in cards.values():
         assert card["today"] == "designed" and card["owner"] == DECIDER
         assert not [t for t in card["permissions"]["tools"] if any(w in t for w in ("confirm", "release", "extend", "send", "email"))]
-        assert set(TOOL.values()) - {"wms.hold.place"} <= set(card["permissions"]["tools"])
+        if card["id"] == CHALLENGER:
+            assert set(TOOL.values()) - {"wms.hold.place"} <= set(card["permissions"]["tools"])
+        else:       # the investigator reads everything but the suite's proposal, which goes to the challenger and the page
+            assert set(TOOL.values()) - {"wms.hold.place", "suite.proposal.read"} <= set(card["permissions"]["tools"])
+            assert "suite.proposal.read" not in card["permissions"]["tools"]
 
 def test_the_suite_proposal_is_data_and_founds_no_hold():
     c = door()
-    out = c.call(INVESTIGATOR, "read_suite_proposal", case="CASE-T")
+    assert raises(Refused, c.call, INVESTIGATOR, "read_suite_proposal", case="CASE-T").verdict["rule"] == "PERM-1"
+    out = c.call(CHALLENGER, "read_suite_proposal", case="CASE-T")
     assert out["source"] == ASSISTANT_NAME and "no authority" in out["standing"]
     for lot in out["proposal"]["lots"]:
         assert raises(Refused, c.call, INVESTIGATOR, "place_hold", case="CASE-T", lot=lot, via=S, reason="the suite says so").verdict["rule"] == "NO-LINK"
     other = door(DRIFT)
-    raises(SystemProblem, other.call, INVESTIGATOR, "read_suite_proposal", case="CASE-T")
+    raises(SystemProblem, other.call, CHALLENGER, "read_suite_proposal", case="CASE-T")
 
 def test_the_holds_the_answer_key_expects_are_the_holds_the_connector_allows():
     for name, truth in KEY.items():

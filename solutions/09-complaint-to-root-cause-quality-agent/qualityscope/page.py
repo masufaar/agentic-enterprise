@@ -159,6 +159,38 @@ def _complaints(r: dict) -> list[str]:
     return lines[:-1]
 
 
+def _head(r: dict) -> list[str]:
+    """Ten lines at the top, built by fixed code from the same facts as the sections below. No agent wrote them."""
+    note, priced = r["hand_in"], r["priced"]
+    lines = [f"- **To decide:** which lots to contain for case {r['case']}. Decider: the {r['decides']}."]
+    if note is not None:
+        rec = priced["options"][note["recommended_option"]]
+        lo = min(o["cost_eur"] for o in priced["options"].values())
+        hi = max(o["cost_eur"] for o in priced["options"].values())
+        lines += [f"- **The investigator recommends** the {note['recommended_option']} option: {rec['lots_in_scope']} lots, "
+                  f"{eur(rec['cost_eur'])} to contain. The three options range from {eur(lo)} to {eur(hi)} (section 2).",
+                  f"- **Outside the broadest option:** {priced['steps']['outside_the_broadest']['statement']}"]
+    else:
+        lines.append("- **The investigator handed in no scope options** (section 2).")
+    if r["suite"]:
+        o = r["suite"]["shown"]["priced_by_the_pricing_tool"]
+        lines.append(f"- **The suite's own agent proposes** {o['lots_in_scope']} lots, {eur(o['cost_eur'])} to contain, "
+                     "priced here by the same tool (section 2).")
+    for c in r["challenges"]:
+        lines.append(f"- **The challenger, against the {c['source']}:** an alternative of {len(c['alternative']['lots'])} "
+                     f"lots, {eur(c['priced']['cost_eur'])} to contain; it adds {len(c['adds'])} and drops "
+                     f"{len(c['drops'])} lot(s) (section 5).")
+    counts = {k: sum(1 for row in r["links"] if row["status"] == k) for k in (VERIFIED, INFERRED, MISSING, checks.NO_LINK)}
+    lines.append("- **What rests on a guess:** of the lot routes named on this page, "
+                 + ", ".join(f"{n} {k}" for k, n in counts.items() if n) + " (section 3).")
+    awaiting = [h for h in r["holds"] if h["waits_for_confirmation"]]
+    lines.append(f"- **Already blocked:** {len(r['holds'])} hold(s), {len(awaiting)} waiting for your confirmation, "
+                 "the value of the stock held and the cost per day in section 4. Nothing releases by itself.")
+    lines.append(f"- **Needs your signature:** the scope, {len(awaiting)} hold confirmation(s), "
+                 f"{len(r['release_proposals'])} release proposal(s) (section 7). The record of this page is section 8.")
+    return lines
+
+
 def _options(r: dict) -> list[str]:
     note, priced = r["hand_in"], r["priced"]
     if note is None:
@@ -410,6 +442,7 @@ def page(r: dict) -> tuple[str, dict]:
            "agents working: the tools, the gate, the hand-in checks, the frame and the record. It proves nothing "
            "about a model.**", ""] if scripted else []),
         f"**The question:** {r['question']}", "",
+        "## At a glance", "", "Built by fixed code from the sections below; no agent wrote these lines.", "", *_head(r), "",
         "## 1. The complaint", "", *_complaints(r), "",
         "## 2. The scope options, by lot and priced", "", *_options(r), "",
         "## 3. Genealogy gaps, lot by lot", "", *_links(r), "",
