@@ -61,7 +61,8 @@ def task(case_id: str, against: str, complaints: list[str], now: str) -> str:
              else f"the proposal of the quality suite's own agent ({ASSISTANT_NAME})")
     return (f"Case {case_id}, complaint(s) {', '.join(complaints)}. It is now {now}. Challenge {whose}. Read it with "
             "read_proposal, check it against the systems, and hand in your counter-argument, one priced alternative "
-            "scope and the single check that would settle it.")
+            "scope and the single check that would settle it. Walk the genealogy of every lot before you name it in your "
+            "alternative: a lot you have not walked in this case is handed back.")
 
 
 class Bench:

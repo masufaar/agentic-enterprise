@@ -351,8 +351,8 @@ def main(argv: list[str]) -> int:
         return 1 if problems else 0
     elif command == "test":
         sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tests"))
-        import run
-        return run.main()
+        import run as test_runner      # not named "run": that would hide the function run() above inside main()
+        return test_runner.main()
     else:
         print(__doc__)
         return 1

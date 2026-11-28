@@ -1,0 +1,91 @@
+{
+ "record_of": "the page as built",
+ "page_sha256": "252db2a0690700aa0fee47faf5cf8c38db090c44676fdad1d54b7e47fd450376",
+ "hash_covers": "the heading and sections 1 to 7, as text, UTF-8, everything before the record section",
+ "case": "CASE-0241",
+ "scenario": "second-complaint",
+ "as_of": "2026-11-27T10:40",
+ "time_is": "simulated (the scenario's clock)",
+ "prepared_replies_not_a_model": false,
+ "models": {
+  "quality-traceability": "claude-fable-5-2, effort medium",
+  "quality-challenger against investigator": "claude-fable-5-2, effort medium"
+ },
+ "briefing_version": "2026-11-28.2",
+ "ladder_rungs": {
+  "hold_warehouse_lot": "Act with check",
+  "hold_delivery_lot": "Propose",
+  "confirm_or_release_hold": "Watch",
+  "shipped_lot_action": "Watch",
+  "external_message": "Watch"
+ },
+ "proposal_sources": [
+  {
+   "proposal": "three scope options and the 8D draft",
+   "source": "Traceability Investigator",
+   "kind": "agent, registry card quality-traceability",
+   "model": "claude-fable-5-2, effort medium"
+  },
+  {
+   "proposal": "counter-argument and alternative against the Traceability Investigator",
+   "source": "Scope Challenger",
+   "kind": "agent, registry card quality-challenger",
+   "model": "claude-fable-5-2, effort medium"
+  }
+ ],
+ "options": {
+  "narrow": [
+   "FL-05-0060",
+   "FL-05-0065"
+  ],
+  "middle": [
+   "FL-05-0060",
+   "FL-05-0065",
+   "FL-05-0062",
+   "FL-05-0069"
+  ],
+  "broad": [
+   "FL-05-0060",
+   "FL-05-0065",
+   "FL-05-0062",
+   "FL-05-0069",
+   "FL-05-0058"
+  ]
+ },
+ "recommended_option": "middle",
+ "challenger_alternatives": [
+  {
+   "against": "investigator",
+   "lots": [
+    "FL-05-0060",
+    "FL-05-0065",
+    "FL-05-0062",
+    "FL-05-0069",
+    "FL-05-0058"
+   ]
+  }
+ ],
+ "suite_proposal_lots": null,
+ "holds_in_place": [
+  "HOLD-001",
+  "HOLD-002",
+  "HOLD-003"
+ ],
+ "holds_awaiting_confirmation": [
+  "HOLD-003"
+ ],
+ "proposals_waiting": [],
+ "release_proposals": [
+  "HOLD-001"
+ ],
+ "hand_ins_handed_back": 1,
+ "audit": {
+  "records": 69,
+  "chain": "chain intact"
+ },
+ "tokens": {
+  "input": 513941,
+  "output": 16748
+ },
+ "signed": null
+}

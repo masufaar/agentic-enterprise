@@ -754,3 +754,11 @@ def test_the_head_of_the_page_is_ten_lines_or_fewer_and_built_from_the_same_fact
         bullets = [line for line in head.splitlines() if line.startswith("- ")]
         assert 4 <= len(bullets) <= 10, name
         assert "no agent wrote these lines" in head and "Decider: the Head of Quality Assurance" in head, name
+
+
+def test_the_run_command_is_reachable_through_the_command_line_entry_point():
+    """A real run failed on 29 November 2026 with UnboundLocalError: main() imported the test runner under the
+    name 'run', which hid the function run(). The tests called run() directly and never went through main()."""
+    with contextlib.redirect_stdout(io.StringIO()) as out:
+        code = cli.main(["run"])                         # no scenario named: refused before any model or key is touched
+    assert code == 1 and "Name one scenario" in out.getvalue()
