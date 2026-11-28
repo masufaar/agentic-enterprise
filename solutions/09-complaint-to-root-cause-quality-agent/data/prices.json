@@ -1,0 +1,24 @@
+{
+ "_note": "The rates of the scope pricing tool. Every rate is an assumption for the fictional company Halden Industrial; a company replaces them with its own. The tool multiplies quantities from the warehouse and the ERP by these rates. It applies no probability to anything.",
+ "currency": "EUR",
+ "sorting_eur_per_unit": {
+  "_note": "Assumption. Sorting or re-inspecting one unit, by where the unit is.",
+  "warehouse": 1.20,
+  "in_transit": 2.00,
+  "at_customer": 4.50
+ },
+ "replacement": {
+  "_note": "Assumption. Every unit that has left the warehouse (in transit or at the customer) is priced as replaced at standard cost. This is the full amount, not an expected value.",
+  "share_of_shipped_units": 1.0
+ },
+ "freight_eur_per_leg": 900,
+ "freight_legs_per_shipment": 2,
+ "_freight_note": "Assumption. One return leg and one replacement leg for each shipment that has left the warehouse.",
+ "late_delivery_penalty_share": 0.05,
+ "_late_delivery_note": "Assumption. A hold on a lot allocated to a planned delivery stops that delivery; the penalty is this share of the delivery's sales value. The sales value itself is shown as 'at stake', not added to the cost.",
+ "hold_cost_share_per_day": 0.0006,
+ "_hold_cost_note": "Assumption. Cost of one day on hold as a share of the stock value held (about 22% a year).",
+ "exposure": {
+  "_note": "Assumption. A lot an option leaves out is priced as if it had to be contained later, after all of it has shipped: every unit sorted at the customer and replaced, with freight for at least one shipment. No probability that this happens is given."
+ }
+}

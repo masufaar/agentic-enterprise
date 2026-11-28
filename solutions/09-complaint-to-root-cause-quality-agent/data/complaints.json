@@ -1,0 +1,7053 @@
+{
+ "as_of": "2026-11-27T06:00",
+ "_note": "240 closed complaints of history (about ten months for three plants at the company's assumed 1,200 complaints a year) and three open ones, one per scenario. 'image_classification' is an empty slot: the vision agent is designed, not built, and no agent reads it.",
+ "complaints": [
+  {
+   "id": "QC-2026-0001",
+   "received": "2026-02-11T14:26",
+   "customer": "CU-G",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-02-A5846",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-23",
+   "root_cause_category": "machine",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0002",
+   "received": "2026-02-13T14:13",
+   "customer": "CU-C",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-05-A3203",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-02-27",
+   "root_cause_category": "supplier material",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0003",
+   "received": "2026-02-13T14:14",
+   "customer": "CU-C",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-05-A9024",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-02-22",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0004",
+   "received": "2026-02-15T11:17",
+   "customer": "CU-G",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-02-A1239",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-17",
+   "root_cause_category": "machine",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0005",
+   "received": "2026-02-16T16:12",
+   "customer": "CU-D",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-09-A4715",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-04",
+   "root_cause_category": "machine",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0006",
+   "received": "2026-02-17T12:30",
+   "customer": "CU-D",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-05-A8322",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Oil weeping at the seal after first run.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-08",
+   "root_cause_category": "handling",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0007",
+   "received": "2026-02-19T12:13",
+   "customer": "CU-B",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A4721",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-18",
+   "root_cause_category": "not determined",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0008",
+   "received": "2026-02-20T17:06",
+   "customer": "CU-E",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-05-A6116",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Fastening came loose in service after a few hours.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-02",
+   "root_cause_category": "supplier material",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0009",
+   "received": "2026-02-21T09:43",
+   "customer": "CU-C",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-02-A4759",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Oil weeping at the seal after first run.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-30",
+   "root_cause_category": "machine",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0010",
+   "received": "2026-02-21T14:45",
+   "customer": "CU-B",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-05-A4364",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-09",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0011",
+   "received": "2026-02-23T10:11",
+   "customer": "CU-D",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A2619",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-22",
+   "root_cause_category": "machine",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0012",
+   "received": "2026-02-23T15:22",
+   "customer": "CU-F",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-05-A6423",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-16",
+   "root_cause_category": "no fault found",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0013",
+   "received": "2026-02-24T14:15",
+   "customer": "CU-B",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-09-A1702",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-13",
+   "root_cause_category": "supplier material",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0014",
+   "received": "2026-02-25T10:44",
+   "customer": "CU-E",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-02-A2831",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-24",
+   "root_cause_category": "machine",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0015",
+   "received": "2026-02-28T09:40",
+   "customer": "CU-C",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A1630",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Fastening came loose in service after a few hours.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-08",
+   "root_cause_category": "machine",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0016",
+   "received": "2026-03-01T11:25",
+   "customer": "CU-G",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-09-A6858",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bearing noise on the test bench.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-21",
+   "root_cause_category": "handling",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0017",
+   "received": "2026-03-01T17:00",
+   "customer": "CU-G",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-02-A7651",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-26",
+   "root_cause_category": "machine",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0018",
+   "received": "2026-03-03T13:35",
+   "customer": "CU-C",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-02-A5166",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-09",
+   "root_cause_category": "handling",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0019",
+   "received": "2026-03-05T09:35",
+   "customer": "CU-A",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-02-A2930",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-17",
+   "root_cause_category": "no fault found",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0020",
+   "received": "2026-03-06T17:07",
+   "customer": "CU-H",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-09-A1766",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-19",
+   "root_cause_category": "not determined",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0021",
+   "received": "2026-03-08T14:02",
+   "customer": "CU-G",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-09-A1701",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-28",
+   "root_cause_category": "supplier material",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0022",
+   "received": "2026-03-09T11:13",
+   "customer": "CU-A",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-02-A9612",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-12",
+   "root_cause_category": "handling",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0023",
+   "received": "2026-03-11T14:54",
+   "customer": "CU-A",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-05-A8376",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-25",
+   "root_cause_category": "no fault found",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0024",
+   "received": "2026-03-11T16:27",
+   "customer": "CU-G",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-02-A7692",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-19",
+   "root_cause_category": "machine",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0025",
+   "received": "2026-03-13T09:53",
+   "customer": "CU-D",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-09-A9605",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Leak at the housing seal during the pressure test at our plant.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-14",
+   "root_cause_category": "supplier material",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0026",
+   "received": "2026-03-17T17:37",
+   "customer": "CU-D",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-05-A6306",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-24",
+   "root_cause_category": "supplier material",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0027",
+   "received": "2026-03-18T12:09",
+   "customer": "CU-E",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-09-A4052",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Scratches on the sealing face.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-16",
+   "root_cause_category": "no fault found",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0028",
+   "received": "2026-03-19T10:38",
+   "customer": "CU-F",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-05-A9378",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Dents on the housing, probably from handling.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-20",
+   "root_cause_category": "machine",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0029",
+   "received": "2026-03-20T10:26",
+   "customer": "CU-C",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-09-A8238",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-30",
+   "root_cause_category": "handling",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0030",
+   "received": "2026-03-20T11:41",
+   "customer": "CU-G",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-05-A6064",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-03-30",
+   "root_cause_category": "no fault found",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0031",
+   "received": "2026-03-20T16:18",
+   "customer": "CU-D",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-02-A8610",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-18",
+   "root_cause_category": "machine",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0032",
+   "received": "2026-03-22T15:01",
+   "customer": "CU-A",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-02-A7004",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Oil weeping at the seal after first run.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-13",
+   "root_cause_category": "supplier material",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0033",
+   "received": "2026-03-23T08:53",
+   "customer": "CU-G",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-05-A3537",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-06",
+   "root_cause_category": "handling",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0034",
+   "received": "2026-03-24T14:14",
+   "customer": "CU-C",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-05-A4624",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-08",
+   "root_cause_category": "machine",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0035",
+   "received": "2026-03-24T15:29",
+   "customer": "CU-B",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-02-A2175",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-06",
+   "root_cause_category": "handling",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0036",
+   "received": "2026-03-27T13:14",
+   "customer": "CU-G",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-09-A8560",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-20",
+   "root_cause_category": "no fault found",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0037",
+   "received": "2026-03-29T08:13",
+   "customer": "CU-H",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-05-A8440",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-17",
+   "root_cause_category": "machine",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0038",
+   "received": "2026-03-29T09:53",
+   "customer": "CU-F",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-09-A5171",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-22",
+   "root_cause_category": "no fault found",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0039",
+   "received": "2026-03-30T15:02",
+   "customer": "CU-G",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-02-A5276",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Dents on the housing, probably from handling.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-19",
+   "root_cause_category": "no fault found",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0040",
+   "received": "2026-03-31T08:43",
+   "customer": "CU-H",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-02-A2494",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-10",
+   "root_cause_category": "machine",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0041",
+   "received": "2026-03-31T15:48",
+   "customer": "CU-G",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-09-A8402",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-23",
+   "root_cause_category": "handling",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0042",
+   "received": "2026-04-01T13:02",
+   "customer": "CU-F",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-05-A1402",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-24",
+   "root_cause_category": "handling",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0043",
+   "received": "2026-04-01T13:29",
+   "customer": "CU-G",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-05-A5386",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Scratches on the sealing face.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-25",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0044",
+   "received": "2026-04-01T13:52",
+   "customer": "CU-C",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-05-A9460",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-16",
+   "root_cause_category": "supplier material",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0045",
+   "received": "2026-04-03T12:54",
+   "customer": "CU-A",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-05-A8083",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-13",
+   "root_cause_category": "handling",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0046",
+   "received": "2026-04-04T08:43",
+   "customer": "CU-B",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-02-A4583",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Fastening came loose in service after a few hours.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-21",
+   "root_cause_category": "machine",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0047",
+   "received": "2026-04-06T11:59",
+   "customer": "CU-D",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A9548",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Scratches on the sealing face.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-12",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0048",
+   "received": "2026-04-06T15:19",
+   "customer": "CU-B",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A3488",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-01",
+   "root_cause_category": "handling",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0049",
+   "received": "2026-04-07T10:00",
+   "customer": "CU-F",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-02-A4063",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Dents on the housing, probably from handling.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-23",
+   "root_cause_category": "no fault found",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0050",
+   "received": "2026-04-07T11:00",
+   "customer": "CU-D",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-02-A1330",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-22",
+   "root_cause_category": "not determined",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0051",
+   "received": "2026-04-08T11:54",
+   "customer": "CU-H",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-05-A9644",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bearing noise on the test bench.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-27",
+   "root_cause_category": "machine",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0052",
+   "received": "2026-04-08T16:25",
+   "customer": "CU-B",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-09-A3614",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-20",
+   "root_cause_category": "machine",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0053",
+   "received": "2026-04-10T14:29",
+   "customer": "CU-D",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-02-A6508",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Leak at the housing seal during the pressure test at our plant.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-27",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0054",
+   "received": "2026-04-10T14:49",
+   "customer": "CU-G",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-09-A7474",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Leak at the housing seal during the pressure test at our plant.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-07",
+   "root_cause_category": "machine",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0055",
+   "received": "2026-04-10T15:31",
+   "customer": "CU-C",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-02-A4815",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-17",
+   "root_cause_category": "no fault found",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0056",
+   "received": "2026-04-15T15:30",
+   "customer": "CU-C",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-09-A3552",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bearing noise on the test bench.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-19",
+   "root_cause_category": "no fault found",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0057",
+   "received": "2026-04-15T15:52",
+   "customer": "CU-A",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-02-A5152",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-25",
+   "root_cause_category": "handling",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0058",
+   "received": "2026-04-17T15:05",
+   "customer": "CU-D",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-02-A8361",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Fastening came loose in service after a few hours.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-25",
+   "root_cause_category": "not determined",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0059",
+   "received": "2026-04-18T09:45",
+   "customer": "CU-C",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-05-A9183",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Dents on the housing, probably from handling.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-13",
+   "root_cause_category": "handling",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0060",
+   "received": "2026-04-19T09:22",
+   "customer": "CU-A",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-02-A6028",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Leak at the housing seal during the pressure test at our plant.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-15",
+   "root_cause_category": "supplier material",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0061",
+   "received": "2026-04-19T16:19",
+   "customer": "CU-C",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-05-A5944",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-04-29",
+   "root_cause_category": "machine",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0062",
+   "received": "2026-04-20T08:00",
+   "customer": "CU-D",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-09-A6692",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-14",
+   "root_cause_category": "handling",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0063",
+   "received": "2026-04-25T16:45",
+   "customer": "CU-E",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-05-A1362",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Leak at the housing seal during the pressure test at our plant.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-19",
+   "root_cause_category": "supplier material",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0064",
+   "received": "2026-04-25T17:46",
+   "customer": "CU-H",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-09-A1588",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-29",
+   "root_cause_category": "no fault found",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0065",
+   "received": "2026-04-26T10:27",
+   "customer": "CU-G",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-09-A8480",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-18",
+   "root_cause_category": "no fault found",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0066",
+   "received": "2026-04-28T10:24",
+   "customer": "CU-F",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A3959",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Dents on the housing, probably from handling.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-27",
+   "root_cause_category": "machine",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0067",
+   "received": "2026-04-29T08:40",
+   "customer": "CU-C",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-02-A9100",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-08",
+   "root_cause_category": "machine",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0068",
+   "received": "2026-04-29T17:56",
+   "customer": "CU-C",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-05-A3003",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-11",
+   "root_cause_category": "supplier material",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0069",
+   "received": "2026-05-01T12:45",
+   "customer": "CU-F",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-05-A1060",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-23",
+   "root_cause_category": "machine",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0070",
+   "received": "2026-05-02T12:34",
+   "customer": "CU-H",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-02-A9051",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-09",
+   "root_cause_category": "handling",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0071",
+   "received": "2026-05-04T10:08",
+   "customer": "CU-A",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A6432",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-01",
+   "root_cause_category": "supplier material",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0072",
+   "received": "2026-05-04T13:02",
+   "customer": "CU-F",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-09-A1098",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-12",
+   "root_cause_category": "no fault found",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0073",
+   "received": "2026-05-06T11:37",
+   "customer": "CU-F",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-05-A5589",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-20",
+   "root_cause_category": "no fault found",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0074",
+   "received": "2026-05-08T15:44",
+   "customer": "CU-C",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A4198",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-07",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0075",
+   "received": "2026-05-09T14:51",
+   "customer": "CU-A",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-05-A4397",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-16",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0076",
+   "received": "2026-05-10T08:19",
+   "customer": "CU-F",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-05-A2014",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-13",
+   "root_cause_category": "supplier material",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0077",
+   "received": "2026-05-10T10:20",
+   "customer": "CU-C",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-02-A4224",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-25",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0078",
+   "received": "2026-05-11T16:35",
+   "customer": "CU-D",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A6358",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-18",
+   "root_cause_category": "supplier material",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0079",
+   "received": "2026-05-12T17:57",
+   "customer": "CU-D",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-05-A2094",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-11",
+   "root_cause_category": "supplier material",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0080",
+   "received": "2026-05-13T12:49",
+   "customer": "CU-G",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-02-A9296",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-12",
+   "root_cause_category": "handling",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0081",
+   "received": "2026-05-14T10:20",
+   "customer": "CU-G",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-05-A7599",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Leak at the housing seal during the pressure test at our plant.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-26",
+   "root_cause_category": "machine",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0082",
+   "received": "2026-05-14T10:22",
+   "customer": "CU-G",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-09-A4312",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bearing noise on the test bench.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-09",
+   "root_cause_category": "supplier material",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0083",
+   "received": "2026-05-14T11:16",
+   "customer": "CU-G",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-05-A8478",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-19",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0084",
+   "received": "2026-05-14T14:14",
+   "customer": "CU-D",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-05-A3166",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-28",
+   "root_cause_category": "machine",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0085",
+   "received": "2026-05-15T11:06",
+   "customer": "CU-G",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-05-A5634",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-07",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0086",
+   "received": "2026-05-16T11:47",
+   "customer": "CU-G",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-05-A3370",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-02",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0087",
+   "received": "2026-05-16T16:49",
+   "customer": "CU-G",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-02-A9082",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-23",
+   "root_cause_category": "no fault found",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0088",
+   "received": "2026-05-19T09:43",
+   "customer": "CU-A",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-02-A5347",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bearing noise on the test bench.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-05-31",
+   "root_cause_category": "supplier material",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0089",
+   "received": "2026-05-19T12:49",
+   "customer": "CU-H",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-02-A7062",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-22",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0090",
+   "received": "2026-05-29T08:44",
+   "customer": "CU-A",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-02-A9730",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-04",
+   "root_cause_category": "no fault found",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0091",
+   "received": "2026-05-30T14:32",
+   "customer": "CU-D",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-02-A2295",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Scratches on the sealing face.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-23",
+   "root_cause_category": "no fault found",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0092",
+   "received": "2026-05-31T11:03",
+   "customer": "CU-B",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-05-A7932",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-14",
+   "root_cause_category": "machine",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0093",
+   "received": "2026-06-01T11:34",
+   "customer": "CU-H",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-05-A2378",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Fastening came loose in service after a few hours.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-27",
+   "root_cause_category": "supplier material",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0094",
+   "received": "2026-06-01T12:09",
+   "customer": "CU-C",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-05-A2044",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bearing noise on the test bench.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-11",
+   "root_cause_category": "no fault found",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0095",
+   "received": "2026-06-01T15:02",
+   "customer": "CU-E",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-02-A3026",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Fastening came loose in service after a few hours.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-09",
+   "root_cause_category": "handling",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0096",
+   "received": "2026-06-02T10:50",
+   "customer": "CU-G",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-02-A8952",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-27",
+   "root_cause_category": "handling",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0097",
+   "received": "2026-06-07T08:22",
+   "customer": "CU-C",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-02-A4077",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-06",
+   "root_cause_category": "handling",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0098",
+   "received": "2026-06-07T09:30",
+   "customer": "CU-H",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-05-A4235",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-27",
+   "root_cause_category": "no fault found",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0099",
+   "received": "2026-06-12T12:40",
+   "customer": "CU-D",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-09-A6760",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Leak at the housing seal during the pressure test at our plant.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-13",
+   "root_cause_category": "machine",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0100",
+   "received": "2026-06-13T10:44",
+   "customer": "CU-H",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-05-A4884",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-22",
+   "root_cause_category": "no fault found",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0101",
+   "received": "2026-06-13T17:02",
+   "customer": "CU-G",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-09-A6445",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bearing noise on the test bench.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-10",
+   "root_cause_category": "no fault found",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0102",
+   "received": "2026-06-14T09:24",
+   "customer": "CU-H",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-05-A1066",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-05",
+   "root_cause_category": "no fault found",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0103",
+   "received": "2026-06-14T12:38",
+   "customer": "CU-C",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-02-A9917",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-03",
+   "root_cause_category": "not determined",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0104",
+   "received": "2026-06-14T15:01",
+   "customer": "CU-G",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-02-A7525",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Scratches on the sealing face.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-24",
+   "root_cause_category": "no fault found",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0105",
+   "received": "2026-06-15T14:13",
+   "customer": "CU-G",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-02-A6174",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Oil weeping at the seal after first run.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-23",
+   "root_cause_category": "machine",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0106",
+   "received": "2026-06-15T17:01",
+   "customer": "CU-H",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-05-A7252",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Leak at the housing seal during the pressure test at our plant.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-18",
+   "root_cause_category": "supplier material",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0107",
+   "received": "2026-06-16T14:27",
+   "customer": "CU-F",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-02-A4524",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-16",
+   "root_cause_category": "machine",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0108",
+   "received": "2026-06-16T15:28",
+   "customer": "CU-A",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-09-A8697",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-02",
+   "root_cause_category": "machine",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0109",
+   "received": "2026-06-17T13:31",
+   "customer": "CU-A",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A3401",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Oil weeping at the seal after first run.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-14",
+   "root_cause_category": "machine",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0110",
+   "received": "2026-06-18T13:02",
+   "customer": "CU-D",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-02-A4752",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-26",
+   "root_cause_category": "no fault found",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0111",
+   "received": "2026-06-19T13:41",
+   "customer": "CU-F",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-05-A6739",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Scratches on the sealing face.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-15",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0112",
+   "received": "2026-06-19T17:24",
+   "customer": "CU-G",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-05-A1964",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Leak at the housing seal during the pressure test at our plant.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-06-28",
+   "root_cause_category": "machine",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0113",
+   "received": "2026-06-22T09:35",
+   "customer": "CU-H",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-05-A9626",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-20",
+   "root_cause_category": "machine",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0114",
+   "received": "2026-06-22T15:12",
+   "customer": "CU-G",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-09-A7079",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-06",
+   "root_cause_category": "not determined",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0115",
+   "received": "2026-06-23T11:45",
+   "customer": "CU-B",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-09-A2136",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-01",
+   "root_cause_category": "no fault found",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0116",
+   "received": "2026-06-23T14:37",
+   "customer": "CU-G",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-09-A5037",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-10",
+   "root_cause_category": "machine",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0117",
+   "received": "2026-06-23T14:49",
+   "customer": "CU-F",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-05-A4461",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-11",
+   "root_cause_category": "machine",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0118",
+   "received": "2026-06-25T11:09",
+   "customer": "CU-C",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-09-A1368",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-02",
+   "root_cause_category": "supplier material",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0119",
+   "received": "2026-06-25T12:49",
+   "customer": "CU-F",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-02-A3622",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Leak at the housing seal during the pressure test at our plant.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-13",
+   "root_cause_category": "machine",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0120",
+   "received": "2026-06-25T17:20",
+   "customer": "CU-E",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-02-A3678",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Scratches on the sealing face.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-12",
+   "root_cause_category": "supplier material",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0121",
+   "received": "2026-06-28T15:20",
+   "customer": "CU-G",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-02-A3540",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-05",
+   "root_cause_category": "no fault found",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0122",
+   "received": "2026-07-01T16:26",
+   "customer": "CU-F",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-05-A1876",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-08",
+   "root_cause_category": "no fault found",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0123",
+   "received": "2026-07-02T12:22",
+   "customer": "CU-H",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-05-A8478",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Scratches on the sealing face.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-05",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0124",
+   "received": "2026-07-02T12:37",
+   "customer": "CU-G",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A1989",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-31",
+   "root_cause_category": "machine",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0125",
+   "received": "2026-07-03T14:04",
+   "customer": "CU-C",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-05-A1549",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bearing noise on the test bench.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-25",
+   "root_cause_category": "handling",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0126",
+   "received": "2026-07-03T17:21",
+   "customer": "CU-D",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-09-A3882",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-21",
+   "root_cause_category": "not determined",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0127",
+   "received": "2026-07-06T14:49",
+   "customer": "CU-H",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-05-A4084",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Oil weeping at the seal after first run.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-21",
+   "root_cause_category": "handling",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0128",
+   "received": "2026-07-08T17:40",
+   "customer": "CU-D",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-09-A6337",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Oil weeping at the seal after first run.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-25",
+   "root_cause_category": "supplier material",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0129",
+   "received": "2026-07-09T17:16",
+   "customer": "CU-A",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-05-A8364",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-18",
+   "root_cause_category": "handling",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0130",
+   "received": "2026-07-10T16:40",
+   "customer": "CU-D",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-05-A5640",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-18",
+   "root_cause_category": "handling",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0131",
+   "received": "2026-07-13T17:23",
+   "customer": "CU-G",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A4439",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-21",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0132",
+   "received": "2026-07-14T12:36",
+   "customer": "CU-G",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-02-A6601",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Scratches on the sealing face.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-28",
+   "root_cause_category": "no fault found",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0133",
+   "received": "2026-07-14T15:00",
+   "customer": "CU-G",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-02-A6730",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-22",
+   "root_cause_category": "supplier material",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0134",
+   "received": "2026-07-15T13:34",
+   "customer": "CU-D",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A8186",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-16",
+   "root_cause_category": "no fault found",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0135",
+   "received": "2026-07-15T14:39",
+   "customer": "CU-B",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-09-A7095",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-23",
+   "root_cause_category": "handling",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0136",
+   "received": "2026-07-16T11:24",
+   "customer": "CU-C",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-02-A6912",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-11",
+   "root_cause_category": "supplier material",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0137",
+   "received": "2026-07-18T11:48",
+   "customer": "CU-E",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-09-A6147",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-07-28",
+   "root_cause_category": "handling",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0138",
+   "received": "2026-07-19T09:39",
+   "customer": "CU-E",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-02-A1614",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-18",
+   "root_cause_category": "supplier material",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0139",
+   "received": "2026-07-20T14:43",
+   "customer": "CU-E",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-05-A7777",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-10",
+   "root_cause_category": "supplier material",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0140",
+   "received": "2026-07-22T16:02",
+   "customer": "CU-F",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-09-A1614",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-02",
+   "root_cause_category": "supplier material",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0141",
+   "received": "2026-07-26T14:33",
+   "customer": "CU-G",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-09-A1953",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-14",
+   "root_cause_category": "machine",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0142",
+   "received": "2026-07-27T12:39",
+   "customer": "CU-E",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A5852",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-09",
+   "root_cause_category": "machine",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0143",
+   "received": "2026-07-27T12:43",
+   "customer": "CU-A",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-05-A2831",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Dents on the housing, probably from handling.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-08",
+   "root_cause_category": "not determined",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0144",
+   "received": "2026-07-28T17:24",
+   "customer": "CU-H",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-09-A8756",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-09",
+   "root_cause_category": "machine",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0145",
+   "received": "2026-07-31T16:32",
+   "customer": "CU-F",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-02-A4295",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bearing noise on the test bench.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-04",
+   "root_cause_category": "no fault found",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0146",
+   "received": "2026-08-01T13:58",
+   "customer": "CU-H",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-02-A9787",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-03",
+   "root_cause_category": "handling",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0147",
+   "received": "2026-08-05T15:07",
+   "customer": "CU-B",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-09-A2666",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Fastening came loose in service after a few hours.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-27",
+   "root_cause_category": "supplier material",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0148",
+   "received": "2026-08-06T08:48",
+   "customer": "CU-G",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-05-A8777",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-12",
+   "root_cause_category": "machine",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0149",
+   "received": "2026-08-06T12:28",
+   "customer": "CU-B",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-09-A1826",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-14",
+   "root_cause_category": "no fault found",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0150",
+   "received": "2026-08-10T09:57",
+   "customer": "CU-D",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-05-A6400",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Fastening came loose in service after a few hours.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-11",
+   "root_cause_category": "not determined",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0151",
+   "received": "2026-08-11T12:14",
+   "customer": "CU-C",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-09-A6286",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Dents on the housing, probably from handling.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-23",
+   "root_cause_category": "machine",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0152",
+   "received": "2026-08-12T10:48",
+   "customer": "CU-D",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-09-A4631",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-07",
+   "root_cause_category": "no fault found",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0153",
+   "received": "2026-08-13T13:04",
+   "customer": "CU-F",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-05-A7764",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-08",
+   "root_cause_category": "handling",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0154",
+   "received": "2026-08-13T17:26",
+   "customer": "CU-E",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-02-A7136",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-04",
+   "root_cause_category": "not determined",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0155",
+   "received": "2026-08-16T08:37",
+   "customer": "CU-B",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-09-A5678",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-04",
+   "root_cause_category": "supplier material",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0156",
+   "received": "2026-08-16T16:10",
+   "customer": "CU-A",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-05-A2694",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-31",
+   "root_cause_category": "supplier material",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0157",
+   "received": "2026-08-17T13:49",
+   "customer": "CU-E",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-09-A9819",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-08-26",
+   "root_cause_category": "not determined",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0158",
+   "received": "2026-08-20T17:33",
+   "customer": "CU-D",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-09-A4527",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-13",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0159",
+   "received": "2026-08-22T14:04",
+   "customer": "CU-B",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-02-A5711",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Dents on the housing, probably from handling.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-04",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0160",
+   "received": "2026-08-23T10:12",
+   "customer": "CU-F",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-09-A6669",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-02",
+   "root_cause_category": "handling",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0161",
+   "received": "2026-08-23T10:13",
+   "customer": "CU-G",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-02-A6177",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Dents on the housing, probably from handling.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-17",
+   "root_cause_category": "machine",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0162",
+   "received": "2026-08-24T08:43",
+   "customer": "CU-E",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-09-A6876",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bearing noise on the test bench.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-05",
+   "root_cause_category": "supplier material",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0163",
+   "received": "2026-08-24T12:15",
+   "customer": "CU-E",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-05-A1983",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-09",
+   "root_cause_category": "machine",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0164",
+   "received": "2026-08-25T17:30",
+   "customer": "CU-H",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-05-A9105",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Dents on the housing, probably from handling.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-29",
+   "root_cause_category": "supplier material",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0165",
+   "received": "2026-08-26T14:21",
+   "customer": "CU-H",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-05-A2086",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-26",
+   "root_cause_category": "machine",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0166",
+   "received": "2026-08-26T16:30",
+   "customer": "CU-B",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-02-A1974",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-19",
+   "root_cause_category": "supplier material",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0167",
+   "received": "2026-08-27T13:10",
+   "customer": "CU-H",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-05-A9994",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bearing noise on the test bench.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-03",
+   "root_cause_category": "supplier material",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0168",
+   "received": "2026-08-28T17:09",
+   "customer": "CU-H",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-02-A3172",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-14",
+   "root_cause_category": "supplier material",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0169",
+   "received": "2026-08-31T09:07",
+   "customer": "CU-B",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A9965",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Fastening came loose in service after a few hours.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-24",
+   "root_cause_category": "machine",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0170",
+   "received": "2026-08-31T12:54",
+   "customer": "CU-D",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A2622",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-03",
+   "root_cause_category": "no fault found",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0171",
+   "received": "2026-09-01T09:06",
+   "customer": "CU-C",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-09-A4346",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-19",
+   "root_cause_category": "supplier material",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0172",
+   "received": "2026-09-01T10:24",
+   "customer": "CU-G",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-05-A8627",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-03",
+   "root_cause_category": "no fault found",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0173",
+   "received": "2026-09-01T13:59",
+   "customer": "CU-B",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A8085",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-06",
+   "root_cause_category": "machine",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0174",
+   "received": "2026-09-02T14:26",
+   "customer": "CU-E",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-05-A5306",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Scratches on the sealing face.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-12",
+   "root_cause_category": "supplier material",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0175",
+   "received": "2026-09-03T09:15",
+   "customer": "CU-D",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-05-A7392",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Scratches on the sealing face.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-29",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0176",
+   "received": "2026-09-03T10:59",
+   "customer": "CU-H",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-02-A2017",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-03",
+   "root_cause_category": "handling",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0177",
+   "received": "2026-09-04T14:33",
+   "customer": "CU-D",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-09-A5640",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-04",
+   "root_cause_category": "handling",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0178",
+   "received": "2026-09-05T09:19",
+   "customer": "CU-G",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-05-A7051",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Oil weeping at the seal after first run.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-02",
+   "root_cause_category": "no fault found",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0179",
+   "received": "2026-09-08T13:40",
+   "customer": "CU-G",
+   "product": "VB-210",
+   "delivery": "DL-00003",
+   "lot": "FL-09-0001",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Scratches on the sealing face.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-16",
+   "root_cause_category": "no fault found",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0180",
+   "received": "2026-09-09T11:49",
+   "customer": "CU-G",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-02-A3875",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-17",
+   "root_cause_category": "handling",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0181",
+   "received": "2026-09-10T14:41",
+   "customer": "CU-D",
+   "product": "VB-210",
+   "delivery": "DL-00007",
+   "lot": "FL-09-0002",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-18",
+   "root_cause_category": "no fault found",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0182",
+   "received": "2026-09-11T16:27",
+   "customer": "CU-A",
+   "product": "AH-340",
+   "delivery": "DL-00001",
+   "lot": "FL-05-0002",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Dents on the housing, probably from handling.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-29",
+   "root_cause_category": "handling",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0183",
+   "received": "2026-09-13T14:11",
+   "customer": "CU-A",
+   "product": "SC-460",
+   "delivery": "DL-00025",
+   "lot": "FL-02-0007",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-09-23",
+   "root_cause_category": "handling",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0184",
+   "received": "2026-09-16T14:21",
+   "customer": "CU-D",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-09-A6561",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Leak at the housing seal during the pressure test at our plant.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-25",
+   "root_cause_category": "supplier material",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0185",
+   "received": "2026-09-17T09:53",
+   "customer": "CU-A",
+   "product": "GS-515",
+   "delivery": "DL-00040",
+   "lot": "FL-02-0009",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Dents on the housing, probably from handling.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-24",
+   "root_cause_category": "not determined",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0186",
+   "received": "2026-09-17T12:09",
+   "customer": "CU-F",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-02-A8239",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-27",
+   "root_cause_category": "machine",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0187",
+   "received": "2026-09-18T16:26",
+   "customer": "CU-H",
+   "product": "PC-125",
+   "delivery": "DL-00019",
+   "lot": "FL-09-0006",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-12",
+   "root_cause_category": "supplier material",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0188",
+   "received": "2026-09-19T08:17",
+   "customer": "CU-F",
+   "product": "PC-125",
+   "delivery": "DL-00041",
+   "lot": "FL-02-0012",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Dents on the housing, probably from handling.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-22",
+   "root_cause_category": "handling",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0189",
+   "received": "2026-09-19T17:59",
+   "customer": "CU-A",
+   "product": "GS-515",
+   "delivery": "DL-00030",
+   "lot": "FL-05-0008",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Bearing noise on the test bench.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-26",
+   "root_cause_category": "no fault found",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0190",
+   "received": "2026-09-20T10:24",
+   "customer": "CU-D",
+   "product": "TB-705",
+   "delivery": "DL-00011",
+   "lot": "FL-05-0004",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Dents on the housing, probably from handling.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-18",
+   "root_cause_category": "no fault found",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0191",
+   "received": "2026-09-21T13:00",
+   "customer": "CU-B",
+   "product": "TB-705",
+   "delivery": "DL-00015",
+   "lot": "FL-09-0004",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-02",
+   "root_cause_category": "machine",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0192",
+   "received": "2026-09-23T11:48",
+   "customer": "CU-C",
+   "product": "GS-515",
+   "delivery": "DL-00045",
+   "lot": "FL-05-0011",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Fastening came loose in service after a few hours.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-02",
+   "root_cause_category": "not determined",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0193",
+   "received": "2026-09-24T09:15",
+   "customer": "CU-D",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-05-A8156",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-27",
+   "root_cause_category": "no fault found",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0194",
+   "received": "2026-09-25T10:49",
+   "customer": "CU-F",
+   "product": "PC-125",
+   "delivery": "DL-00022",
+   "lot": "FL-09-0005",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Oil weeping at the seal after first run.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-04",
+   "root_cause_category": "handling",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0195",
+   "received": "2026-09-26T16:01",
+   "customer": "CU-F",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-05-A7436",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bearing noise on the test bench.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-16",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0196",
+   "received": "2026-09-27T17:12",
+   "customer": "CU-A",
+   "product": "VB-210",
+   "delivery": "DL-00042",
+   "lot": "FL-09-0012",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-15",
+   "root_cause_category": "handling",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0197",
+   "received": "2026-09-28T14:47",
+   "customer": "CU-E",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-09-A6041",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-04",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0198",
+   "received": "2026-09-30T14:21",
+   "customer": "CU-E",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-02-A3733",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Oil weeping at the seal after first run.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-03",
+   "root_cause_category": "not determined",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0199",
+   "received": "2026-10-01T16:46",
+   "customer": "CU-B",
+   "product": "VB-210",
+   "delivery": "DL-00058",
+   "lot": "FL-05-0015",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-08",
+   "root_cause_category": "supplier material",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0200",
+   "received": "2026-10-02T08:26",
+   "customer": "CU-H",
+   "product": "SC-460",
+   "delivery": "DL-00049",
+   "lot": "FL-02-0013",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-03",
+   "root_cause_category": "handling",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0201",
+   "received": "2026-10-03T14:50",
+   "customer": "CU-B",
+   "product": "AH-340",
+   "delivery": "DL-00076",
+   "lot": "FL-02-0022",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Leak at the housing seal during the pressure test at our plant.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-09",
+   "root_cause_category": "machine",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0202",
+   "received": "2026-10-04T14:33",
+   "customer": "CU-F",
+   "product": "TB-705",
+   "delivery": "DL-00075",
+   "lot": "FL-09-0019",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "One fastener missing in several sets.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-17",
+   "root_cause_category": "no fault found",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0203",
+   "received": "2026-10-04T14:56",
+   "customer": "CU-F",
+   "product": "VB-210",
+   "delivery": "DL-00060",
+   "lot": "FL-02-0016",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Oil weeping at the seal after first run.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-22",
+   "root_cause_category": "machine",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0204",
+   "received": "2026-10-04T16:46",
+   "customer": "CU-F",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-02-A4734",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-10",
+   "root_cause_category": "machine",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0205",
+   "received": "2026-10-04T16:49",
+   "customer": "CU-C",
+   "product": "TB-705",
+   "delivery": "DL-00099",
+   "lot": "FL-09-0026",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-11",
+   "root_cause_category": "no fault found",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0206",
+   "received": "2026-10-06T12:47",
+   "customer": "CU-C",
+   "product": "AH-340",
+   "delivery": "DL-00081",
+   "lot": "FL-02-0021",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-11",
+   "root_cause_category": "not determined",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0207",
+   "received": "2026-10-07T08:29",
+   "customer": "CU-C",
+   "product": "TB-705",
+   "delivery": "DL-00096",
+   "lot": "FL-02-0026",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-24",
+   "root_cause_category": "not determined",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0208",
+   "received": "2026-10-10T13:49",
+   "customer": "CU-B",
+   "product": "TB-705",
+   "delivery": "DL-00087",
+   "lot": "FL-02-0024",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-05",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0209",
+   "received": "2026-10-11T16:59",
+   "customer": "CU-C",
+   "product": "GS-515",
+   "delivery": "DL-00028",
+   "lot": "FL-02-0008",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Label shows the wrong revision.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-05",
+   "root_cause_category": "no fault found",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0210",
+   "received": "2026-10-14T08:19",
+   "customer": "CU-D",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-02-A9471",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-16",
+   "root_cause_category": "no fault found",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0211",
+   "received": "2026-10-14T10:59",
+   "customer": "CU-C",
+   "product": "SC-460",
+   "delivery": "DL-00132",
+   "lot": "FL-02-0035",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Oil weeping at the seal after first run.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-24",
+   "root_cause_category": "supplier material",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0212",
+   "received": "2026-10-14T15:21",
+   "customer": "CU-F",
+   "product": "AH-340",
+   "delivery": "DL-00148",
+   "lot": "FL-09-0040",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-25",
+   "root_cause_category": "no fault found",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0213",
+   "received": "2026-10-15T10:38",
+   "customer": "CU-A",
+   "product": "SC-460",
+   "delivery": "DL-00092",
+   "lot": "FL-05-0026",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-03",
+   "root_cause_category": "supplier material",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0214",
+   "received": "2026-10-15T12:16",
+   "customer": "CU-A",
+   "product": "SC-460",
+   "delivery": "DL-00168",
+   "lot": "FL-05-0043",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-28",
+   "root_cause_category": "not determined",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0215",
+   "received": "2026-10-15T13:06",
+   "customer": "CU-F",
+   "product": "TB-705",
+   "delivery": "DL-00064",
+   "lot": "FL-05-0018",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Oil weeping at the seal after first run.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-31",
+   "root_cause_category": "supplier material",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0216",
+   "received": "2026-10-15T15:55",
+   "customer": "CU-A",
+   "product": "TB-705",
+   "delivery": "DL-00190",
+   "lot": "FL-05-0049",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-10-25",
+   "root_cause_category": "machine",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0217",
+   "received": "2026-10-15T17:20",
+   "customer": "CU-D",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-09-A3065",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Fastening came loose in service after a few hours.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-02",
+   "root_cause_category": "handling",
+   "lots_contained": 1,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0218",
+   "received": "2026-10-17T17:22",
+   "customer": "CU-F",
+   "product": "TB-705",
+   "delivery": "DL-00138",
+   "lot": "FL-05-0035",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Scratches on the sealing face.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-14",
+   "root_cause_category": "no fault found",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0219",
+   "received": "2026-10-18T12:02",
+   "customer": "CU-D",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-05-A1524",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-26",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0220",
+   "received": "2026-10-20T13:14",
+   "customer": "CU-G",
+   "product": "AH-340",
+   "delivery": "DL-00117",
+   "lot": "FL-05-0031",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Bearing noise on the test bench.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-14",
+   "root_cause_category": "handling",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0221",
+   "received": "2026-10-22T08:41",
+   "customer": "CU-G",
+   "product": "TB-705",
+   "delivery": "DL-00084",
+   "lot": "FL-09-0024",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-19",
+   "root_cause_category": "no fault found",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0222",
+   "received": "2026-10-22T10:48",
+   "customer": "CU-G",
+   "product": "GS-515",
+   "delivery": "DL-00056",
+   "lot": "FL-05-0014",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Scratches on the sealing face.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-18",
+   "root_cause_category": "supplier material",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0223",
+   "received": "2026-10-22T13:14",
+   "customer": "CU-D",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-02-A8907",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-03",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0224",
+   "received": "2026-10-23T08:03",
+   "customer": "CU-B",
+   "product": "GS-515",
+   "delivery": "DL-00159",
+   "lot": "FL-05-0042",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Bearing noise on the test bench.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-16",
+   "root_cause_category": "no fault found",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0225",
+   "received": "2026-10-23T09:22",
+   "customer": "CU-D",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-05-A5440",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Leak at the housing seal during the pressure test at our plant.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-24",
+   "root_cause_category": "supplier material",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0226",
+   "received": "2026-10-24T12:56",
+   "customer": "CU-E",
+   "product": "TB-705",
+   "delivery": "DL-00231",
+   "lot": "FL-02-0060",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Seal ring missing in two units.",
+   "defect_class": "missing component",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-19",
+   "root_cause_category": "handling",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0227",
+   "received": "2026-10-26T14:01",
+   "customer": "CU-A",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-09-A2257",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Mounting face out of tolerance on several units.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-16",
+   "root_cause_category": "handling",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0228",
+   "received": "2026-10-26T17:11",
+   "customer": "CU-H",
+   "product": "PC-125",
+   "delivery": "DL-00008",
+   "lot": "FL-02-0001",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-08",
+   "root_cause_category": "no fault found",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0229",
+   "received": "2026-10-27T10:57",
+   "customer": "CU-A",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-02-A6109",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Bore does not fit our shaft; measured oversize.",
+   "defect_class": "dimension out of tolerance",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-21",
+   "root_cause_category": "machine",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0230",
+   "received": "2026-10-27T12:13",
+   "customer": "CU-C",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-05-A6885",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-26",
+   "root_cause_category": "supplier material",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0231",
+   "received": "2026-10-27T15:20",
+   "customer": "CU-E",
+   "product": "PC-125",
+   "delivery": null,
+   "lot": "FL-02-A7017",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-06",
+   "root_cause_category": "no fault found",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0232",
+   "received": "2026-10-27T16:10",
+   "customer": "CU-E",
+   "product": "SC-460",
+   "delivery": null,
+   "lot": "FL-05-A1602",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Leak at the housing seal during the pressure test at our plant.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-06",
+   "root_cause_category": "machine",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0233",
+   "received": "2026-10-29T10:55",
+   "customer": "CU-D",
+   "product": "SC-460",
+   "delivery": "DL-00131",
+   "lot": "FL-02-0033",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Lot label unreadable on the pallet.",
+   "defect_class": "wrong label",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-17",
+   "root_cause_category": "handling",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0234",
+   "received": "2026-10-29T11:01",
+   "customer": "CU-G",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-09-A4916",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-26",
+   "root_cause_category": "handling",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0235",
+   "received": "2026-11-04T14:45",
+   "customer": "CU-H",
+   "product": "SC-460",
+   "delivery": "DL-00125",
+   "lot": "FL-09-0033",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Fastening came loose in service after a few hours.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-26",
+   "root_cause_category": "machine",
+   "lots_contained": 5,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0236",
+   "received": "2026-11-05T12:49",
+   "customer": "CU-F",
+   "product": "AH-340",
+   "delivery": null,
+   "lot": "FL-05-A8906",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Leak at the housing seal during the pressure test at our plant.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-22",
+   "root_cause_category": "no fault found",
+   "lots_contained": 6,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0237",
+   "received": "2026-11-05T15:36",
+   "customer": "CU-F",
+   "product": "TB-705",
+   "delivery": null,
+   "lot": "FL-09-A8996",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-26",
+   "root_cause_category": "not determined",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0238",
+   "received": "2026-11-05T16:26",
+   "customer": "CU-F",
+   "product": "AH-340",
+   "delivery": "DL-00150",
+   "lot": "FL-02-0040",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Dents on the housing, probably from handling.",
+   "defect_class": "surface damage",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-23",
+   "root_cause_category": "machine",
+   "lots_contained": 2,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0239",
+   "received": "2026-11-08T12:01",
+   "customer": "CU-F",
+   "product": "VB-210",
+   "delivery": null,
+   "lot": "FL-05-A9421",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-20",
+   "root_cause_category": "no fault found",
+   "lots_contained": 4,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0240",
+   "received": "2026-11-10T15:25",
+   "customer": "CU-B",
+   "product": "GS-515",
+   "delivery": null,
+   "lot": "FL-09-A7401",
+   "lot_in_shopfloor_records": false,
+   "defect_as_described_by_customer": "Rough running after assembly at our line.",
+   "defect_class": "bearing noise",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "closed",
+   "closed_on": "2026-11-26",
+   "root_cause_category": "machine",
+   "lots_contained": 3,
+   "eight_d": {
+    "d1": "complete",
+    "d2": "complete",
+    "d3": "complete",
+    "d4": "complete",
+    "d5": "complete",
+    "d6": "complete",
+    "d7": "complete",
+    "d8": "complete"
+   }
+  },
+  {
+   "id": "QC-2026-0241",
+   "received": "2026-11-24T09:10",
+   "customer": "CU-H",
+   "product": "PC-125",
+   "delivery": "DL-00226",
+   "lot": "FL-05-0060",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Leak at the housing seal during our pressure test. Three units of this delivery affected so far.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "open",
+   "closed_on": null,
+   "root_cause_category": null,
+   "lots_contained": null,
+   "eight_d": {
+    "d1": "open",
+    "d2": "open",
+    "d3": "open",
+    "d4": "open",
+    "d5": "open",
+    "d6": "open",
+    "d7": "open",
+    "d8": "open"
+   }
+  },
+  {
+   "id": "QC-2026-0242",
+   "received": "2026-11-25T14:20",
+   "customer": "CU-E",
+   "product": "AH-340",
+   "delivery": "DL-00233",
+   "lot": "FL-02-0061",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Seal rings are brittle; cracks visible at installation on several units.",
+   "defect_class": "leak at seal",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "open",
+   "closed_on": null,
+   "root_cause_category": null,
+   "lots_contained": null,
+   "eight_d": {
+    "d1": "open",
+    "d2": "open",
+    "d3": "open",
+    "d4": "open",
+    "d5": "open",
+    "d6": "open",
+    "d7": "open",
+    "d8": "open"
+   }
+  },
+  {
+   "id": "QC-2026-0243",
+   "received": "2026-11-26T08:05",
+   "customer": "CU-B",
+   "product": "SC-460",
+   "delivery": "DL-00351",
+   "lot": "FL-05-0093",
+   "lot_in_shopfloor_records": true,
+   "defect_as_described_by_customer": "Cover fastening found loose at incoming inspection; two units leaked at the joint.",
+   "defect_class": "loose fastening",
+   "image_classification": {
+    "class": null,
+    "confidence": null
+   },
+   "status": "open",
+   "closed_on": null,
+   "root_cause_category": null,
+   "lots_contained": null,
+   "eight_d": {
+    "d1": "open",
+    "d2": "open",
+    "d3": "open",
+    "d4": "open",
+    "d5": "open",
+    "d6": "open",
+    "d7": "open",
+    "d8": "open"
+   }
+  }
+ ]
+}

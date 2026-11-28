@@ -1,0 +1,24 @@
+{
+ "title": "Brittle seal rings from a supplier lot that went to two plants",
+ "question": "Which lots does this complaint reach, which links are recorded and which are a guess, and what does each scope cost?",
+ "case": "CASE-0242",
+ "now": "2026-11-27T09:00",
+ "suite_proposal": "suite-proposals/supplier-lot-split.json",
+ "steps": [
+  {
+   "investigate": "QC-2026-0242"
+  },
+  {
+   "challenge": "investigator"
+  },
+  {
+   "read_suite_proposal": true
+  },
+  {
+   "challenge": "suite"
+  },
+  {
+   "page": true
+  }
+ ]
+}

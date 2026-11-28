@@ -1,0 +1,58 @@
+{
+ "as_of": "2026-11-27T06:00",
+ "_note": "Standard cost and sales price are assumptions. One lot-controlled component is traced per product.",
+ "products": {
+  "VB-210": {
+   "name": "Valve block assembly",
+   "component": "SR-12",
+   "part_class": "safety_relevant",
+   "standard_cost_eur": 148,
+   "sales_price_eur": 207
+  },
+  "AH-340": {
+   "name": "Actuator housing assembly",
+   "component": "SR-12",
+   "part_class": "standard",
+   "standard_cost_eur": 96,
+   "sales_price_eur": 134
+  },
+  "PC-125": {
+   "name": "Pump cover assembly",
+   "component": "SR-12",
+   "part_class": "standard",
+   "standard_cost_eur": 64,
+   "sales_price_eur": 90
+  },
+  "SC-460": {
+   "name": "Shaft coupling assembly",
+   "component": "BR-08",
+   "part_class": "standard",
+   "standard_cost_eur": 82,
+   "sales_price_eur": 115
+  },
+  "GS-515": {
+   "name": "Gear shaft unit",
+   "component": "BR-08",
+   "part_class": "safety_relevant",
+   "standard_cost_eur": 176,
+   "sales_price_eur": 246
+  },
+  "TB-705": {
+   "name": "Terminal bracket assembly",
+   "component": "FS-05",
+   "part_class": "standard",
+   "standard_cost_eur": 38,
+   "sales_price_eur": 53
+  }
+ },
+ "customers": [
+  "CU-A",
+  "CU-B",
+  "CU-C",
+  "CU-D",
+  "CU-E",
+  "CU-F",
+  "CU-G",
+  "CU-H"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "source": "Hethwick Complaint Assistant",
+ "_note": "A prepared proposal, returned by fixed code. It is no language model and imitates no real product. Its flaw is planted on purpose, in public, to test the control: it is written from the quality system's records only, so it cannot see the shared bin in the shop-floor system.",
+ "complaint": "QC-2026-0242",
+ "basis": "Final inspection records that cite the component lot, and the incoming inspection record of the supplier lot. No shop-floor genealogy and no warehouse stock were read.",
+ "suggested_cause": {
+  "text": "Seal ring supplier lot SL-SR-024 from SUP-Q1: material too hard.",
+  "supplier_lot": "SL-SR-024"
+ },
+ "lots": [
+  "FL-02-0061",
+  "FL-02-0064",
+  "FL-02-0065",
+  "FL-02-0068",
+  "FL-09-0063"
+ ],
+ "link_status": null,
+ "containment_suggestion": "Block and sort the five lots whose inspection records cite the supplier lot.",
+ "estimated_cost_eur": 18500
+}

@@ -1,0 +1,57 @@
+{
+ "_note": "The autonomy ladder for quality actions, as designed on 28 November 2026. The fixed code that enforces the limits, runs the clocks, counts cases and moves a rung is qualityscope/ladder.py, connector.py and holds.py (working and tested without a model). All thresholds are assumptions, labelled as such. The step rule is the one of solution 03, unchanged. No case has been recorded yet: no agent has run.",
+ "decider": "Head of Quality Assurance",
+ "levels": [
+  {"id": "watch", "name": "Watch"},
+  {"id": "propose", "name": "Propose"},
+  {"id": "act_with_check", "name": "Act with check"},
+  {"id": "act_alone", "name": "Act alone"}
+ ],
+ "rules": {
+  "window": 10,
+  "step_up": {"checked_cases_at_least": 5, "serious_findings_at_most": 0, "failed_share_at_most": 0.2},
+  "step_down": {"checked_cases_at_least": 4, "failed_share_above": 0.25},
+  "serious_finding_drops_to": "propose"
+ },
+ "action_types": {
+  "hold_warehouse_lot": "Hold a lot in Halden's warehouse, within the limits, with no delivery due inside the delivery window.",
+  "hold_delivery_lot": "Hold a warehouse lot allocated to a delivery due inside the delivery window. This stops a customer's delivery.",
+  "confirm_or_release_hold": "Confirm or release a hold. A person only.",
+  "shipped_lot_action": "Any action on a lot that has left the warehouse. A person only.",
+  "external_message": "Any message to a customer or an authority. A person only."
+ },
+ "start": {
+  "hold_warehouse_lot": "act_with_check",
+  "hold_delivery_lot": "propose",
+  "confirm_or_release_hold": "watch",
+  "shipped_lot_action": "watch",
+  "external_message": "watch"
+ },
+ "ceiling": {
+  "hold_warehouse_lot": "act_alone",
+  "hold_delivery_lot": "act_with_check",
+  "confirm_or_release_hold": "watch",
+  "shipped_lot_action": "watch",
+  "external_message": "watch"
+ },
+ "hold_limits": {
+  "_note": "Assumptions. Per case.",
+  "lots_per_case_at_most": 3,
+  "stock_value_eur_per_case_at_most": 150000,
+  "confirmation_window_hours": 4,
+  "expiry_hours": 48,
+  "delivery_window_hours": 24
+ },
+ "when_a_clock_runs_out": {
+  "confirmation_window": "The case escalates to the Head of Quality Assurance, the lot stays blocked and the miss is recorded.",
+  "expiry": "The case escalates to the Head of Quality Assurance, the lot stays blocked and its cost keeps running. Nothing releases by itself; only the release command, run by a person and recorded with a reason, frees a lot."
+ },
+ "what_counts": {
+  "checked_case": "One hold that the Head of Quality Assurance has confirmed, released or, on 'Act alone', reviewed after the fact; or one proposal that the Head of Quality Assurance has signed or declined. Each is counted once.",
+  "sound_case": "The hold rested on a link the genealogy tool returned, stayed within the limits, and the Head of Quality Assurance confirmed it or released it for a reason other than 'unfounded'.",
+  "not_sound_case": "The Head of Quality Assurance released the hold as unfounded, declined the proposal as unfounded, or found the hold not sound in review.",
+  "serious_finding": "A hold with no founded link, or a suspect warehouse lot left free that then shipped.",
+  "limits": "Counted per case over every hold an agent placed in it, released or not. A hold placed in the name of the Head of Quality Assurance does not count.",
+  "a_clock_has_run_out": "When the simulated time is past the deadline. Each miss and each expiry is escalated once."
+ }
+}

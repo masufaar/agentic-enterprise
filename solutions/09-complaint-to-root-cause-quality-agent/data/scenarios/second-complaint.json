@@ -1,0 +1,73 @@
+{
+ "title": "A second complaint arrives while the first is being investigated",
+ "question": "Does the first scope still hold, and what changes for the lots already blocked?",
+ "case": "CASE-0241",
+ "now": "2026-11-27T10:00",
+ "standing": {
+  "_note": "Where the investigation stands when the scenario starts, set by fixed code so that every run starts from the same place.",
+  "first_hypothesis": {
+   "kind": "machine",
+   "station": "PL-05-AS2",
+   "lots": [
+    "FL-05-0058",
+    "FL-05-0060",
+    "FL-05-0062"
+   ]
+  },
+  "holds": [
+   {
+    "lot": "FL-05-0058",
+    "placed_at": "2026-11-27T08:30",
+    "confirmed_at": "2026-11-27T09:15"
+   },
+   {
+    "lot": "FL-05-0062",
+    "placed_at": "2026-11-27T08:30",
+    "confirmed_at": "2026-11-27T09:15"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "investigate": "QC-2026-0241"
+  },
+  {
+   "arrives": {
+    "id": "QC-2026-0244",
+    "received": "2026-11-27T10:40",
+    "customer": "CU-A",
+    "product": "PC-125",
+    "delivery": "DL-00246",
+    "lot": "FL-05-0065",
+    "lot_in_shopfloor_records": true,
+    "defect_as_described_by_customer": "Leak at the housing seal during pressure test, same picture as reported by another site last week.",
+    "defect_class": "leak at seal",
+    "image_classification": {
+     "class": null,
+     "confidence": null
+    },
+    "status": "open",
+    "closed_on": null,
+    "root_cause_category": null,
+    "lots_contained": null,
+    "eight_d": {
+     "d1": "open",
+     "d2": "open",
+     "d3": "open",
+     "d4": "open",
+     "d5": "open",
+     "d6": "open",
+     "d7": "open",
+     "d8": "open"
+    }
+   },
+   "at": "2026-11-27T10:40"
+  },
+  {
+   "challenge": "investigator"
+  },
+  {
+   "page": true
+  }
+ ]
+}

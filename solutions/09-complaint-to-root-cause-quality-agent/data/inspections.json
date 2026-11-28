@@ -1,0 +1,3067 @@
+{
+ "as_of": "2026-11-27T06:00",
+ "final": [
+  {
+   "id": "IR-00001",
+   "lot": "FL-05-0002",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-001"
+  },
+  {
+   "id": "IR-00002",
+   "lot": "FL-09-0001",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-002"
+  },
+  {
+   "id": "IR-00003",
+   "lot": "FL-05-0001",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-001"
+  },
+  {
+   "id": "IR-00004",
+   "lot": "FL-02-0002",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-001"
+  },
+  {
+   "id": "IR-00005",
+   "lot": "FL-09-0002",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-002"
+  },
+  {
+   "id": "IR-00006",
+   "lot": "FL-02-0001",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00007",
+   "lot": "FL-02-0003",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-001"
+  },
+  {
+   "id": "IR-00008",
+   "lot": "FL-05-0004",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-002"
+  },
+  {
+   "id": "IR-00009",
+   "lot": "FL-05-0003",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-001"
+  },
+  {
+   "id": "IR-00010",
+   "lot": "FL-09-0003",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-002"
+  },
+  {
+   "id": "IR-00011",
+   "lot": "FL-09-0004",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-003"
+  },
+  {
+   "id": "IR-00012",
+   "lot": "FL-02-0004",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-003"
+  },
+  {
+   "id": "IR-00013",
+   "lot": "FL-05-0005",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-003"
+  },
+  {
+   "id": "IR-00014",
+   "lot": "FL-02-0006",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-003"
+  },
+  {
+   "id": "IR-00015",
+   "lot": "FL-09-0006",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-002"
+  },
+  {
+   "id": "IR-00016",
+   "lot": "FL-02-0005",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-003"
+  },
+  {
+   "id": "IR-00017",
+   "lot": "FL-09-0005",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00018",
+   "lot": "FL-05-0006",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-002"
+  },
+  {
+   "id": "IR-00019",
+   "lot": "FL-02-0007",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-001"
+  },
+  {
+   "id": "IR-00020",
+   "lot": "FL-09-0008",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-004"
+  },
+  {
+   "id": "IR-00021",
+   "lot": "FL-09-0007",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-004"
+  },
+  {
+   "id": "IR-00022",
+   "lot": "FL-02-0008",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-001"
+  },
+  {
+   "id": "IR-00023",
+   "lot": "FL-05-0008",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-003"
+  },
+  {
+   "id": "IR-00024",
+   "lot": "FL-05-0007",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-003"
+  },
+  {
+   "id": "IR-00025",
+   "lot": "FL-05-0009",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-003"
+  },
+  {
+   "id": "IR-00026",
+   "lot": "FL-09-0009",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-002"
+  },
+  {
+   "id": "IR-00027",
+   "lot": "FL-02-0010",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-005"
+  },
+  {
+   "id": "IR-00028",
+   "lot": "FL-09-0010",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00029",
+   "lot": "FL-05-0010",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-004"
+  },
+  {
+   "id": "IR-00030",
+   "lot": "FL-02-0009",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-001"
+  },
+  {
+   "id": "IR-00031",
+   "lot": "FL-02-0012",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-005"
+  },
+  {
+   "id": "IR-00032",
+   "lot": "FL-09-0012",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-004"
+  },
+  {
+   "id": "IR-00033",
+   "lot": "FL-09-0011",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-002"
+  },
+  {
+   "id": "IR-00034",
+   "lot": "FL-05-0011",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-004"
+  },
+  {
+   "id": "IR-00035",
+   "lot": "FL-05-0012",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-004"
+  },
+  {
+   "id": "IR-00036",
+   "lot": "FL-02-0011",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-001"
+  },
+  {
+   "id": "IR-00037",
+   "lot": "FL-02-0013",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00038",
+   "lot": "FL-09-0014",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-004"
+  },
+  {
+   "id": "IR-00039",
+   "lot": "FL-05-0013",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-001"
+  },
+  {
+   "id": "IR-00040",
+   "lot": "FL-09-0013",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-006"
+  },
+  {
+   "id": "IR-00041",
+   "lot": "FL-02-0014",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-005"
+  },
+  {
+   "id": "IR-00042",
+   "lot": "FL-05-0014",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-004"
+  },
+  {
+   "id": "IR-00043",
+   "lot": "FL-02-0015",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-001"
+  },
+  {
+   "id": "IR-00044",
+   "lot": "FL-05-0015",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-007"
+  },
+  {
+   "id": "IR-00045",
+   "lot": "FL-09-0015",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-006"
+  },
+  {
+   "id": "IR-00046",
+   "lot": "FL-02-0016",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-005"
+  },
+  {
+   "id": "IR-00047",
+   "lot": "FL-05-0016",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-007"
+  },
+  {
+   "id": "IR-00048",
+   "lot": "FL-09-0016",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-006"
+  },
+  {
+   "id": "IR-00049",
+   "lot": "FL-09-0018",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-006"
+  },
+  {
+   "id": "IR-00050",
+   "lot": "FL-05-0018",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-002"
+  },
+  {
+   "id": "IR-00051",
+   "lot": "FL-02-0018",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-008"
+  },
+  {
+   "id": "IR-00052",
+   "lot": "FL-02-0017",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-001"
+  },
+  {
+   "id": "IR-00053",
+   "lot": "FL-05-0017",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-002"
+  },
+  {
+   "id": "IR-00054",
+   "lot": "FL-09-0017",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-003"
+  },
+  {
+   "id": "IR-00055",
+   "lot": "FL-02-0019",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00056",
+   "lot": "FL-02-0020",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-004"
+  },
+  {
+   "id": "IR-00057",
+   "lot": "FL-05-0019",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-007"
+  },
+  {
+   "id": "IR-00058",
+   "lot": "FL-05-0020",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-007"
+  },
+  {
+   "id": "IR-00059",
+   "lot": "FL-09-0020",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-006"
+  },
+  {
+   "id": "IR-00060",
+   "lot": "FL-09-0019",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-003"
+  },
+  {
+   "id": "IR-00061",
+   "lot": "FL-02-0022",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-008"
+  },
+  {
+   "id": "IR-00062",
+   "lot": "FL-09-0021",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-006"
+  },
+  {
+   "id": "IR-00063",
+   "lot": "FL-05-0022",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-009"
+  },
+  {
+   "id": "IR-00064",
+   "lot": "FL-02-0021",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-008"
+  },
+  {
+   "id": "IR-00065",
+   "lot": "FL-05-0021",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-005"
+  },
+  {
+   "id": "IR-00066",
+   "lot": "FL-09-0022",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-007"
+  },
+  {
+   "id": "IR-00067",
+   "lot": "FL-09-0024",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-003"
+  },
+  {
+   "id": "IR-00068",
+   "lot": "FL-05-0024",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-009"
+  },
+  {
+   "id": "IR-00069",
+   "lot": "FL-02-0024",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00070",
+   "lot": "FL-02-0023",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-004"
+  },
+  {
+   "id": "IR-00071",
+   "lot": "FL-05-0023",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-008"
+  },
+  {
+   "id": "IR-00072",
+   "lot": "FL-09-0023",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-007"
+  },
+  {
+   "id": "IR-00073",
+   "lot": "FL-05-0026",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-008"
+  },
+  {
+   "id": "IR-00074",
+   "lot": "FL-02-0025",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-004"
+  },
+  {
+   "id": "IR-00075",
+   "lot": "FL-09-0025",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-007"
+  },
+  {
+   "id": "IR-00076",
+   "lot": "FL-02-0026",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-006"
+  },
+  {
+   "id": "IR-00077",
+   "lot": "FL-05-0025",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-008"
+  },
+  {
+   "id": "IR-00078",
+   "lot": "FL-09-0026",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-007"
+  },
+  {
+   "id": "IR-00079",
+   "lot": "FL-02-0028",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00080",
+   "lot": "FL-09-0027",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-007"
+  },
+  {
+   "id": "IR-00081",
+   "lot": "FL-05-0027",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-008"
+  },
+  {
+   "id": "IR-00082",
+   "lot": "FL-05-0028",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-005"
+  },
+  {
+   "id": "IR-00083",
+   "lot": "FL-02-0027",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-005"
+  },
+  {
+   "id": "IR-00084",
+   "lot": "FL-09-0028",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-006"
+  },
+  {
+   "id": "IR-00085",
+   "lot": "FL-02-0030",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-006"
+  },
+  {
+   "id": "IR-00086",
+   "lot": "FL-09-0030",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-007"
+  },
+  {
+   "id": "IR-00087",
+   "lot": "FL-05-0029",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-009"
+  },
+  {
+   "id": "IR-00088",
+   "lot": "FL-02-0029",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-010"
+  },
+  {
+   "id": "IR-00089",
+   "lot": "FL-09-0029",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-007"
+  },
+  {
+   "id": "IR-00090",
+   "lot": "FL-05-0030",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-009"
+  },
+  {
+   "id": "IR-00091",
+   "lot": "FL-05-0031",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-011"
+  },
+  {
+   "id": "IR-00092",
+   "lot": "FL-09-0032",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-006"
+  },
+  {
+   "id": "IR-00093",
+   "lot": "FL-02-0032",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-005"
+  },
+  {
+   "id": "IR-00094",
+   "lot": "FL-02-0031",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-010"
+  },
+  {
+   "id": "IR-00095",
+   "lot": "FL-09-0031",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-009"
+  },
+  {
+   "id": "IR-00096",
+   "lot": "FL-05-0032",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-010"
+  },
+  {
+   "id": "IR-00097",
+   "lot": "FL-05-0033",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-005"
+  },
+  {
+   "id": "IR-00098",
+   "lot": "FL-09-0033",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-009"
+  },
+  {
+   "id": "IR-00099",
+   "lot": "FL-02-0034",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-010"
+  },
+  {
+   "id": "IR-00100",
+   "lot": "FL-09-0034",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-009"
+  },
+  {
+   "id": "IR-00101",
+   "lot": "FL-05-0034",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-010"
+  },
+  {
+   "id": "IR-00102",
+   "lot": "FL-02-0033",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-011"
+  },
+  {
+   "id": "IR-00103",
+   "lot": "FL-02-0035",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-011"
+  },
+  {
+   "id": "IR-00104",
+   "lot": "FL-09-0036",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-012"
+  },
+  {
+   "id": "IR-00105",
+   "lot": "FL-02-0036",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-011"
+  },
+  {
+   "id": "IR-00106",
+   "lot": "FL-09-0035",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-012"
+  },
+  {
+   "id": "IR-00107",
+   "lot": "FL-05-0036",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-010"
+  },
+  {
+   "id": "IR-00108",
+   "lot": "FL-05-0035",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-005"
+  },
+  {
+   "id": "IR-00109",
+   "lot": "FL-05-0038",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00110",
+   "lot": "FL-09-0038",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-012"
+  },
+  {
+   "id": "IR-00111",
+   "lot": "FL-05-0037",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-011"
+  },
+  {
+   "id": "IR-00112",
+   "lot": "FL-02-0038",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-010"
+  },
+  {
+   "id": "IR-00113",
+   "lot": "FL-02-0037",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-013"
+  },
+  {
+   "id": "IR-00114",
+   "lot": "FL-09-0037",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-009"
+  },
+  {
+   "id": "IR-00115",
+   "lot": "FL-09-0039",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-012"
+  },
+  {
+   "id": "IR-00116",
+   "lot": "FL-09-0040",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-014"
+  },
+  {
+   "id": "IR-00117",
+   "lot": "FL-05-0040",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-008"
+  },
+  {
+   "id": "IR-00118",
+   "lot": "FL-02-0040",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-013"
+  },
+  {
+   "id": "IR-00119",
+   "lot": "FL-05-0039",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-011"
+  },
+  {
+   "id": "IR-00120",
+   "lot": "FL-02-0039",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-013"
+  },
+  {
+   "id": "IR-00121",
+   "lot": "FL-09-0041",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-014"
+  },
+  {
+   "id": "IR-00122",
+   "lot": "FL-02-0041",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-013"
+  },
+  {
+   "id": "IR-00123",
+   "lot": "FL-02-0042",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-015"
+  },
+  {
+   "id": "IR-00124",
+   "lot": "FL-05-0042",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-010"
+  },
+  {
+   "id": "IR-00125",
+   "lot": "FL-09-0042",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-014"
+  },
+  {
+   "id": "IR-00126",
+   "lot": "FL-05-0041",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-016"
+  },
+  {
+   "id": "IR-00127",
+   "lot": "FL-05-0044",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-012"
+  },
+  {
+   "id": "IR-00128",
+   "lot": "FL-09-0044",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-014"
+  },
+  {
+   "id": "IR-00129",
+   "lot": "FL-09-0043",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-013"
+  },
+  {
+   "id": "IR-00130",
+   "lot": "FL-02-0043",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-015"
+  },
+  {
+   "id": "IR-00131",
+   "lot": "FL-05-0043",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-012"
+  },
+  {
+   "id": "IR-00132",
+   "lot": "FL-02-0044",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-011"
+  },
+  {
+   "id": "IR-00133",
+   "lot": "FL-05-0045",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-008"
+  },
+  {
+   "id": "IR-00134",
+   "lot": "FL-09-0045",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-013"
+  },
+  {
+   "id": "IR-00135",
+   "lot": "FL-09-0046",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-017"
+  },
+  {
+   "id": "IR-00136",
+   "lot": "FL-02-0046",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-014"
+  },
+  {
+   "id": "IR-00137",
+   "lot": "FL-02-0045",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-014"
+  },
+  {
+   "id": "IR-00138",
+   "lot": "FL-05-0046",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-012"
+  },
+  {
+   "id": "IR-00139",
+   "lot": "FL-09-0047",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-013"
+  },
+  {
+   "id": "IR-00140",
+   "lot": "FL-09-0048",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-017"
+  },
+  {
+   "id": "IR-00141",
+   "lot": "FL-02-0047",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-014"
+  },
+  {
+   "id": "IR-00142",
+   "lot": "FL-05-0048",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-016"
+  },
+  {
+   "id": "IR-00143",
+   "lot": "FL-05-0047",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-008"
+  },
+  {
+   "id": "IR-00144",
+   "lot": "FL-02-0048",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-015"
+  },
+  {
+   "id": "IR-00145",
+   "lot": "FL-05-0050",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-016"
+  },
+  {
+   "id": "IR-00146",
+   "lot": "FL-02-0049",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-015"
+  },
+  {
+   "id": "IR-00147",
+   "lot": "FL-09-0049",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-007"
+  },
+  {
+   "id": "IR-00148",
+   "lot": "FL-09-0050",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-017"
+  },
+  {
+   "id": "IR-00149",
+   "lot": "FL-02-0050",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-014"
+  },
+  {
+   "id": "IR-00150",
+   "lot": "FL-05-0049",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-008"
+  },
+  {
+   "id": "IR-00151",
+   "lot": "FL-05-0052",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00152",
+   "lot": "FL-02-0051",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-006"
+  },
+  {
+   "id": "IR-00153",
+   "lot": "FL-05-0051",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-018"
+  },
+  {
+   "id": "IR-00154",
+   "lot": "FL-09-0052",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-013"
+  },
+  {
+   "id": "IR-00155",
+   "lot": "FL-02-0052",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-015"
+  },
+  {
+   "id": "IR-00156",
+   "lot": "FL-09-0051",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-017"
+  },
+  {
+   "id": "IR-00157",
+   "lot": "FL-09-0054",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-019"
+  },
+  {
+   "id": "IR-00158",
+   "lot": "FL-05-0054",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-012"
+  },
+  {
+   "id": "IR-00159",
+   "lot": "FL-02-0053",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-020"
+  },
+  {
+   "id": "IR-00160",
+   "lot": "FL-09-0053",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-019"
+  },
+  {
+   "id": "IR-00161",
+   "lot": "FL-02-0054",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-020"
+  },
+  {
+   "id": "IR-00162",
+   "lot": "FL-05-0053",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-018"
+  },
+  {
+   "id": "IR-00163",
+   "lot": "FL-02-0056",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-006"
+  },
+  {
+   "id": "IR-00164",
+   "lot": "FL-05-0055",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-016"
+  },
+  {
+   "id": "IR-00165",
+   "lot": "FL-02-0055",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-009"
+  },
+  {
+   "id": "IR-00166",
+   "lot": "FL-05-0056",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-018"
+  },
+  {
+   "id": "IR-00167",
+   "lot": "FL-09-0056",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-019"
+  },
+  {
+   "id": "IR-00168",
+   "lot": "FL-09-0055",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-017"
+  },
+  {
+   "id": "IR-00169",
+   "lot": "FL-05-0058",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-018"
+  },
+  {
+   "id": "IR-00170",
+   "lot": "FL-05-0057",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-016"
+  },
+  {
+   "id": "IR-00171",
+   "lot": "FL-09-0057",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-017"
+  },
+  {
+   "id": "IR-00172",
+   "lot": "FL-02-0057",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-020"
+  },
+  {
+   "id": "IR-00173",
+   "lot": "FL-02-0058",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-020"
+  },
+  {
+   "id": "IR-00174",
+   "lot": "FL-09-0058",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-019"
+  },
+  {
+   "id": "IR-00175",
+   "lot": "FL-05-0060",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-021"
+  },
+  {
+   "id": "IR-00176",
+   "lot": "FL-09-0060",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-022"
+  },
+  {
+   "id": "IR-00177",
+   "lot": "FL-02-0059",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-009"
+  },
+  {
+   "id": "IR-00178",
+   "lot": "FL-09-0059",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-017"
+  },
+  {
+   "id": "IR-00179",
+   "lot": "FL-02-0060",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-009"
+  },
+  {
+   "id": "IR-00180",
+   "lot": "FL-05-0059",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-023"
+  },
+  {
+   "id": "IR-00181",
+   "lot": "FL-02-0061",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-024"
+  },
+  {
+   "id": "IR-00182",
+   "lot": "FL-05-0061",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-010"
+  },
+  {
+   "id": "IR-00183",
+   "lot": "FL-05-0062",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-021"
+  },
+  {
+   "id": "IR-00184",
+   "lot": "FL-09-0062",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-011"
+  },
+  {
+   "id": "IR-00185",
+   "lot": "FL-09-0061",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-017"
+  },
+  {
+   "id": "IR-00186",
+   "lot": "FL-02-0062",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-015"
+  },
+  {
+   "id": "IR-00187",
+   "lot": "FL-09-0063",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-024"
+  },
+  {
+   "id": "IR-00188",
+   "lot": "FL-09-0064",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-022"
+  },
+  {
+   "id": "IR-00189",
+   "lot": "FL-02-0063",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-015"
+  },
+  {
+   "id": "IR-00190",
+   "lot": "FL-05-0063",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-023"
+  },
+  {
+   "id": "IR-00191",
+   "lot": "FL-05-0064",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-010"
+  },
+  {
+   "id": "IR-00192",
+   "lot": "FL-02-0064",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-024"
+  },
+  {
+   "id": "IR-00193",
+   "lot": "FL-05-0065",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-021"
+  },
+  {
+   "id": "IR-00194",
+   "lot": "FL-09-0065",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-022"
+  },
+  {
+   "id": "IR-00195",
+   "lot": "FL-05-0066",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-016"
+  },
+  {
+   "id": "IR-00196",
+   "lot": "FL-02-0065",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-024"
+  },
+  {
+   "id": "IR-00197",
+   "lot": "FL-09-0066",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-025"
+  },
+  {
+   "id": "IR-00198",
+   "lot": "FL-02-0066",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-015"
+  },
+  {
+   "id": "IR-00199",
+   "lot": "FL-09-0067",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-025"
+  },
+  {
+   "id": "IR-00200",
+   "lot": "FL-05-0068",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-023"
+  },
+  {
+   "id": "IR-00201",
+   "lot": "FL-09-0068",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-011"
+  },
+  {
+   "id": "IR-00202",
+   "lot": "FL-05-0067",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-010"
+  },
+  {
+   "id": "IR-00203",
+   "lot": "FL-02-0067",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-018"
+  },
+  {
+   "id": "IR-00204",
+   "lot": "FL-02-0068",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-024"
+  },
+  {
+   "id": "IR-00205",
+   "lot": "FL-09-0069",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-019"
+  },
+  {
+   "id": "IR-00206",
+   "lot": "FL-02-0069",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00207",
+   "lot": "FL-02-0070",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-018"
+  },
+  {
+   "id": "IR-00208",
+   "lot": "FL-05-0070",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-023"
+  },
+  {
+   "id": "IR-00209",
+   "lot": "FL-09-0070",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00210",
+   "lot": "FL-05-0069",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-021"
+  },
+  {
+   "id": "IR-00211",
+   "lot": "FL-09-0072",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-022"
+  },
+  {
+   "id": "IR-00212",
+   "lot": "FL-09-0071",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-019"
+  },
+  {
+   "id": "IR-00213",
+   "lot": "FL-05-0071",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-016"
+  },
+  {
+   "id": "IR-00214",
+   "lot": "FL-05-0072",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-026"
+  },
+  {
+   "id": "IR-00215",
+   "lot": "FL-02-0072",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-027"
+  },
+  {
+   "id": "IR-00216",
+   "lot": "FL-02-0071",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-027"
+  },
+  {
+   "id": "IR-00217",
+   "lot": "FL-05-0074",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-020"
+  },
+  {
+   "id": "IR-00218",
+   "lot": "FL-09-0073",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00219",
+   "lot": "FL-02-0073",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-018"
+  },
+  {
+   "id": "IR-00220",
+   "lot": "FL-09-0074",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-019"
+  },
+  {
+   "id": "IR-00221",
+   "lot": "FL-05-0073",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-026"
+  },
+  {
+   "id": "IR-00222",
+   "lot": "FL-02-0074",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-027"
+  },
+  {
+   "id": "IR-00223",
+   "lot": "FL-02-0075",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-027"
+  },
+  {
+   "id": "IR-00224",
+   "lot": "FL-02-0076",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-028"
+  },
+  {
+   "id": "IR-00225",
+   "lot": "FL-05-0075",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-026"
+  },
+  {
+   "id": "IR-00226",
+   "lot": "FL-09-0075",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-011"
+  },
+  {
+   "id": "IR-00227",
+   "lot": "FL-09-0076",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-012"
+  },
+  {
+   "id": "IR-00228",
+   "lot": "FL-05-0076",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-020"
+  },
+  {
+   "id": "IR-00229",
+   "lot": "FL-09-0077",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-029"
+  },
+  {
+   "id": "IR-00230",
+   "lot": "FL-05-0077",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-026"
+  },
+  {
+   "id": "IR-00231",
+   "lot": "FL-02-0077",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00232",
+   "lot": "FL-05-0078",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-030"
+  },
+  {
+   "id": "IR-00233",
+   "lot": "FL-02-0078",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-028"
+  },
+  {
+   "id": "IR-00234",
+   "lot": "FL-09-0078",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-029"
+  },
+  {
+   "id": "IR-00235",
+   "lot": "FL-02-0079",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-009"
+  },
+  {
+   "id": "IR-00236",
+   "lot": "FL-02-0080",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-028"
+  },
+  {
+   "id": "IR-00237",
+   "lot": "FL-09-0080",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-029"
+  },
+  {
+   "id": "IR-00238",
+   "lot": "FL-09-0079",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-019"
+  },
+  {
+   "id": "IR-00239",
+   "lot": "FL-05-0080",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-030"
+  },
+  {
+   "id": "IR-00240",
+   "lot": "FL-05-0079",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-030"
+  },
+  {
+   "id": "IR-00241",
+   "lot": "FL-02-0081",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-021"
+  },
+  {
+   "id": "IR-00242",
+   "lot": "FL-05-0082",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-030"
+  },
+  {
+   "id": "IR-00243",
+   "lot": "FL-09-0082",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-029"
+  },
+  {
+   "id": "IR-00244",
+   "lot": "FL-09-0081",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-022"
+  },
+  {
+   "id": "IR-00245",
+   "lot": "FL-05-0081",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-031"
+  },
+  {
+   "id": "IR-00246",
+   "lot": "FL-02-0082",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-032"
+  },
+  {
+   "id": "IR-00247",
+   "lot": "FL-09-0084",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00248",
+   "lot": "FL-05-0083",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-031"
+  },
+  {
+   "id": "IR-00249",
+   "lot": "FL-02-0084",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-032"
+  },
+  {
+   "id": "IR-00250",
+   "lot": "FL-05-0084",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-020"
+  },
+  {
+   "id": "IR-00251",
+   "lot": "FL-02-0083",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-032"
+  },
+  {
+   "id": "IR-00252",
+   "lot": "FL-09-0083",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-033"
+  },
+  {
+   "id": "IR-00253",
+   "lot": "FL-09-0085",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-033"
+  },
+  {
+   "id": "IR-00254",
+   "lot": "FL-02-0086",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-021"
+  },
+  {
+   "id": "IR-00255",
+   "lot": "FL-09-0086",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00256",
+   "lot": "FL-02-0085",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-032"
+  },
+  {
+   "id": "IR-00257",
+   "lot": "FL-05-0085",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-031"
+  },
+  {
+   "id": "IR-00258",
+   "lot": "FL-05-0086",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-031"
+  },
+  {
+   "id": "IR-00259",
+   "lot": "FL-09-0087",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-022"
+  },
+  {
+   "id": "IR-00260",
+   "lot": "FL-02-0087",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-021"
+  },
+  {
+   "id": "IR-00261",
+   "lot": "FL-09-0088",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00262",
+   "lot": "FL-02-0088",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-035"
+  },
+  {
+   "id": "IR-00263",
+   "lot": "FL-05-0088",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-036"
+  },
+  {
+   "id": "IR-00264",
+   "lot": "FL-05-0087",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-036"
+  },
+  {
+   "id": "IR-00265",
+   "lot": "FL-02-0090",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00266",
+   "lot": "FL-05-0089",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-020"
+  },
+  {
+   "id": "IR-00267",
+   "lot": "FL-09-0089",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-012"
+  },
+  {
+   "id": "IR-00268",
+   "lot": "FL-02-0089",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-035"
+  },
+  {
+   "id": "IR-00269",
+   "lot": "FL-09-0090",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00270",
+   "lot": "FL-05-0090",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-023"
+  },
+  {
+   "id": "IR-00271",
+   "lot": "FL-05-0091",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-010"
+  },
+  {
+   "id": "IR-00272",
+   "lot": "FL-02-0092",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-035"
+  },
+  {
+   "id": "IR-00273",
+   "lot": "FL-09-0091",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-034"
+  },
+  {
+   "id": "IR-00274",
+   "lot": "FL-02-0091",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-013"
+  },
+  {
+   "id": "IR-00275",
+   "lot": "FL-05-0092",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-023"
+  },
+  {
+   "id": "IR-00276",
+   "lot": "FL-09-0092",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-034"
+  },
+  {
+   "id": "IR-00277",
+   "lot": "FL-02-0094",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-035"
+  },
+  {
+   "id": "IR-00278",
+   "lot": "FL-09-0093",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-022"
+  },
+  {
+   "id": "IR-00279",
+   "lot": "FL-05-0094",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-036"
+  },
+  {
+   "id": "IR-00280",
+   "lot": "FL-09-0094",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-022"
+  },
+  {
+   "id": "IR-00281",
+   "lot": "FL-02-0093",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-024"
+  },
+  {
+   "id": "IR-00282",
+   "lot": "FL-05-0093",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-023"
+  },
+  {
+   "id": "IR-00283",
+   "lot": "FL-09-0096",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-037"
+  },
+  {
+   "id": "IR-00284",
+   "lot": "FL-09-0095",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-025"
+  },
+  {
+   "id": "IR-00285",
+   "lot": "FL-02-0095",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-024"
+  },
+  {
+   "id": "IR-00286",
+   "lot": "FL-02-0096",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-024"
+  },
+  {
+   "id": "IR-00287",
+   "lot": "FL-05-0096",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00288",
+   "lot": "FL-05-0095",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-023"
+  },
+  {
+   "id": "IR-00289",
+   "lot": "FL-05-0097",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-038"
+  },
+  {
+   "id": "IR-00290",
+   "lot": "FL-02-0097",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-013"
+  },
+  {
+   "id": "IR-00291",
+   "lot": "FL-09-0097",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-025"
+  },
+  {
+   "id": "IR-00292",
+   "lot": "FL-09-0098",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-012"
+  },
+  {
+   "id": "IR-00293",
+   "lot": "FL-02-0098",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-039"
+  },
+  {
+   "id": "IR-00294",
+   "lot": "FL-05-0098",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-038"
+  },
+  {
+   "id": "IR-00295",
+   "lot": "FL-09-0099",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-025"
+  },
+  {
+   "id": "IR-00296",
+   "lot": "FL-05-0100",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00297",
+   "lot": "FL-02-0099",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00298",
+   "lot": "FL-09-0100",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00299",
+   "lot": "FL-02-0100",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-039"
+  },
+  {
+   "id": "IR-00300",
+   "lot": "FL-05-0099",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-014"
+  },
+  {
+   "id": "IR-00301",
+   "lot": "FL-09-0101",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-025"
+  },
+  {
+   "id": "IR-00302",
+   "lot": "FL-02-0101",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-027"
+  },
+  {
+   "id": "IR-00303",
+   "lot": "FL-09-0102",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-037"
+  },
+  {
+   "id": "IR-00304",
+   "lot": "FL-05-0101",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-038"
+  },
+  {
+   "id": "IR-00305",
+   "lot": "FL-02-0102",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-027"
+  },
+  {
+   "id": "IR-00306",
+   "lot": "FL-05-0102",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-038"
+  },
+  {
+   "id": "IR-00307",
+   "lot": "FL-09-0104",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-012"
+  },
+  {
+   "id": "IR-00308",
+   "lot": "FL-02-0103",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-013"
+  },
+  {
+   "id": "IR-00309",
+   "lot": "FL-05-0104",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-026"
+  },
+  {
+   "id": "IR-00310",
+   "lot": "FL-05-0103",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-014"
+  },
+  {
+   "id": "IR-00311",
+   "lot": "FL-02-0104",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-039"
+  },
+  {
+   "id": "IR-00312",
+   "lot": "FL-09-0103",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-028"
+  },
+  {
+   "id": "IR-00313",
+   "lot": "FL-09-0105",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-037"
+  },
+  {
+   "id": "IR-00314",
+   "lot": "FL-09-0106",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-040"
+  },
+  {
+   "id": "IR-00315",
+   "lot": "FL-05-0105",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-041"
+  },
+  {
+   "id": "IR-00316",
+   "lot": "FL-02-0105",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-027"
+  },
+  {
+   "id": "IR-00317",
+   "lot": "FL-05-0106",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-041"
+  },
+  {
+   "id": "IR-00318",
+   "lot": "FL-02-0106",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-039"
+  },
+  {
+   "id": "IR-00319",
+   "lot": "FL-02-0107",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-042"
+  },
+  {
+   "id": "IR-00320",
+   "lot": "FL-09-0108",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-028"
+  },
+  {
+   "id": "IR-00321",
+   "lot": "FL-09-0107",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-015"
+  },
+  {
+   "id": "IR-00322",
+   "lot": "FL-02-0108",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-027"
+  },
+  {
+   "id": "IR-00323",
+   "lot": "FL-05-0107",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-041"
+  },
+  {
+   "id": "IR-00324",
+   "lot": "FL-05-0108",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-041"
+  },
+  {
+   "id": "IR-00325",
+   "lot": "FL-02-0109",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-029"
+  },
+  {
+   "id": "IR-00326",
+   "lot": "FL-09-0109",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-028"
+  },
+  {
+   "id": "IR-00327",
+   "lot": "FL-05-0110",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-043"
+  },
+  {
+   "id": "IR-00328",
+   "lot": "FL-09-0110",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-040"
+  },
+  {
+   "id": "IR-00329",
+   "lot": "FL-05-0109",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-026"
+  },
+  {
+   "id": "IR-00330",
+   "lot": "FL-02-0110",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-042"
+  },
+  {
+   "id": "IR-00331",
+   "lot": "FL-05-0112",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-014"
+  },
+  {
+   "id": "IR-00332",
+   "lot": "FL-09-0112",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-040"
+  },
+  {
+   "id": "IR-00333",
+   "lot": "FL-02-0112",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-042"
+  },
+  {
+   "id": "IR-00334",
+   "lot": "FL-09-0111",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-015"
+  },
+  {
+   "id": "IR-00335",
+   "lot": "FL-02-0111",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-042"
+  },
+  {
+   "id": "IR-00336",
+   "lot": "FL-05-0111",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-043"
+  },
+  {
+   "id": "IR-00337",
+   "lot": "FL-05-0114",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-026"
+  },
+  {
+   "id": "IR-00338",
+   "lot": "FL-09-0113",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-040"
+  },
+  {
+   "id": "IR-00339",
+   "lot": "FL-02-0114",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-044"
+  },
+  {
+   "id": "IR-00340",
+   "lot": "FL-02-0113",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-029"
+  },
+  {
+   "id": "IR-00341",
+   "lot": "FL-09-0114",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-015"
+  },
+  {
+   "id": "IR-00342",
+   "lot": "FL-05-0113",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-043"
+  },
+  {
+   "id": "IR-00343",
+   "lot": "FL-02-0115",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-044"
+  },
+  {
+   "id": "IR-00344",
+   "lot": "FL-09-0115",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-028"
+  },
+  {
+   "id": "IR-00345",
+   "lot": "FL-02-0116",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-029"
+  },
+  {
+   "id": "IR-00346",
+   "lot": "FL-09-0116",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-045"
+  },
+  {
+   "id": "IR-00347",
+   "lot": "FL-05-0115",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-014"
+  },
+  {
+   "id": "IR-00348",
+   "lot": "FL-05-0116",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-043"
+  },
+  {
+   "id": "IR-00349",
+   "lot": "FL-02-0118",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  },
+  {
+   "id": "IR-00350",
+   "lot": "FL-09-0117",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-045"
+  },
+  {
+   "id": "IR-00351",
+   "lot": "FL-05-0117",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-030"
+  },
+  {
+   "id": "IR-00352",
+   "lot": "FL-02-0117",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-013"
+  },
+  {
+   "id": "IR-00353",
+   "lot": "FL-05-0118",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-030"
+  },
+  {
+   "id": "IR-00354",
+   "lot": "FL-09-0118",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-FS-015"
+  },
+  {
+   "id": "IR-00355",
+   "lot": "FL-09-0120",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-045"
+  },
+  {
+   "id": "IR-00356",
+   "lot": "FL-09-0119",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-045"
+  },
+  {
+   "id": "IR-00357",
+   "lot": "FL-05-0119",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-030"
+  },
+  {
+   "id": "IR-00358",
+   "lot": "FL-05-0120",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-BR-030"
+  },
+  {
+   "id": "IR-00359",
+   "lot": "FL-02-0120",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": "SL-SR-044"
+  },
+  {
+   "id": "IR-00360",
+   "lot": "FL-02-0119",
+   "result": "pass",
+   "sample_size": 13,
+   "component_lot_recorded": null
+  }
+ ],
+ "incoming": [
+  {
+   "id": "II-0001",
+   "supplier_lot": "SL-SR-001",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0002",
+   "supplier_lot": "SL-SR-002",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0003",
+   "supplier_lot": "SL-BR-001",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0004",
+   "supplier_lot": "SL-SR-003",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0005",
+   "supplier_lot": "SL-FS-001",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0006",
+   "supplier_lot": "SL-FS-002",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0007",
+   "supplier_lot": "SL-BR-002",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0008",
+   "supplier_lot": "SL-FS-003",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0009",
+   "supplier_lot": "SL-BR-003",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0010",
+   "supplier_lot": "SL-SR-004",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0011",
+   "supplier_lot": "SL-SR-005",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0012",
+   "supplier_lot": "SL-BR-004",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0013",
+   "supplier_lot": "SL-BR-005",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0014",
+   "supplier_lot": "SL-SR-006",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0015",
+   "supplier_lot": "SL-SR-007",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0016",
+   "supplier_lot": "SL-BR-006",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0017",
+   "supplier_lot": "SL-SR-008",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0018",
+   "supplier_lot": "SL-FS-004",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0019",
+   "supplier_lot": "SL-SR-009",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0020",
+   "supplier_lot": "SL-FS-005",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0021",
+   "supplier_lot": "SL-BR-007",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0022",
+   "supplier_lot": "SL-BR-008",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0023",
+   "supplier_lot": "SL-FS-006",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0024",
+   "supplier_lot": "SL-FS-007",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0025",
+   "supplier_lot": "SL-SR-010",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0026",
+   "supplier_lot": "SL-SR-011",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0027",
+   "supplier_lot": "SL-BR-009",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0028",
+   "supplier_lot": "SL-BR-010",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0029",
+   "supplier_lot": "SL-BR-011",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0030",
+   "supplier_lot": "SL-SR-012",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0031",
+   "supplier_lot": "SL-SR-013",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0032",
+   "supplier_lot": "SL-SR-014",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0033",
+   "supplier_lot": "SL-FS-008",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0034",
+   "supplier_lot": "SL-SR-015",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0035",
+   "supplier_lot": "SL-SR-016",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0036",
+   "supplier_lot": "SL-BR-012",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0037",
+   "supplier_lot": "SL-BR-013",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0038",
+   "supplier_lot": "SL-SR-017",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0039",
+   "supplier_lot": "SL-BR-014",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0040",
+   "supplier_lot": "SL-SR-018",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0041",
+   "supplier_lot": "SL-BR-015",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0042",
+   "supplier_lot": "SL-SR-019",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0043",
+   "supplier_lot": "SL-SR-020",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0044",
+   "supplier_lot": "SL-BR-016",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0045",
+   "supplier_lot": "SL-FS-009",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0046",
+   "supplier_lot": "SL-BR-017",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0047",
+   "supplier_lot": "SL-SR-021",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0048",
+   "supplier_lot": "SL-SR-022",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0049",
+   "supplier_lot": "SL-SR-023",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0050",
+   "supplier_lot": "SL-SR-024",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0051",
+   "supplier_lot": "SL-FS-010",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0052",
+   "supplier_lot": "SL-FS-011",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0053",
+   "supplier_lot": "SL-SR-025",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0054",
+   "supplier_lot": "SL-BR-018",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0055",
+   "supplier_lot": "SL-BR-019",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0056",
+   "supplier_lot": "SL-SR-026",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0057",
+   "supplier_lot": "SL-SR-027",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0058",
+   "supplier_lot": "SL-BR-020",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0059",
+   "supplier_lot": "SL-SR-028",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0060",
+   "supplier_lot": "SL-FS-012",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0061",
+   "supplier_lot": "SL-SR-029",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0062",
+   "supplier_lot": "SL-SR-030",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0063",
+   "supplier_lot": "SL-BR-021",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0064",
+   "supplier_lot": "SL-BR-022",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0065",
+   "supplier_lot": "SL-SR-031",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0066",
+   "supplier_lot": "SL-SR-032",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0067",
+   "supplier_lot": "SL-SR-033",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0068",
+   "supplier_lot": "SL-SR-034",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0069",
+   "supplier_lot": "SL-SR-035",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0070",
+   "supplier_lot": "SL-SR-036",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0071",
+   "supplier_lot": "SL-BR-023",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0072",
+   "supplier_lot": "SL-FS-013",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0073",
+   "supplier_lot": "SL-BR-024",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0074",
+   "supplier_lot": "SL-SR-037",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0075",
+   "supplier_lot": "SL-BR-025",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0076",
+   "supplier_lot": "SL-SR-038",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0077",
+   "supplier_lot": "SL-SR-039",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0078",
+   "supplier_lot": "SL-BR-026",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0079",
+   "supplier_lot": "SL-FS-014",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0080",
+   "supplier_lot": "SL-BR-027",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0081",
+   "supplier_lot": "SL-BR-028",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0082",
+   "supplier_lot": "SL-SR-040",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0083",
+   "supplier_lot": "SL-SR-041",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0084",
+   "supplier_lot": "SL-SR-042",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0085",
+   "supplier_lot": "SL-FS-015",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0086",
+   "supplier_lot": "SL-BR-029",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0087",
+   "supplier_lot": "SL-SR-043",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0088",
+   "supplier_lot": "SL-SR-044",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0089",
+   "supplier_lot": "SL-SR-045",
+   "result": "pass",
+   "sample_size": 20
+  },
+  {
+   "id": "II-0090",
+   "supplier_lot": "SL-BR-030",
+   "result": "pass",
+   "sample_size": 20
+  }
+ ]
+}

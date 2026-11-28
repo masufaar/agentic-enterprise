@@ -1,0 +1,63 @@
+{
+ "_note": "The company briefing for solution 09. It steers the two agents (designed, not built) without a code change. Every threshold, time and limit in it is an assumption for the fictional company Halden Industrial.",
+ "version": "2026-11-28.1",
+ "company": "Halden Industrial makes machined and assembled components for drive units, power modules and sensor packs, for business customers in rail, energy and utilities. No casting. Complaints are recorded in the quality system (Hethwick Quality Records), batch genealogy and process data in the shop-floor system (Tarnwell Shopfloor), shipments and costs in the ERP (Fenmark MRP), stock and holds in the warehouse system (Garrowby Warehouse). All four names are invented and no real system is connected.",
+ "who_decides": {
+  "role": "Head of Quality Assurance",
+  "about": "signs the scope of a containment or recall, confirms or releases every hold, decides anything about a lot that has shipped, and releases any message to a customer or an authority. No agent can do any of these."
+ },
+ "link_status": {
+  "verified": "A recorded booking in the shop-floor system: this lot was booked at this station, or this supplier lot was booked into this lot.",
+  "inferred": "No booking, but time and place point to it: for example the lot drew from a bin that also held this supplier lot.",
+  "missing": "The bill of materials expects a booking and none is recorded. The lot can be neither tied to a supplier lot nor cleared of it.",
+  "rule": "A status is stated exactly as the genealogy tool returned it. Nobody upgrades one."
+ },
+ "stance_on_inferred_links": {
+  "_note": "Assumption. How to weigh an inferred link when recommending a scope, by part class.",
+  "standard": "cost_balanced",
+  "safety_relevant": "broad",
+  "meaning": {
+   "cost_balanced": "Recommend the option that covers the inferred links (the middle option) unless its price is out of proportion to the exposure of leaving them out.",
+   "broad": "Recommend the option that also covers the lots that cannot be excluded (the broad option)."
+  }
+ },
+ "genealogy": {
+  "_note": "Assumption. How far the walk looks along a station when it lists sibling lots.",
+  "station_window_days": 5,
+  "station_window_days_at_most": 31
+ },
+ "customer_response_times": {
+  "_note": "Assumption, invented per customer code. IATF 16949 itself sets no deadline in hours or days; it says 'immediately notify' and 'minimise the cycle time'. Deadlines come from each customer's own supplier manual.",
+  "CU-A": {"acknowledge_hours": 4, "containment_hours": 24, "root_cause_days": 14},
+  "CU-B": {"acknowledge_hours": 24, "containment_hours": 48, "root_cause_days": 10},
+  "CU-C": {"acknowledge_hours": 8, "containment_hours": 24, "root_cause_days": 14},
+  "CU-D": {"acknowledge_hours": 24, "containment_hours": 72, "root_cause_days": 30},
+  "CU-E": {"acknowledge_hours": 4, "containment_hours": 24, "root_cause_days": 10},
+  "CU-F": {"acknowledge_hours": 24, "containment_hours": 48, "root_cause_days": 14},
+  "CU-G": {"acknowledge_hours": 8, "containment_hours": 48, "root_cause_days": 20},
+  "CU-H": {"acknowledge_hours": 24, "containment_hours": 24, "root_cause_days": 14}
+ },
+ "word_limits": {
+  "_note": "Assumption.",
+  "cause": 80, "option": 60, "recommendation": 120, "counter_argument": 120, "unknown": 60, "d2_problem": 80,
+  "d3_containment": 80, "d4_root_cause": 100, "handover": 40, "customer_draft": 150, "lesson": 40
+ },
+ "eight_d": {
+  "format": {
+   "d1": "Team", "d2": "Problem description", "d3": "Containment", "d4": "Root cause",
+   "d5": "Corrective action chosen", "d6": "Corrective action implemented", "d7": "Prevention", "d8": "Closure"
+  },
+  "drafted_by_the_agent": ["d1", "d2", "d3", "d4"],
+  "left_open_for_people": ["d5", "d6", "d7", "d8"],
+  "cause_status": ["suspected", "confirmed"],
+  "rule": "A cause is 'confirmed' only with at least one recorded evidence item: the id of a record a tool returned in this case. Otherwise it is 'suspected'."
+ },
+ "holds": "The limits, the confirmation window, the expiry and the delivery window are in ladder.json.",
+ "what_matters_in_this_order": [
+  "Say what is not known. A guess is shown as a guess.",
+  "Block a suspect lot while it is still in our warehouse.",
+  "Price every scope, and what the lots left out could cost.",
+  "Nothing leaves Halden without the Head of Quality Assurance."
+ ],
+ "standing_instructions": []
+}

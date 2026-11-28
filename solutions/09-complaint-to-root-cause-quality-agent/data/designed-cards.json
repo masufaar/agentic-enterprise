@@ -1,0 +1,50 @@
+{
+ "_note": "The two registry cards of this solution AS DESIGNED on 28 November 2026. They are not in the Control Tower's registry (solution 01): the registry still holds the older advisory card 'quality-traceability' and no challenger card. This file exists so that the fixed code can be run and tested against the real gateway before the cards are entered there in a later build session. No agent runs behind either card yet. The approvals shown are carried over so that the gateway will answer at all; both cards are to be approved again when they enter the registry.",
+ "agents": [
+  {
+   "id": "quality-traceability",
+   "name": "Traceability Investigator",
+   "solution": "09-complaint-to-root-cause-quality-agent",
+   "owner": "Head of Quality Assurance",
+   "purpose": "Links a customer complaint to the lots it could affect, prices three scope options by lot, states for every lot whether its genealogy link is verified, inferred or missing, and drafts the 8D report. May place a hold on a lot in Halden's warehouse within limits; the hold starts at Act with check, so the Head of Quality Assurance confirms or releases it within the stated window. It cannot confirm, release or extend a hold, touch a shipped lot or send anything.",
+   "model_class": "mid",
+   "autonomy": "act",
+   "today": "designed",
+   "approval": {"status": "approved", "approved_by": "VP Operations", "approved_on": "2026-10-30"},
+   "use_case_flags": {
+    "social_scoring": false, "biometric_identification": false, "employment_decisions": false,
+    "critical_infrastructure": false, "safety_component": false, "essential_services_access": false,
+    "interacts_with_people": false, "generates_content": true
+   },
+   "permissions": {
+    "tools": ["quality.read", "mes.read", "erp.read", "report.write", "wms.read", "scope.price", "cases.read",
+              "suite.proposal.read", "wms.hold.place"],
+    "data_classes": ["internal", "confidential"],
+    "spend_limit_eur": 0,
+    "ot_write": false
+   }
+  },
+  {
+   "id": "quality-challenger",
+   "name": "Scope Challenger",
+   "solution": "09-complaint-to-root-cause-quality-agent",
+   "owner": "Head of Quality Assurance",
+   "purpose": "Argues against a scope proposal, whether it comes from the Traceability Investigator or from the quality suite's own agent: checks the cause against the evidence, looks for a time window that is too short and for an inferred link treated as fact, and prices one alternative scope. It can read and price; it can change nothing.",
+   "model_class": "top",
+   "autonomy": "advise",
+   "today": "designed",
+   "approval": {"status": "approved", "approved_by": "VP Operations", "approved_on": null},
+   "use_case_flags": {
+    "social_scoring": false, "biometric_identification": false, "employment_decisions": false,
+    "critical_infrastructure": false, "safety_component": false, "essential_services_access": false,
+    "interacts_with_people": false, "generates_content": true
+   },
+   "permissions": {
+    "tools": ["quality.read", "mes.read", "erp.read", "wms.read", "scope.price", "cases.read", "suite.proposal.read"],
+    "data_classes": ["internal", "confidential"],
+    "spend_limit_eur": 0,
+    "ot_write": false
+   }
+  }
+ ]
+}

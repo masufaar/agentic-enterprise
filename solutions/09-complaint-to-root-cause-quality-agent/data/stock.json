@@ -1,0 +1,3482 @@
+{
+ "as_of": "2026-11-27T06:00",
+ "positions": {
+  "FL-05-0002": [
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-A",
+    "delivery": "DL-00001"
+   },
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-A",
+    "delivery": "DL-00002"
+   }
+  ],
+  "FL-09-0001": [
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-G",
+    "delivery": "DL-00003"
+   },
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-G",
+    "delivery": "DL-00004"
+   }
+  ],
+  "FL-05-0001": [
+   {
+    "location": "at_customer",
+    "qty": 260,
+    "customer": "CU-C",
+    "delivery": "DL-00005"
+   }
+  ],
+  "FL-02-0002": [
+   {
+    "location": "at_customer",
+    "qty": 460,
+    "customer": "CU-A",
+    "delivery": "DL-00006"
+   }
+  ],
+  "FL-09-0002": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-D",
+    "delivery": "DL-00007"
+   }
+  ],
+  "FL-02-0001": [
+   {
+    "location": "at_customer",
+    "qty": 60,
+    "customer": "CU-H",
+    "delivery": "DL-00008"
+   },
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-H",
+    "delivery": "DL-00009"
+   }
+  ],
+  "FL-02-0003": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-F",
+    "delivery": "DL-00010"
+   }
+  ],
+  "FL-05-0004": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-D",
+    "delivery": "DL-00011"
+   }
+  ],
+  "FL-05-0003": [
+   {
+    "location": "at_customer",
+    "qty": 160,
+    "customer": "CU-F",
+    "delivery": "DL-00012"
+   },
+   {
+    "location": "at_customer",
+    "qty": 160,
+    "customer": "CU-F",
+    "delivery": "DL-00013"
+   }
+  ],
+  "FL-09-0003": [
+   {
+    "location": "at_customer",
+    "qty": 340,
+    "customer": "CU-G",
+    "delivery": "DL-00014"
+   }
+  ],
+  "FL-09-0004": [
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-B",
+    "delivery": "DL-00015"
+   }
+  ],
+  "FL-02-0004": [
+   {
+    "location": "at_customer",
+    "qty": 160,
+    "customer": "CU-C",
+    "delivery": "DL-00016"
+   }
+  ],
+  "FL-05-0005": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-G",
+    "delivery": "DL-00017"
+   }
+  ],
+  "FL-02-0006": [
+   {
+    "location": "at_customer",
+    "qty": 160,
+    "customer": "CU-C",
+    "delivery": "DL-00018"
+   }
+  ],
+  "FL-09-0006": [
+   {
+    "location": "at_customer",
+    "qty": 400,
+    "customer": "CU-H",
+    "delivery": "DL-00019"
+   }
+  ],
+  "FL-02-0005": [
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-E",
+    "delivery": "DL-00020"
+   },
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-E",
+    "delivery": "DL-00021"
+   }
+  ],
+  "FL-09-0005": [
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-F",
+    "delivery": "DL-00022"
+   },
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-F",
+    "delivery": "DL-00023"
+   }
+  ],
+  "FL-05-0006": [
+   {
+    "location": "at_customer",
+    "qty": 380,
+    "customer": "CU-C",
+    "delivery": "DL-00024"
+   }
+  ],
+  "FL-02-0007": [
+   {
+    "location": "at_customer",
+    "qty": 440,
+    "customer": "CU-A",
+    "delivery": "DL-00025"
+   }
+  ],
+  "FL-09-0008": [
+   {
+    "location": "at_customer",
+    "qty": 320,
+    "customer": "CU-D",
+    "delivery": "DL-00026"
+   }
+  ],
+  "FL-09-0007": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-H",
+    "delivery": "DL-00027"
+   },
+   {
+    "location": "warehouse",
+    "qty": 140,
+    "site": "WH-09",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-02-0008": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-C",
+    "delivery": "DL-00028"
+   },
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-C",
+    "delivery": "DL-00029"
+   }
+  ],
+  "FL-05-0008": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-A",
+    "delivery": "DL-00030"
+   }
+  ],
+  "FL-05-0007": [
+   {
+    "location": "at_customer",
+    "qty": 340,
+    "customer": "CU-H",
+    "delivery": "DL-00031"
+   }
+  ],
+  "FL-05-0009": [
+   {
+    "location": "at_customer",
+    "qty": 420,
+    "customer": "CU-G",
+    "delivery": "DL-00032"
+   }
+  ],
+  "FL-09-0009": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-D",
+    "delivery": "DL-00033"
+   },
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-D",
+    "delivery": "DL-00034"
+   }
+  ],
+  "FL-02-0010": [
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-C",
+    "delivery": "DL-00035"
+   },
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-C",
+    "delivery": "DL-00036"
+   }
+  ],
+  "FL-09-0010": [
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-D",
+    "delivery": "DL-00037"
+   },
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-D",
+    "delivery": "DL-00038"
+   }
+  ],
+  "FL-05-0010": [
+   {
+    "location": "at_customer",
+    "qty": 440,
+    "customer": "CU-B",
+    "delivery": "DL-00039"
+   }
+  ],
+  "FL-02-0009": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-A",
+    "delivery": "DL-00040"
+   }
+  ],
+  "FL-02-0012": [
+   {
+    "location": "at_customer",
+    "qty": 380,
+    "customer": "CU-F",
+    "delivery": "DL-00041"
+   }
+  ],
+  "FL-09-0012": [
+   {
+    "location": "at_customer",
+    "qty": 260,
+    "customer": "CU-A",
+    "delivery": "DL-00042"
+   }
+  ],
+  "FL-09-0011": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-B",
+    "delivery": "DL-00043"
+   },
+   {
+    "location": "at_customer",
+    "qty": 160,
+    "customer": "CU-B",
+    "delivery": "DL-00044"
+   }
+  ],
+  "FL-05-0011": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-C",
+    "delivery": "DL-00045"
+   }
+  ],
+  "FL-05-0012": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-B",
+    "delivery": "DL-00046"
+   }
+  ],
+  "FL-02-0011": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-H",
+    "delivery": "DL-00047"
+   },
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-H",
+    "delivery": "DL-00048"
+   }
+  ],
+  "FL-02-0013": [
+   {
+    "location": "at_customer",
+    "qty": 300,
+    "customer": "CU-H",
+    "delivery": "DL-00049"
+   }
+  ],
+  "FL-09-0014": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-C",
+    "delivery": "DL-00050"
+   },
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-C",
+    "delivery": "DL-00051"
+   }
+  ],
+  "FL-05-0013": [
+   {
+    "location": "at_customer",
+    "qty": 420,
+    "customer": "CU-B",
+    "delivery": "DL-00052"
+   }
+  ],
+  "FL-09-0013": [
+   {
+    "location": "at_customer",
+    "qty": 380,
+    "customer": "CU-A",
+    "delivery": "DL-00053"
+   }
+  ],
+  "FL-02-0014": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-F",
+    "delivery": "DL-00054"
+   },
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-F",
+    "delivery": "DL-00055"
+   }
+  ],
+  "FL-05-0014": [
+   {
+    "location": "at_customer",
+    "qty": 440,
+    "customer": "CU-G",
+    "delivery": "DL-00056"
+   }
+  ],
+  "FL-02-0015": [
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-G",
+    "delivery": "DL-00057"
+   },
+   {
+    "location": "warehouse",
+    "qty": 100,
+    "site": "WH-02",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0015": [
+   {
+    "location": "at_customer",
+    "qty": 320,
+    "customer": "CU-B",
+    "delivery": "DL-00058"
+   }
+  ],
+  "FL-09-0015": [
+   {
+    "location": "at_customer",
+    "qty": 480,
+    "customer": "CU-G",
+    "delivery": "DL-00059"
+   }
+  ],
+  "FL-02-0016": [
+   {
+    "location": "at_customer",
+    "qty": 460,
+    "customer": "CU-F",
+    "delivery": "DL-00060"
+   }
+  ],
+  "FL-05-0016": [
+   {
+    "location": "at_customer",
+    "qty": 440,
+    "customer": "CU-B",
+    "delivery": "DL-00061"
+   }
+  ],
+  "FL-09-0016": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-D",
+    "delivery": "DL-00062"
+   },
+   {
+    "location": "warehouse",
+    "qty": 140,
+    "site": "WH-09",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-09-0018": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-A",
+    "delivery": "DL-00063"
+   }
+  ],
+  "FL-05-0018": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-F",
+    "delivery": "DL-00064"
+   },
+   {
+    "location": "warehouse",
+    "qty": 240,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-02-0018": [
+   {
+    "location": "at_customer",
+    "qty": 280,
+    "customer": "CU-G",
+    "delivery": "DL-00065"
+   }
+  ],
+  "FL-02-0017": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-A",
+    "delivery": "DL-00066"
+   }
+  ],
+  "FL-05-0017": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-C",
+    "delivery": "DL-00067"
+   }
+  ],
+  "FL-09-0017": [
+   {
+    "location": "at_customer",
+    "qty": 400,
+    "customer": "CU-A",
+    "delivery": "DL-00068"
+   }
+  ],
+  "FL-02-0019": [
+   {
+    "location": "at_customer",
+    "qty": 320,
+    "customer": "CU-F",
+    "delivery": "DL-00069"
+   }
+  ],
+  "FL-02-0020": [
+   {
+    "location": "at_customer",
+    "qty": 420,
+    "customer": "CU-H",
+    "delivery": "DL-00070"
+   }
+  ],
+  "FL-05-0019": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-B",
+    "delivery": "DL-00071"
+   },
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-B",
+    "delivery": "DL-00072"
+   }
+  ],
+  "FL-05-0020": [
+   {
+    "location": "at_customer",
+    "qty": 340,
+    "customer": "CU-D",
+    "delivery": "DL-00073"
+   }
+  ],
+  "FL-09-0020": [
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-H",
+    "delivery": "DL-00074"
+   }
+  ],
+  "FL-09-0019": [
+   {
+    "location": "at_customer",
+    "qty": 280,
+    "customer": "CU-F",
+    "delivery": "DL-00075"
+   }
+  ],
+  "FL-02-0022": [
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-B",
+    "delivery": "DL-00076"
+   },
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-B",
+    "delivery": "DL-00077"
+   }
+  ],
+  "FL-09-0021": [
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-G",
+    "delivery": "DL-00078"
+   },
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-G",
+    "delivery": "DL-00079"
+   }
+  ],
+  "FL-05-0022": [
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-E",
+    "delivery": "DL-00080"
+   },
+   {
+    "location": "warehouse",
+    "qty": 180,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-02-0021": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-C",
+    "delivery": "DL-00081"
+   }
+  ],
+  "FL-05-0021": [
+   {
+    "location": "at_customer",
+    "qty": 260,
+    "customer": "CU-D",
+    "delivery": "DL-00082"
+   }
+  ],
+  "FL-09-0022": [
+   {
+    "location": "at_customer",
+    "qty": 320,
+    "customer": "CU-C",
+    "delivery": "DL-00083"
+   }
+  ],
+  "FL-09-0024": [
+   {
+    "location": "at_customer",
+    "qty": 360,
+    "customer": "CU-G",
+    "delivery": "DL-00084"
+   }
+  ],
+  "FL-05-0024": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-C",
+    "delivery": "DL-00085"
+   },
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-C",
+    "delivery": "DL-00086"
+   }
+  ],
+  "FL-02-0024": [
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-B",
+    "delivery": "DL-00087"
+   }
+  ],
+  "FL-02-0023": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-E",
+    "delivery": "DL-00088"
+   },
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-E",
+    "delivery": "DL-00089"
+   }
+  ],
+  "FL-05-0023": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-C",
+    "delivery": "DL-00090"
+   }
+  ],
+  "FL-09-0023": [
+   {
+    "location": "at_customer",
+    "qty": 380,
+    "customer": "CU-B",
+    "delivery": "DL-00091"
+   }
+  ],
+  "FL-05-0026": [
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-A",
+    "delivery": "DL-00092"
+   },
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-A",
+    "delivery": "DL-00093"
+   }
+  ],
+  "FL-02-0025": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-G",
+    "delivery": "DL-00094"
+   }
+  ],
+  "FL-09-0025": [
+   {
+    "location": "at_customer",
+    "qty": 420,
+    "customer": "CU-A",
+    "delivery": "DL-00095"
+   }
+  ],
+  "FL-02-0026": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-C",
+    "delivery": "DL-00096"
+   }
+  ],
+  "FL-05-0025": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-D",
+    "delivery": "DL-00097"
+   },
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-D",
+    "delivery": "DL-00098"
+   }
+  ],
+  "FL-09-0026": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-C",
+    "delivery": "DL-00099"
+   },
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-C",
+    "delivery": "DL-00100"
+   }
+  ],
+  "FL-02-0028": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-B",
+    "delivery": "DL-00101"
+   },
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-B",
+    "delivery": "DL-00102"
+   }
+  ],
+  "FL-09-0027": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-E",
+    "delivery": "DL-00103"
+   }
+  ],
+  "FL-05-0027": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-A",
+    "delivery": "DL-00104"
+   }
+  ],
+  "FL-05-0028": [
+   {
+    "location": "at_customer",
+    "qty": 300,
+    "customer": "CU-E",
+    "delivery": "DL-00105"
+   }
+  ],
+  "FL-02-0027": [
+   {
+    "location": "at_customer",
+    "qty": 380,
+    "customer": "CU-C",
+    "delivery": "DL-00106"
+   }
+  ],
+  "FL-09-0028": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-F",
+    "delivery": "DL-00107"
+   },
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-F",
+    "delivery": "DL-00108"
+   }
+  ],
+  "FL-02-0030": [
+   {
+    "location": "at_customer",
+    "qty": 160,
+    "customer": "CU-B",
+    "delivery": "DL-00109"
+   }
+  ],
+  "FL-09-0030": [
+   {
+    "location": "at_customer",
+    "qty": 280,
+    "customer": "CU-D",
+    "delivery": "DL-00110"
+   }
+  ],
+  "FL-05-0029": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-G",
+    "delivery": "DL-00111"
+   },
+   {
+    "location": "warehouse",
+    "qty": 140,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-02-0029": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-D",
+    "delivery": "DL-00112"
+   }
+  ],
+  "FL-09-0029": [
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-G",
+    "delivery": "DL-00113"
+   },
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-G",
+    "delivery": "DL-00114"
+   }
+  ],
+  "FL-05-0030": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-H",
+    "delivery": "DL-00115"
+   },
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-H",
+    "delivery": "DL-00116"
+   }
+  ],
+  "FL-05-0031": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-G",
+    "delivery": "DL-00117"
+   }
+  ],
+  "FL-09-0032": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-B",
+    "delivery": "DL-00118"
+   },
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-B",
+    "delivery": "DL-00119"
+   }
+  ],
+  "FL-02-0032": [
+   {
+    "location": "at_customer",
+    "qty": 440,
+    "customer": "CU-E",
+    "delivery": "DL-00120"
+   }
+  ],
+  "FL-02-0031": [
+   {
+    "location": "at_customer",
+    "qty": 280,
+    "customer": "CU-B",
+    "delivery": "DL-00121"
+   }
+  ],
+  "FL-09-0031": [
+   {
+    "location": "at_customer",
+    "qty": 160,
+    "customer": "CU-H",
+    "delivery": "DL-00122"
+   }
+  ],
+  "FL-05-0032": [
+   {
+    "location": "at_customer",
+    "qty": 360,
+    "customer": "CU-D",
+    "delivery": "DL-00123"
+   }
+  ],
+  "FL-05-0033": [
+   {
+    "location": "at_customer",
+    "qty": 400,
+    "customer": "CU-H",
+    "delivery": "DL-00124"
+   }
+  ],
+  "FL-09-0033": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-H",
+    "delivery": "DL-00125"
+   },
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-H",
+    "delivery": "DL-00126"
+   }
+  ],
+  "FL-02-0034": [
+   {
+    "location": "at_customer",
+    "qty": 420,
+    "customer": "CU-F",
+    "delivery": "DL-00127"
+   }
+  ],
+  "FL-09-0034": [
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-E",
+    "delivery": "DL-00128"
+   },
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-E",
+    "delivery": "DL-00129"
+   }
+  ],
+  "FL-05-0034": [
+   {
+    "location": "at_customer",
+    "qty": 280,
+    "customer": "CU-F",
+    "delivery": "DL-00130"
+   }
+  ],
+  "FL-02-0033": [
+   {
+    "location": "at_customer",
+    "qty": 360,
+    "customer": "CU-D",
+    "delivery": "DL-00131"
+   }
+  ],
+  "FL-02-0035": [
+   {
+    "location": "at_customer",
+    "qty": 420,
+    "customer": "CU-C",
+    "delivery": "DL-00132"
+   }
+  ],
+  "FL-09-0036": [
+   {
+    "location": "at_customer",
+    "qty": 380,
+    "customer": "CU-H",
+    "delivery": "DL-00133"
+   }
+  ],
+  "FL-02-0036": [
+   {
+    "location": "at_customer",
+    "qty": 400,
+    "customer": "CU-D",
+    "delivery": "DL-00134"
+   }
+  ],
+  "FL-09-0035": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-E",
+    "delivery": "DL-00135"
+   }
+  ],
+  "FL-05-0036": [
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-G",
+    "delivery": "DL-00136"
+   },
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-G",
+    "delivery": "DL-00137"
+   }
+  ],
+  "FL-05-0035": [
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-F",
+    "delivery": "DL-00138"
+   }
+  ],
+  "FL-05-0038": [
+   {
+    "location": "at_customer",
+    "qty": 160,
+    "customer": "CU-C",
+    "delivery": "DL-00139"
+   },
+   {
+    "location": "warehouse",
+    "qty": 180,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-09-0038": [
+   {
+    "location": "at_customer",
+    "qty": 360,
+    "customer": "CU-G",
+    "delivery": "DL-00140"
+   }
+  ],
+  "FL-05-0037": [
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-C",
+    "delivery": "DL-00141"
+   },
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-C",
+    "delivery": "DL-00142"
+   }
+  ],
+  "FL-02-0038": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-H",
+    "delivery": "DL-00143"
+   }
+  ],
+  "FL-02-0037": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-A",
+    "delivery": "DL-00144"
+   },
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-A",
+    "delivery": "DL-00145"
+   }
+  ],
+  "FL-09-0037": [
+   {
+    "location": "at_customer",
+    "qty": 420,
+    "customer": "CU-A",
+    "delivery": "DL-00146"
+   }
+  ],
+  "FL-09-0039": [
+   {
+    "location": "at_customer",
+    "qty": 480,
+    "customer": "CU-A",
+    "delivery": "DL-00147"
+   }
+  ],
+  "FL-09-0040": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-F",
+    "delivery": "DL-00148"
+   }
+  ],
+  "FL-05-0040": [
+   {
+    "location": "at_customer",
+    "qty": 160,
+    "customer": "CU-G",
+    "delivery": "DL-00149"
+   }
+  ],
+  "FL-02-0040": [
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-F",
+    "delivery": "DL-00150"
+   },
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-F",
+    "delivery": "DL-00151"
+   }
+  ],
+  "FL-05-0039": [
+   {
+    "location": "at_customer",
+    "qty": 480,
+    "customer": "CU-A",
+    "delivery": "DL-00152"
+   }
+  ],
+  "FL-02-0039": [
+   {
+    "location": "at_customer",
+    "qty": 160,
+    "customer": "CU-H",
+    "delivery": "DL-00153"
+   },
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-H",
+    "delivery": "DL-00154"
+   }
+  ],
+  "FL-09-0041": [
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-B",
+    "delivery": "DL-00155"
+   },
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-B",
+    "delivery": "DL-00156"
+   }
+  ],
+  "FL-02-0041": [
+   {
+    "location": "at_customer",
+    "qty": 380,
+    "customer": "CU-A",
+    "delivery": "DL-00157"
+   }
+  ],
+  "FL-02-0042": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-D",
+    "delivery": "DL-00158"
+   }
+  ],
+  "FL-05-0042": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-B",
+    "delivery": "DL-00159"
+   }
+  ],
+  "FL-09-0042": [
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-F",
+    "delivery": "DL-00160"
+   },
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-F",
+    "delivery": "DL-00161"
+   }
+  ],
+  "FL-05-0041": [
+   {
+    "location": "at_customer",
+    "qty": 380,
+    "customer": "CU-A",
+    "delivery": "DL-00162"
+   }
+  ],
+  "FL-05-0044": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-D",
+    "delivery": "DL-00163"
+   },
+   {
+    "location": "at_customer",
+    "qty": 160,
+    "customer": "CU-D",
+    "delivery": "DL-00164"
+   }
+  ],
+  "FL-09-0044": [
+   {
+    "location": "at_customer",
+    "qty": 300,
+    "customer": "CU-A",
+    "delivery": "DL-00165"
+   }
+  ],
+  "FL-09-0043": [
+   {
+    "location": "at_customer",
+    "qty": 420,
+    "customer": "CU-G",
+    "delivery": "DL-00166"
+   }
+  ],
+  "FL-02-0043": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-B",
+    "delivery": "DL-00167"
+   }
+  ],
+  "FL-05-0043": [
+   {
+    "location": "at_customer",
+    "qty": 300,
+    "customer": "CU-A",
+    "delivery": "DL-00168"
+   }
+  ],
+  "FL-02-0044": [
+   {
+    "location": "at_customer",
+    "qty": 300,
+    "customer": "CU-G",
+    "delivery": "DL-00169"
+   }
+  ],
+  "FL-05-0045": [
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-E",
+    "delivery": "DL-00170"
+   },
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-E",
+    "delivery": "DL-00171"
+   }
+  ],
+  "FL-09-0045": [
+   {
+    "location": "at_customer",
+    "qty": 440,
+    "customer": "CU-D",
+    "delivery": "DL-00172"
+   }
+  ],
+  "FL-09-0046": [
+   {
+    "location": "at_customer",
+    "qty": 480,
+    "customer": "CU-B",
+    "delivery": "DL-00173"
+   }
+  ],
+  "FL-02-0046": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-A",
+    "delivery": "DL-00174"
+   },
+   {
+    "location": "warehouse",
+    "qty": 160,
+    "site": "WH-02",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-02-0045": [
+   {
+    "location": "at_customer",
+    "qty": 300,
+    "customer": "CU-C",
+    "delivery": "DL-00175"
+   }
+  ],
+  "FL-05-0046": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-G",
+    "delivery": "DL-00176"
+   }
+  ],
+  "FL-09-0047": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-G",
+    "delivery": "DL-00177"
+   }
+  ],
+  "FL-09-0048": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-H",
+    "delivery": "DL-00178"
+   }
+  ],
+  "FL-02-0047": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-B",
+    "delivery": "DL-00179"
+   }
+  ],
+  "FL-05-0048": [
+   {
+    "location": "at_customer",
+    "qty": 340,
+    "customer": "CU-G",
+    "delivery": "DL-00180"
+   }
+  ],
+  "FL-05-0047": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-D",
+    "delivery": "DL-00181"
+   }
+  ],
+  "FL-02-0048": [
+   {
+    "location": "at_customer",
+    "qty": 60,
+    "customer": "CU-E",
+    "delivery": "DL-00182"
+   },
+   {
+    "location": "at_customer",
+    "qty": 60,
+    "customer": "CU-E",
+    "delivery": "DL-00183"
+   }
+  ],
+  "FL-05-0050": [
+   {
+    "location": "at_customer",
+    "qty": 260,
+    "customer": "CU-G",
+    "delivery": "DL-00184"
+   }
+  ],
+  "FL-02-0049": [
+   {
+    "location": "at_customer",
+    "qty": 260,
+    "customer": "CU-C",
+    "delivery": "DL-00185"
+   }
+  ],
+  "FL-09-0049": [
+   {
+    "location": "at_customer",
+    "qty": 400,
+    "customer": "CU-G",
+    "delivery": "DL-00186"
+   }
+  ],
+  "FL-09-0050": [
+   {
+    "location": "at_customer",
+    "qty": 280,
+    "customer": "CU-A",
+    "delivery": "DL-00187"
+   }
+  ],
+  "FL-02-0050": [
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-G",
+    "delivery": "DL-00188"
+   },
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-G",
+    "delivery": "DL-00189"
+   }
+  ],
+  "FL-05-0049": [
+   {
+    "location": "at_customer",
+    "qty": 440,
+    "customer": "CU-A",
+    "delivery": "DL-00190"
+   }
+  ],
+  "FL-05-0052": [
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-D",
+    "delivery": "DL-00191"
+   },
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-D",
+    "delivery": "DL-00192"
+   }
+  ],
+  "FL-02-0051": [
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-E",
+    "delivery": "DL-00193"
+   },
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-E",
+    "delivery": "DL-00194"
+   }
+  ],
+  "FL-05-0051": [
+   {
+    "location": "at_customer",
+    "qty": 360,
+    "customer": "CU-E",
+    "delivery": "DL-00195"
+   }
+  ],
+  "FL-09-0052": [
+   {
+    "location": "at_customer",
+    "qty": 420,
+    "customer": "CU-B",
+    "delivery": "DL-00196"
+   }
+  ],
+  "FL-02-0052": [
+   {
+    "location": "at_customer",
+    "qty": 60,
+    "customer": "CU-A",
+    "delivery": "DL-00197"
+   },
+   {
+    "location": "at_customer",
+    "qty": 60,
+    "customer": "CU-A",
+    "delivery": "DL-00198"
+   }
+  ],
+  "FL-09-0051": [
+   {
+    "location": "at_customer",
+    "qty": 420,
+    "customer": "CU-C",
+    "delivery": "DL-00199"
+   }
+  ],
+  "FL-09-0054": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-C",
+    "delivery": "DL-00200"
+   }
+  ],
+  "FL-05-0054": [
+   {
+    "location": "at_customer",
+    "qty": 480,
+    "customer": "CU-B",
+    "delivery": "DL-00201"
+   }
+  ],
+  "FL-02-0053": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-F",
+    "delivery": "DL-00202"
+   }
+  ],
+  "FL-09-0053": [
+   {
+    "location": "at_customer",
+    "qty": 440,
+    "customer": "CU-C",
+    "delivery": "DL-00203"
+   }
+  ],
+  "FL-02-0054": [
+   {
+    "location": "at_customer",
+    "qty": 320,
+    "customer": "CU-G",
+    "delivery": "DL-00204"
+   }
+  ],
+  "FL-05-0053": [
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-E",
+    "delivery": "DL-00205"
+   },
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-E",
+    "delivery": "DL-00206"
+   }
+  ],
+  "FL-02-0056": [
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-D",
+    "delivery": "DL-00207"
+   },
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-D",
+    "delivery": "DL-00208"
+   }
+  ],
+  "FL-05-0055": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-A",
+    "delivery": "DL-00209"
+   },
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-A",
+    "delivery": "DL-00210"
+   }
+  ],
+  "FL-02-0055": [
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-F",
+    "delivery": "DL-00211"
+   },
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-F",
+    "delivery": "DL-00212"
+   }
+  ],
+  "FL-05-0056": [
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-F",
+    "delivery": "DL-00213"
+   },
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-F",
+    "delivery": "DL-00214"
+   }
+  ],
+  "FL-09-0056": [
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-D",
+    "delivery": "DL-00215"
+   },
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-D",
+    "delivery": "DL-00216"
+   }
+  ],
+  "FL-09-0055": [
+   {
+    "location": "at_customer",
+    "qty": 440,
+    "customer": "CU-H",
+    "delivery": "DL-00217"
+   }
+  ],
+  "FL-05-0058": [
+   {
+    "location": "warehouse",
+    "qty": 300,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0057": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-G",
+    "delivery": "DL-00218"
+   },
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-G",
+    "delivery": "DL-00219"
+   }
+  ],
+  "FL-09-0057": [
+   {
+    "location": "at_customer",
+    "qty": 360,
+    "customer": "CU-E",
+    "delivery": "DL-00220"
+   }
+  ],
+  "FL-02-0057": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-A",
+    "delivery": "DL-00221"
+   }
+  ],
+  "FL-02-0058": [
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-E",
+    "delivery": "DL-00222"
+   },
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-E",
+    "delivery": "DL-00223"
+   }
+  ],
+  "FL-09-0058": [
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-C",
+    "delivery": "DL-00224"
+   },
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-C",
+    "delivery": "DL-00225"
+   }
+  ],
+  "FL-05-0060": [
+   {
+    "location": "at_customer",
+    "qty": 260,
+    "customer": "CU-H",
+    "delivery": "DL-00226"
+   }
+  ],
+  "FL-09-0060": [
+   {
+    "location": "at_customer",
+    "qty": 480,
+    "customer": "CU-H",
+    "delivery": "DL-00227"
+   }
+  ],
+  "FL-02-0059": [
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-F",
+    "delivery": "DL-00228"
+   },
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-F",
+    "delivery": "DL-00229"
+   }
+  ],
+  "FL-09-0059": [
+   {
+    "location": "at_customer",
+    "qty": 260,
+    "customer": "CU-D",
+    "delivery": "DL-00230"
+   }
+  ],
+  "FL-02-0060": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-E",
+    "delivery": "DL-00231"
+   }
+  ],
+  "FL-05-0059": [
+   {
+    "location": "at_customer",
+    "qty": 320,
+    "customer": "CU-E",
+    "delivery": "DL-00232"
+   }
+  ],
+  "FL-02-0061": [
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-E",
+    "delivery": "DL-00233"
+   }
+  ],
+  "FL-05-0061": [
+   {
+    "location": "at_customer",
+    "qty": 280,
+    "customer": "CU-C",
+    "delivery": "DL-00234"
+   }
+  ],
+  "FL-05-0062": [
+   {
+    "location": "warehouse",
+    "qty": 240,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-09-0062": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-E",
+    "delivery": "DL-00235"
+   }
+  ],
+  "FL-09-0061": [
+   {
+    "location": "at_customer",
+    "qty": 300,
+    "customer": "CU-C",
+    "delivery": "DL-00236"
+   }
+  ],
+  "FL-02-0062": [
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-E",
+    "delivery": "DL-00237"
+   }
+  ],
+  "FL-09-0063": [
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-D",
+    "delivery": "DL-00238"
+   }
+  ],
+  "FL-09-0064": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-B",
+    "delivery": "DL-00239"
+   }
+  ],
+  "FL-02-0063": [
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-C",
+    "delivery": "DL-00240"
+   },
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-C",
+    "delivery": "DL-00241"
+   }
+  ],
+  "FL-05-0063": [
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-C",
+    "delivery": "DL-00242"
+   },
+   {
+    "location": "warehouse",
+    "qty": 200,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0064": [
+   {
+    "location": "at_customer",
+    "qty": 160,
+    "customer": "CU-A",
+    "delivery": "DL-00243"
+   },
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-A",
+    "delivery": "DL-00244"
+   }
+  ],
+  "FL-02-0064": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-A",
+    "delivery": "DL-00245"
+   }
+  ],
+  "FL-05-0065": [
+   {
+    "location": "at_customer",
+    "qty": 280,
+    "customer": "CU-A",
+    "delivery": "DL-00246"
+   }
+  ],
+  "FL-09-0065": [
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-C",
+    "delivery": "DL-00247"
+   }
+  ],
+  "FL-05-0066": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-H",
+    "delivery": "DL-00248"
+   }
+  ],
+  "FL-02-0065": [
+   {
+    "location": "warehouse",
+    "qty": 160,
+    "site": "WH-02",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-09-0066": [
+   {
+    "location": "warehouse",
+    "qty": 220,
+    "site": "WH-09",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-02-0066": [
+   {
+    "location": "at_customer",
+    "qty": 460,
+    "customer": "CU-F",
+    "delivery": "DL-00249"
+   }
+  ],
+  "FL-09-0067": [
+   {
+    "location": "warehouse",
+    "qty": 200,
+    "site": "WH-09",
+    "allocated_to": "DL-00250",
+    "due": "2026-11-27T20:00"
+   }
+  ],
+  "FL-05-0068": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-F",
+    "delivery": "DL-00251"
+   }
+  ],
+  "FL-09-0068": [
+   {
+    "location": "at_customer",
+    "qty": 440,
+    "customer": "CU-C",
+    "delivery": "DL-00252"
+   }
+  ],
+  "FL-05-0067": [
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-A",
+    "delivery": "DL-00253"
+   },
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-A",
+    "delivery": "DL-00254"
+   }
+  ],
+  "FL-02-0067": [
+   {
+    "location": "at_customer",
+    "qty": 260,
+    "customer": "CU-B",
+    "delivery": "DL-00255"
+   }
+  ],
+  "FL-02-0068": [
+   {
+    "location": "in_transit",
+    "qty": 200,
+    "customer": "CU-F",
+    "delivery": "DL-00256"
+   }
+  ],
+  "FL-09-0069": [
+   {
+    "location": "at_customer",
+    "qty": 480,
+    "customer": "CU-C",
+    "delivery": "DL-00257"
+   }
+  ],
+  "FL-02-0069": [
+   {
+    "location": "at_customer",
+    "qty": 60,
+    "customer": "CU-D",
+    "delivery": "DL-00258"
+   },
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-D",
+    "delivery": "DL-00259"
+   }
+  ],
+  "FL-02-0070": [
+   {
+    "location": "at_customer",
+    "qty": 60,
+    "customer": "CU-H",
+    "delivery": "DL-00260"
+   },
+   {
+    "location": "at_customer",
+    "qty": 60,
+    "customer": "CU-H",
+    "delivery": "DL-00261"
+   }
+  ],
+  "FL-05-0070": [
+   {
+    "location": "at_customer",
+    "qty": 60,
+    "customer": "CU-F",
+    "delivery": "DL-00262"
+   },
+   {
+    "location": "at_customer",
+    "qty": 60,
+    "customer": "CU-F",
+    "delivery": "DL-00263"
+   }
+  ],
+  "FL-09-0070": [
+   {
+    "location": "warehouse",
+    "qty": 160,
+    "site": "WH-09",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0069": [
+   {
+    "location": "warehouse",
+    "qty": 200,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-09-0072": [
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-D",
+    "delivery": "DL-00264"
+   },
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-D",
+    "delivery": "DL-00265"
+   }
+  ],
+  "FL-09-0071": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-C",
+    "delivery": "DL-00266"
+   },
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-C",
+    "delivery": "DL-00267"
+   }
+  ],
+  "FL-05-0071": [
+   {
+    "location": "at_customer",
+    "qty": 420,
+    "customer": "CU-D",
+    "delivery": "DL-00268"
+   }
+  ],
+  "FL-05-0072": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-A",
+    "delivery": "DL-00269"
+   },
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-A",
+    "delivery": "DL-00270"
+   }
+  ],
+  "FL-02-0072": [
+   {
+    "location": "at_customer",
+    "qty": 380,
+    "customer": "CU-B",
+    "delivery": "DL-00271"
+   }
+  ],
+  "FL-02-0071": [
+   {
+    "location": "at_customer",
+    "qty": 300,
+    "customer": "CU-F",
+    "delivery": "DL-00272"
+   }
+  ],
+  "FL-05-0074": [
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-E",
+    "delivery": "DL-00273"
+   },
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-E",
+    "delivery": "DL-00274"
+   }
+  ],
+  "FL-09-0073": [
+   {
+    "location": "at_customer",
+    "qty": 300,
+    "customer": "CU-H",
+    "delivery": "DL-00275"
+   }
+  ],
+  "FL-02-0073": [
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-D",
+    "delivery": "DL-00276"
+   },
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-D",
+    "delivery": "DL-00277"
+   }
+  ],
+  "FL-09-0074": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-G",
+    "delivery": "DL-00278"
+   }
+  ],
+  "FL-05-0073": [
+   {
+    "location": "at_customer",
+    "qty": 480,
+    "customer": "CU-A",
+    "delivery": "DL-00279"
+   }
+  ],
+  "FL-02-0074": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-D",
+    "delivery": "DL-00280"
+   }
+  ],
+  "FL-02-0075": [
+   {
+    "location": "at_customer",
+    "qty": 340,
+    "customer": "CU-B",
+    "delivery": "DL-00281"
+   }
+  ],
+  "FL-02-0076": [
+   {
+    "location": "at_customer",
+    "qty": 380,
+    "customer": "CU-D",
+    "delivery": "DL-00282"
+   }
+  ],
+  "FL-05-0075": [
+   {
+    "location": "at_customer",
+    "qty": 260,
+    "customer": "CU-C",
+    "delivery": "DL-00283"
+   }
+  ],
+  "FL-09-0075": [
+   {
+    "location": "at_customer",
+    "qty": 160,
+    "customer": "CU-B",
+    "delivery": "DL-00284"
+   }
+  ],
+  "FL-09-0076": [
+   {
+    "location": "at_customer",
+    "qty": 60,
+    "customer": "CU-C",
+    "delivery": "DL-00285"
+   },
+   {
+    "location": "at_customer",
+    "qty": 60,
+    "customer": "CU-C",
+    "delivery": "DL-00286"
+   }
+  ],
+  "FL-05-0076": [
+   {
+    "location": "at_customer",
+    "qty": 280,
+    "customer": "CU-F",
+    "delivery": "DL-00287"
+   }
+  ],
+  "FL-09-0077": [
+   {
+    "location": "at_customer",
+    "qty": 440,
+    "customer": "CU-E",
+    "delivery": "DL-00288"
+   }
+  ],
+  "FL-05-0077": [
+   {
+    "location": "at_customer",
+    "qty": 60,
+    "customer": "CU-E",
+    "delivery": "DL-00289"
+   },
+   {
+    "location": "at_customer",
+    "qty": 60,
+    "customer": "CU-E",
+    "delivery": "DL-00290"
+   }
+  ],
+  "FL-02-0077": [
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-E",
+    "delivery": "DL-00291"
+   }
+  ],
+  "FL-05-0078": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-G",
+    "delivery": "DL-00292"
+   }
+  ],
+  "FL-02-0078": [
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-C",
+    "delivery": "DL-00293"
+   }
+  ],
+  "FL-09-0078": [
+   {
+    "location": "at_customer",
+    "qty": 260,
+    "customer": "CU-A",
+    "delivery": "DL-00294"
+   }
+  ],
+  "FL-02-0079": [
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-D",
+    "delivery": "DL-00295"
+   },
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-D",
+    "delivery": "DL-00296"
+   }
+  ],
+  "FL-02-0080": [
+   {
+    "location": "at_customer",
+    "qty": 260,
+    "customer": "CU-G",
+    "delivery": "DL-00297"
+   }
+  ],
+  "FL-09-0080": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-G",
+    "delivery": "DL-00298"
+   },
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-G",
+    "delivery": "DL-00299"
+   }
+  ],
+  "FL-09-0079": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-A",
+    "delivery": "DL-00300"
+   },
+   {
+    "location": "warehouse",
+    "qty": 120,
+    "site": "WH-09",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0080": [
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-E",
+    "delivery": "DL-00301"
+   },
+   {
+    "location": "at_customer",
+    "qty": 100,
+    "customer": "CU-E",
+    "delivery": "DL-00302"
+   }
+  ],
+  "FL-05-0079": [
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-E",
+    "delivery": "DL-00303"
+   },
+   {
+    "location": "warehouse",
+    "qty": 200,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-02-0081": [
+   {
+    "location": "at_customer",
+    "qty": 300,
+    "customer": "CU-A",
+    "delivery": "DL-00304"
+   }
+  ],
+  "FL-05-0082": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-E",
+    "delivery": "DL-00305"
+   }
+  ],
+  "FL-09-0082": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-G",
+    "delivery": "DL-00306"
+   },
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-G",
+    "delivery": "DL-00307"
+   }
+  ],
+  "FL-09-0081": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-G",
+    "delivery": "DL-00308"
+   }
+  ],
+  "FL-05-0081": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-C",
+    "delivery": "DL-00309"
+   }
+  ],
+  "FL-02-0082": [
+   {
+    "location": "at_customer",
+    "qty": 300,
+    "customer": "CU-D",
+    "delivery": "DL-00310"
+   }
+  ],
+  "FL-09-0084": [
+   {
+    "location": "at_customer",
+    "qty": 400,
+    "customer": "CU-C",
+    "delivery": "DL-00311"
+   }
+  ],
+  "FL-05-0083": [
+   {
+    "location": "at_customer",
+    "qty": 60,
+    "customer": "CU-F",
+    "delivery": "DL-00312"
+   },
+   {
+    "location": "at_customer",
+    "qty": 60,
+    "customer": "CU-F",
+    "delivery": "DL-00313"
+   }
+  ],
+  "FL-02-0084": [
+   {
+    "location": "at_customer",
+    "qty": 440,
+    "customer": "CU-G",
+    "delivery": "DL-00314"
+   }
+  ],
+  "FL-05-0084": [
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-C",
+    "delivery": "DL-00315"
+   }
+  ],
+  "FL-02-0083": [
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-D",
+    "delivery": "DL-00316"
+   },
+   {
+    "location": "at_customer",
+    "qty": 80,
+    "customer": "CU-D",
+    "delivery": "DL-00317"
+   }
+  ],
+  "FL-09-0083": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-F",
+    "delivery": "DL-00318"
+   }
+  ],
+  "FL-09-0085": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-D",
+    "delivery": "DL-00319"
+   }
+  ],
+  "FL-02-0086": [
+   {
+    "location": "at_customer",
+    "qty": 360,
+    "customer": "CU-A",
+    "delivery": "DL-00320"
+   }
+  ],
+  "FL-09-0086": [
+   {
+    "location": "at_customer",
+    "qty": 160,
+    "customer": "CU-H",
+    "delivery": "DL-00321"
+   }
+  ],
+  "FL-02-0085": [
+   {
+    "location": "at_customer",
+    "qty": 460,
+    "customer": "CU-F",
+    "delivery": "DL-00322"
+   }
+  ],
+  "FL-05-0085": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-C",
+    "delivery": "DL-00323"
+   }
+  ],
+  "FL-05-0086": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-F",
+    "delivery": "DL-00324"
+   },
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-F",
+    "delivery": "DL-00325"
+   }
+  ],
+  "FL-09-0087": [
+   {
+    "location": "at_customer",
+    "qty": 420,
+    "customer": "CU-C",
+    "delivery": "DL-00326"
+   }
+  ],
+  "FL-02-0087": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-E",
+    "delivery": "DL-00327"
+   }
+  ],
+  "FL-09-0088": [
+   {
+    "location": "at_customer",
+    "qty": 400,
+    "customer": "CU-D",
+    "delivery": "DL-00328"
+   }
+  ],
+  "FL-02-0088": [
+   {
+    "location": "at_customer",
+    "qty": 460,
+    "customer": "CU-E",
+    "delivery": "DL-00329"
+   }
+  ],
+  "FL-05-0088": [
+   {
+    "location": "at_customer",
+    "qty": 340,
+    "customer": "CU-H",
+    "delivery": "DL-00330"
+   }
+  ],
+  "FL-05-0087": [
+   {
+    "location": "at_customer",
+    "qty": 460,
+    "customer": "CU-G",
+    "delivery": "DL-00331"
+   }
+  ],
+  "FL-02-0090": [
+   {
+    "location": "at_customer",
+    "qty": 460,
+    "customer": "CU-A",
+    "delivery": "DL-00332"
+   }
+  ],
+  "FL-05-0089": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-C",
+    "delivery": "DL-00333"
+   }
+  ],
+  "FL-09-0089": [
+   {
+    "location": "at_customer",
+    "qty": 480,
+    "customer": "CU-C",
+    "delivery": "DL-00334"
+   }
+  ],
+  "FL-02-0089": [
+   {
+    "location": "at_customer",
+    "qty": 160,
+    "customer": "CU-G",
+    "delivery": "DL-00335"
+   }
+  ],
+  "FL-09-0090": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-G",
+    "delivery": "DL-00336"
+   }
+  ],
+  "FL-05-0090": [
+   {
+    "location": "at_customer",
+    "qty": 280,
+    "customer": "CU-H",
+    "delivery": "DL-00337"
+   }
+  ],
+  "FL-05-0091": [
+   {
+    "location": "warehouse",
+    "qty": 300,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-02-0092": [
+   {
+    "location": "at_customer",
+    "qty": 140,
+    "customer": "CU-H",
+    "delivery": "DL-00338"
+   },
+   {
+    "location": "at_customer",
+    "qty": 160,
+    "customer": "CU-H",
+    "delivery": "DL-00339"
+   }
+  ],
+  "FL-09-0091": [
+   {
+    "location": "at_customer",
+    "qty": 400,
+    "customer": "CU-A",
+    "delivery": "DL-00340"
+   }
+  ],
+  "FL-02-0091": [
+   {
+    "location": "at_customer",
+    "qty": 320,
+    "customer": "CU-D",
+    "delivery": "DL-00341"
+   }
+  ],
+  "FL-05-0092": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-H",
+    "delivery": "DL-00342"
+   },
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-H",
+    "delivery": "DL-00343"
+   }
+  ],
+  "FL-09-0092": [
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-A",
+    "delivery": "DL-00344"
+   },
+   {
+    "location": "at_customer",
+    "qty": 200,
+    "customer": "CU-A",
+    "delivery": "DL-00345"
+   }
+  ],
+  "FL-02-0094": [
+   {
+    "location": "at_customer",
+    "qty": 220,
+    "customer": "CU-A",
+    "delivery": "DL-00346"
+   }
+  ],
+  "FL-09-0093": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-G",
+    "delivery": "DL-00347"
+   },
+   {
+    "location": "warehouse",
+    "qty": 240,
+    "site": "WH-09",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0094": [
+   {
+    "location": "at_customer",
+    "qty": 280,
+    "customer": "CU-C",
+    "delivery": "DL-00348"
+   }
+  ],
+  "FL-09-0094": [
+   {
+    "location": "at_customer",
+    "qty": 460,
+    "customer": "CU-D",
+    "delivery": "DL-00349"
+   }
+  ],
+  "FL-02-0093": [
+   {
+    "location": "at_customer",
+    "qty": 260,
+    "customer": "CU-E",
+    "delivery": "DL-00350"
+   }
+  ],
+  "FL-05-0093": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-B",
+    "delivery": "DL-00351"
+   }
+  ],
+  "FL-09-0096": [
+   {
+    "location": "in_transit",
+    "qty": 300,
+    "customer": "CU-C",
+    "delivery": "DL-00352"
+   }
+  ],
+  "FL-09-0095": [
+   {
+    "location": "in_transit",
+    "qty": 340,
+    "customer": "CU-H",
+    "delivery": "DL-00353"
+   }
+  ],
+  "FL-02-0095": [
+   {
+    "location": "at_customer",
+    "qty": 480,
+    "customer": "CU-E",
+    "delivery": "DL-00354"
+   }
+  ],
+  "FL-02-0096": [
+   {
+    "location": "in_transit",
+    "qty": 180,
+    "customer": "CU-A",
+    "delivery": "DL-00355"
+   }
+  ],
+  "FL-05-0096": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-A",
+    "delivery": "DL-00356"
+   }
+  ],
+  "FL-05-0095": [
+   {
+    "location": "warehouse",
+    "qty": 200,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0097": [
+   {
+    "location": "in_transit",
+    "qty": 340,
+    "customer": "CU-B",
+    "delivery": "DL-00357"
+   }
+  ],
+  "FL-02-0097": [
+   {
+    "location": "at_customer",
+    "qty": 340,
+    "customer": "CU-H",
+    "delivery": "DL-00358"
+   }
+  ],
+  "FL-09-0097": [
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-H",
+    "delivery": "DL-00359"
+   }
+  ],
+  "FL-09-0098": [
+   {
+    "location": "in_transit",
+    "qty": 420,
+    "customer": "CU-H",
+    "delivery": "DL-00360"
+   }
+  ],
+  "FL-02-0098": [
+   {
+    "location": "in_transit",
+    "qty": 260,
+    "customer": "CU-C",
+    "delivery": "DL-00361"
+   }
+  ],
+  "FL-05-0098": [
+   {
+    "location": "in_transit",
+    "qty": 340,
+    "customer": "CU-D",
+    "delivery": "DL-00362"
+   }
+  ],
+  "FL-09-0099": [
+   {
+    "location": "at_customer",
+    "qty": 120,
+    "customer": "CU-H",
+    "delivery": "DL-00363"
+   }
+  ],
+  "FL-05-0100": [
+   {
+    "location": "at_customer",
+    "qty": 320,
+    "customer": "CU-F",
+    "delivery": "DL-00364"
+   }
+  ],
+  "FL-02-0099": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-D",
+    "delivery": "DL-00365"
+   }
+  ],
+  "FL-09-0100": [
+   {
+    "location": "in_transit",
+    "qty": 260,
+    "customer": "CU-A",
+    "delivery": "DL-00366"
+   }
+  ],
+  "FL-02-0100": [
+   {
+    "location": "at_customer",
+    "qty": 380,
+    "customer": "CU-A",
+    "delivery": "DL-00367"
+   }
+  ],
+  "FL-05-0099": [
+   {
+    "location": "at_customer",
+    "qty": 440,
+    "customer": "CU-B",
+    "delivery": "DL-00368"
+   }
+  ],
+  "FL-09-0101": [
+   {
+    "location": "in_transit",
+    "qty": 280,
+    "customer": "CU-D",
+    "delivery": "DL-00369"
+   }
+  ],
+  "FL-02-0101": [
+   {
+    "location": "at_customer",
+    "qty": 360,
+    "customer": "CU-H",
+    "delivery": "DL-00370"
+   }
+  ],
+  "FL-09-0102": [
+   {
+    "location": "in_transit",
+    "qty": 380,
+    "customer": "CU-B",
+    "delivery": "DL-00371"
+   }
+  ],
+  "FL-05-0101": [
+   {
+    "location": "at_customer",
+    "qty": 320,
+    "customer": "CU-D",
+    "delivery": "DL-00372"
+   }
+  ],
+  "FL-02-0102": [
+   {
+    "location": "at_customer",
+    "qty": 240,
+    "customer": "CU-H",
+    "delivery": "DL-00373"
+   }
+  ],
+  "FL-05-0102": [
+   {
+    "location": "in_transit",
+    "qty": 220,
+    "customer": "CU-F",
+    "delivery": "DL-00374"
+   }
+  ],
+  "FL-09-0104": [
+   {
+    "location": "in_transit",
+    "qty": 240,
+    "customer": "CU-D",
+    "delivery": "DL-00375"
+   }
+  ],
+  "FL-02-0103": [
+   {
+    "location": "in_transit",
+    "qty": 460,
+    "customer": "CU-A",
+    "delivery": "DL-00376"
+   }
+  ],
+  "FL-05-0104": [
+   {
+    "location": "at_customer",
+    "qty": 180,
+    "customer": "CU-A",
+    "delivery": "DL-00377"
+   }
+  ],
+  "FL-05-0103": [
+   {
+    "location": "in_transit",
+    "qty": 140,
+    "customer": "CU-G",
+    "delivery": "DL-00378"
+   }
+  ],
+  "FL-02-0104": [
+   {
+    "location": "at_customer",
+    "qty": 280,
+    "customer": "CU-F",
+    "delivery": "DL-00379"
+   }
+  ],
+  "FL-09-0103": [
+   {
+    "location": "in_transit",
+    "qty": 280,
+    "customer": "CU-D",
+    "delivery": "DL-00380"
+   }
+  ],
+  "FL-09-0105": [
+   {
+    "location": "warehouse",
+    "qty": 200,
+    "site": "WH-09",
+    "allocated_to": "DL-00381",
+    "due": "2026-11-27T20:00"
+   }
+  ],
+  "FL-09-0106": [
+   {
+    "location": "warehouse",
+    "qty": 180,
+    "site": "WH-09",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0105": [
+   {
+    "location": "warehouse",
+    "qty": 240,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-02-0105": [
+   {
+    "location": "warehouse",
+    "qty": 260,
+    "site": "WH-02",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0106": [
+   {
+    "location": "warehouse",
+    "qty": 340,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-02-0106": [
+   {
+    "location": "warehouse",
+    "qty": 220,
+    "site": "WH-02",
+    "allocated_to": "DL-00382",
+    "due": "2026-12-01T04:00"
+   }
+  ],
+  "FL-02-0107": [
+   {
+    "location": "warehouse",
+    "qty": 400,
+    "site": "WH-02",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-09-0108": [
+   {
+    "location": "warehouse",
+    "qty": 120,
+    "site": "WH-09",
+    "allocated_to": "DL-00383",
+    "due": "2026-11-30T17:00"
+   }
+  ],
+  "FL-09-0107": [
+   {
+    "location": "warehouse",
+    "qty": 460,
+    "site": "WH-09",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-02-0108": [
+   {
+    "location": "warehouse",
+    "qty": 480,
+    "site": "WH-02",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0107": [
+   {
+    "location": "warehouse",
+    "qty": 420,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0108": [
+   {
+    "location": "warehouse",
+    "qty": 460,
+    "site": "WH-05",
+    "allocated_to": "DL-00384",
+    "due": "2026-12-01T11:00"
+   }
+  ],
+  "FL-02-0109": [
+   {
+    "location": "warehouse",
+    "qty": 300,
+    "site": "WH-02",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-09-0109": [
+   {
+    "location": "warehouse",
+    "qty": 140,
+    "site": "WH-09",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0110": [
+   {
+    "location": "warehouse",
+    "qty": 440,
+    "site": "WH-05",
+    "allocated_to": "DL-00385",
+    "due": "2026-11-30T01:00"
+   }
+  ],
+  "FL-09-0110": [
+   {
+    "location": "warehouse",
+    "qty": 380,
+    "site": "WH-09",
+    "allocated_to": "DL-00386",
+    "due": "2026-11-27T17:00"
+   }
+  ],
+  "FL-05-0109": [
+   {
+    "location": "warehouse",
+    "qty": 220,
+    "site": "WH-05",
+    "allocated_to": "DL-00387",
+    "due": "2026-11-28T22:00"
+   }
+  ],
+  "FL-02-0110": [
+   {
+    "location": "warehouse",
+    "qty": 120,
+    "site": "WH-02",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0112": [
+   {
+    "location": "warehouse",
+    "qty": 400,
+    "site": "WH-05",
+    "allocated_to": "DL-00388",
+    "due": "2026-11-30T16:00"
+   }
+  ],
+  "FL-09-0112": [
+   {
+    "location": "warehouse",
+    "qty": 440,
+    "site": "WH-09",
+    "allocated_to": "DL-00389",
+    "due": "2026-11-30T10:00"
+   }
+  ],
+  "FL-02-0112": [
+   {
+    "location": "warehouse",
+    "qty": 280,
+    "site": "WH-02",
+    "allocated_to": "DL-00390",
+    "due": "2026-11-28T17:00"
+   }
+  ],
+  "FL-09-0111": [
+   {
+    "location": "warehouse",
+    "qty": 360,
+    "site": "WH-09",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-02-0111": [
+   {
+    "location": "warehouse",
+    "qty": 460,
+    "site": "WH-02",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0111": [
+   {
+    "location": "warehouse",
+    "qty": 140,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0114": [
+   {
+    "location": "warehouse",
+    "qty": 240,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-09-0113": [
+   {
+    "location": "warehouse",
+    "qty": 340,
+    "site": "WH-09",
+    "allocated_to": "DL-00391",
+    "due": "2026-11-30T14:00"
+   }
+  ],
+  "FL-02-0114": [
+   {
+    "location": "warehouse",
+    "qty": 140,
+    "site": "WH-02",
+    "allocated_to": "DL-00392",
+    "due": "2026-11-28T08:00"
+   }
+  ],
+  "FL-02-0113": [
+   {
+    "location": "warehouse",
+    "qty": 300,
+    "site": "WH-02",
+    "allocated_to": "DL-00393",
+    "due": "2026-11-28T09:00"
+   }
+  ],
+  "FL-09-0114": [
+   {
+    "location": "warehouse",
+    "qty": 280,
+    "site": "WH-09",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0113": [
+   {
+    "location": "warehouse",
+    "qty": 240,
+    "site": "WH-05",
+    "allocated_to": "DL-00394",
+    "due": "2026-11-28T22:00"
+   }
+  ],
+  "FL-02-0115": [
+   {
+    "location": "warehouse",
+    "qty": 120,
+    "site": "WH-02",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-09-0115": [
+   {
+    "location": "warehouse",
+    "qty": 440,
+    "site": "WH-09",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-02-0116": [
+   {
+    "location": "warehouse",
+    "qty": 120,
+    "site": "WH-02",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-09-0116": [
+   {
+    "location": "warehouse",
+    "qty": 160,
+    "site": "WH-09",
+    "allocated_to": "DL-00395",
+    "due": "2026-12-01T07:00"
+   }
+  ],
+  "FL-05-0115": [
+   {
+    "location": "warehouse",
+    "qty": 320,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0116": [
+   {
+    "location": "warehouse",
+    "qty": 480,
+    "site": "WH-05",
+    "allocated_to": "DL-00396",
+    "due": "2026-11-27T12:00"
+   }
+  ],
+  "FL-02-0118": [
+   {
+    "location": "warehouse",
+    "qty": 120,
+    "site": "WH-02",
+    "allocated_to": "DL-00397",
+    "due": "2026-11-27T16:00"
+   }
+  ],
+  "FL-09-0117": [
+   {
+    "location": "warehouse",
+    "qty": 220,
+    "site": "WH-09",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0117": [
+   {
+    "location": "warehouse",
+    "qty": 480,
+    "site": "WH-05",
+    "allocated_to": "DL-00398",
+    "due": "2026-11-29T09:00"
+   }
+  ],
+  "FL-02-0117": [
+   {
+    "location": "warehouse",
+    "qty": 340,
+    "site": "WH-02",
+    "allocated_to": "DL-00399",
+    "due": "2026-11-28T10:00"
+   }
+  ],
+  "FL-05-0118": [
+   {
+    "location": "warehouse",
+    "qty": 160,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-09-0118": [
+   {
+    "location": "warehouse",
+    "qty": 220,
+    "site": "WH-09",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-09-0120": [
+   {
+    "location": "warehouse",
+    "qty": 340,
+    "site": "WH-09",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-09-0119": [
+   {
+    "location": "warehouse",
+    "qty": 380,
+    "site": "WH-09",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0119": [
+   {
+    "location": "warehouse",
+    "qty": 240,
+    "site": "WH-05",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-05-0120": [
+   {
+    "location": "warehouse",
+    "qty": 160,
+    "site": "WH-05",
+    "allocated_to": "DL-00400",
+    "due": "2026-11-29T05:00"
+   }
+  ],
+  "FL-02-0120": [
+   {
+    "location": "warehouse",
+    "qty": 140,
+    "site": "WH-02",
+    "allocated_to": null,
+    "due": null
+   }
+  ],
+  "FL-02-0119": [
+   {
+    "location": "warehouse",
+    "qty": 260,
+    "site": "WH-02",
+    "allocated_to": null,
+    "due": null
+   }
+  ]
+ }
+}

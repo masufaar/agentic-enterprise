@@ -1,0 +1,17 @@
+{
+ "title": "A loose fastening, and a station that had been drifting",
+ "question": "Which lots does this complaint reach, what does each scope cost, and what is blocked now?",
+ "case": "CASE-0243",
+ "now": "2026-11-27T08:00",
+ "steps": [
+  {
+   "investigate": "QC-2026-0243"
+  },
+  {
+   "challenge": "investigator"
+  },
+  {
+   "page": true
+  }
+ ]
+}
