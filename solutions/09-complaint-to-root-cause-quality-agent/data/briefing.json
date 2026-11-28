@@ -1,6 +1,6 @@
 {
- "_note": "The company briefing for solution 09. It steers the two agents (designed, not built) without a code change. Every threshold, time and limit in it is an assumption for the fictional company Halden Industrial.",
- "version": "2026-11-28.1",
+ "_note": "The company briefing for solution 09. It steers the two agents without a code change: every section of it is put into their instructions at the start of a run, and the hand-in checks read its word limits and its stance. Every threshold, time and limit in it is an assumption for the fictional company Halden Industrial.",
+ "version": "2026-11-28.2",
  "company": "Halden Industrial makes machined and assembled components for drive units, power modules and sensor packs, for business customers in rail, energy and utilities. No casting. Complaints are recorded in the quality system (Hethwick Quality Records), batch genealogy and process data in the shop-floor system (Tarnwell Shopfloor), shipments and costs in the ERP (Fenmark MRP), stock and holds in the warehouse system (Garrowby Warehouse). All four names are invented and no real system is connected.",
  "who_decides": {
   "role": "Head of Quality Assurance",
@@ -40,7 +40,8 @@
  "word_limits": {
   "_note": "Assumption.",
   "cause": 80, "option": 60, "recommendation": 120, "counter_argument": 120, "unknown": 60, "d2_problem": 80,
-  "d3_containment": 80, "d4_root_cause": 100, "handover": 40, "customer_draft": 150, "lesson": 40
+  "d3_containment": 80, "d4_root_cause": 100, "handover": 40, "customer_draft": 150, "lesson": 40,
+  "what_changed": 60, "deviation_from_stance": 40, "settling_check": 40, "reach_of_the_broad_option": 60, "release_reason": 40
  },
  "eight_d": {
   "format": {

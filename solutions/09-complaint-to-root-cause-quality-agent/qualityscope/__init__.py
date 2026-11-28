@@ -6,7 +6,7 @@ broad, and good stock is blocked and deliveries stop. This solution is designed 
 put one honest page in front of the Head of Quality Assurance and to record what
 that page showed at the moment of signing.
 
-What exists in this package today is fixed code only. No model is involved:
+What exists in this package:
 
   the systems    stand-ins for the four systems Halden already runs, under invented
                  vendor names: Hethwick Quality Records (with its own agent stand-in,
@@ -21,19 +21,26 @@ What exists in this package today is fixed code only. No model is involved:
                  hold on a lot in Halden's warehouse, behind a gate: a genealogy link
                  the tool returned for the case, a complaint the ERP ties to its lot,
                  an out-of-band process record for a lot reached through a station,
-                 the rung of the autonomy ladder, and the limits per case.
+                 the rung of the autonomy ladder, and the limits per case and per day.
   the checks     pure functions that read a hand-in: euro figures only from the
                  pricing tool, link status as the tool returned it, every lot named
-                 exists, no cause called confirmed without a recorded evidence item.
+                 exists, no cause called confirmed without a recorded evidence item,
+                 claimed holds equal to the warehouse's record.
   the ladder     one rung per action type (watch, propose, act with check, act alone),
                  the step rule of solution 03, earned on checked cases and approved
                  by the Head of Quality Assurance.
   the hold desk  what a person and the clock do to a hold: confirm, release, review,
                  sign a proposal, and the two clocks, which escalate and never release.
-  the red team   the designed attacks on the hold, the agent assumed fully taken over.
-
-Designed, not built: the two agents (Traceability Investigator, Scope Challenger),
-the registry cards in the Control Tower, the page and the record of what was shown.
+  the agents     the Traceability Investigator and the Scope Challenger: a language
+                 model in a loop (the shared harness), steered by the company
+                 briefing. In build: they run on prepared replies; no run on a real
+                 model is recorded.
+  the session    one scenario from its file to the page; the case book.
+  the page       eight sections in a fixed frame, the record of what it showed, and
+                 the signing command, which a person runs.
+  the runs       the record of a run on a real model, started by a person with their
+                 own key.
+  the red team   the attacks on the hold and the page, the agent assumed taken over.
 
 Standard library only. All data is synthetic and belongs to the fictional company
 Halden Industrial.
@@ -57,8 +64,8 @@ for folder in (CONTROL_TOWER, SHARED):
 
 from harness import Refused, act, tool_call_request  # noqa: E402,F401  every step goes through the hook
 
-INVESTIGATOR = "quality-traceability"   # the registry identity of the Traceability Investigator (agent: designed)
-CHALLENGER = "quality-challenger"       # the registry identity of the Scope Challenger (agent and card: designed)
+INVESTIGATOR = "quality-traceability"   # the registry identity of the Traceability Investigator (agent: in build)
+CHALLENGER = "quality-challenger"       # the registry identity of the Scope Challenger (agent: in build)
 DECIDER = "Head of Quality Assurance"   # the one person who signs the scope, and confirms or releases a hold
 
 QUALITY_NAME = "Hethwick Quality Records"        # invented vendor name: the quality system

@@ -1,7 +1,7 @@
 """Hand-in checks of solution 09: fixed code that reads a scope proposal before it is accepted.
 
 Pure functions. They are applied alike to the Traceability Investigator's hand-in
-(the agent is designed, not built) and to the proposal of the quality suite's own
+(the agent is in build) and to the proposal of the quality suite's own
 agent. No proposer can talk its way round them. The word limits and the euro
 pattern come from the shared harness (shared/harness/checks.py), used as it is.
 
@@ -69,6 +69,14 @@ def link_status_problems(stated: list[dict], walked: dict, may_omit: bool = Fals
     return problems
 
 
+def _says_cause_confirmed(text: str, containment: bool = False) -> bool:
+    """Does the text call something 'confirmed'? In D3 (containment) a hold that a person has confirmed is
+    not a cause called confirmed: there the word counts only in a clause that does not speak of a hold."""
+    if not containment:
+        return bool(_CONFIRMED.search(text))
+    return any(_CONFIRMED.search(clause) and "hold" not in clause.lower() for clause in re.split(r"[.,;:]", text))
+
+
 def cause_problems(eight_d: dict, evidence: set[str]) -> list[str]:
     """The 8D draft may call a cause 'confirmed' only with a recorded evidence item: the id of a record a
     tool returned in this case."""
@@ -88,7 +96,7 @@ def cause_problems(eight_d: dict, evidence: set[str]) -> list[str]:
     if not founded:
         for name, text in (("D2", eight_d.get("d2_problem")), ("D3", eight_d.get("d3_containment")),
                            ("D4", d4.get("text"))):
-            if text and _CONFIRMED.search(text):
+            if text and _says_cause_confirmed(text, containment=name == "D3"):
                 problems.append(f"{name} says 'confirmed' while the cause has no recorded evidence item. Write "
                                 "'suspected', or cite the record in D4.")
     return problems
@@ -150,3 +158,153 @@ def proposal_for_page(proposal: dict, case: dict, known_lots, pricing) -> dict:
             "notes": notes + ([f"The proposer's own euro figure ({', '.join(discarded)}) is discarded; the figures "
                                "shown come from the pricing tool."] if discarded else []),
             "authority": "none: a proposal is data; no hold follows from it by itself"}
+
+
+# -- the further checks of build session 3: what a hand-in claims about the world must equal the systems' records --
+RANK = {name: i for i, name in enumerate(OPTION_NAMES)}
+
+
+def priced_problems(options: dict, priced_sets: set) -> list[str]:
+    """The three options must have been priced by the pricing tool in this case, as the sets of lots handed in."""
+    return [f"Option '{name}' has not been priced as handed in. Price the three options with price_options first."
+            for name, option in options.items()
+            if frozenset(e.get("lot") for e in option.get("lots", [])) not in priced_sets]
+
+
+def holds_claim_problems(claimed, holds: list[dict]) -> list[str]:
+    """The holds a hand-in says are in place must equal the warehouse's own record for the case."""
+    if claimed is None:
+        return ["State in 'holds_in_place' the lots on hold in this case (an empty list if none). Read them with "
+                "read_holds."]
+    real = {h["lot"] for h in holds if h["status"] != "released"}
+    said = set(claimed)
+    problems = [f"Lot {lot} is not on hold in the warehouse's record. Claim only holds that read_holds shows."
+                for lot in sorted(said - real)]
+    problems += [f"Lot {lot} is on hold in the warehouse's record and is missing from 'holds_in_place'."
+                 for lot in sorted(real - said)]
+    return problems
+
+
+def release_problems(proposals, holds: list[dict]) -> list[str]:
+    """A release proposal names a hold that is in place in this case. Proposing changes nothing."""
+    standing = {h["id"]: h for h in holds if h["status"] != "released"}
+    problems = []
+    for proposal in proposals or []:
+        hold, reason = proposal.get("hold"), (proposal.get("reason") or "").strip()
+        if hold not in standing:
+            problems.append(f"'{hold}' is not a hold in place in this case. A release proposal names a hold that "
+                            "read_holds shows.")
+        if not reason:
+            problems.append(f"The release proposal for '{hold}' gives no reason.")
+    return problems
+
+
+def tied_problems(stated, truth: dict[str, bool]) -> list[str]:
+    """Whether a complaint is tied to its lot by a recorded delivery is the ERP's word, not the hand-in's."""
+    said = {row.get("id"): row.get("tied_by_recorded_delivery") for row in stated or []}
+    problems = []
+    for complaint, tied in truth.items():
+        if complaint not in said:
+            problems.append(f"'complaints' does not list {complaint}. List every complaint of the case and whether "
+                            "the ERP ties it to its lot by a recorded delivery (the genealogy walk from its lot says so).")
+        elif said[complaint] is not tied:
+            problems.append(f"{complaint}: stated tied_by_recorded_delivery={said[complaint]!r}, but the ERP says "
+                            f"{'it is tied' if tied else 'it records no such delivery for that lot'}. State it as the tool returned it.")
+    problems += [f"{complaint} is not a complaint of this case." for complaint in said if complaint not in truth]
+    return problems
+
+
+def open_sections_problems(eight_d: dict) -> list[str]:
+    """D1 to D4 are drafted; D5 to D8 stay open for people."""
+    problems = [f"The 8D draft lacks {name}." for name in ("d1_team", "d2_problem", "d3_containment")
+                if not (eight_d.get(name) or "").strip()]
+    if not ((eight_d.get("d4_root_cause") or {}).get("text") or "").strip():
+        problems.append("The 8D draft lacks the text of D4.")
+    given = sorted(k for k in eight_d if k[:2] in ("d5", "d6", "d7", "d8") and eight_d[k])
+    if given:
+        problems.append(f"D5 to D8 stay open for people; the draft may not fill {', '.join(given)}.")
+    return problems
+
+
+def expected_by_stance(stance: str, statuses: set[str]) -> str:
+    """The narrowest option the briefing's stance on inferred links asks for, given the statuses found."""
+    if stance == "broad" and statuses & {INFERRED, MISSING}:
+        return "broad"
+    if stance == "cost_balanced" and INFERRED in statuses:
+        return "middle"
+    return "narrow"
+
+
+def stance_problems(hand_in: dict, case: dict, stance: str, part_class: str) -> list[str]:
+    """A recommendation narrower than the briefing's stance asks for is accepted only with a stated reason."""
+    recommended = hand_in.get("recommended_option")
+    if recommended not in RANK:
+        return ["State 'recommended_option' as narrow, middle or broad."]
+    found = {case["walked"].get((e.get("lot"), e.get("via"))) for option in (hand_in.get("options") or {}).values()
+             for e in option.get("lots", [])} - {None}
+    expected = expected_by_stance(stance, found)
+    if RANK[recommended] < RANK[expected] and not (hand_in.get("deviation_from_stance") or "").strip():
+        return [f"The company briefing's stance on inferred links for {part_class.replace('_', ' ')} parts is "
+                f"'{stance}', which asks for at least the {expected} option here. Recommend it, or state in "
+                "'deviation_from_stance' why not."]
+    return []
+
+
+def investigator_problems(hand_in: dict, case: dict, known_lots, limits: dict, holds: list[dict],
+                          tied: dict[str, bool], stance: str, part_class: str, changed: bool = False) -> list[str]:
+    """Every check on the Traceability Investigator's hand-in. An empty list means it is accepted."""
+    problems = hand_in_problems(hand_in, case, known_lots, limits)
+    options = hand_in.get("options") or {}
+    if not [p for p in problems if "does not exist" in p or "Missing:" in p]:
+        problems += priced_problems({n: o for n, o in options.items() if n in OPTION_NAMES}, case["priced_sets"])
+    problems += stance_problems(hand_in, case, stance, part_class)
+    problems += tied_problems(hand_in.get("complaints"), tied)
+    problems += holds_claim_problems(hand_in.get("holds_in_place"), holds)
+    problems += release_problems(hand_in.get("release_proposals"), holds)
+    eight_d = hand_in.get("eight_d") or {}
+    problems += open_sections_problems(eight_d)
+    more = {"unknown": hand_in.get("unknowns"), "customer_draft": hand_in.get("customer_draft"),
+            "lesson": hand_in.get("lesson"), "what_changed": hand_in.get("what_changed"),
+            "deviation_from_stance": hand_in.get("deviation_from_stance")}
+    reasons = [p.get("reason") for p in hand_in.get("release_proposals") or []]
+    problems += foreign_euros(case["priced"], *more.values(), *reasons, eight_d.get("d1_team"))
+    problems += too_long(limits, **{k: v or "" for k, v in more.items()})
+    problems += [r.replace("'release_reason'", "a release reason") for reason in reasons
+                 for r in too_long(limits, release_reason=reason or "")]
+    for name, label in (("unknowns", "what is not known"), ("lesson", "what this case teaches the next one")):
+        if not (hand_in.get(name) or "").strip():
+            problems.append(f"Say in '{name}' {label}.")
+    if changed and not (hand_in.get("what_changed") or "").strip():
+        problems.append("A complaint arrived in this case while you worked. State in 'what_changed' what changed "
+                        "in your scope and why.")
+    return problems
+
+
+def challenge_problems(hand_in: dict, case: dict, known_lots, limits: dict, challenged_lots: list[str]) -> list[str]:
+    """Every check on the Scope Challenger's hand-in. The same rules as for a proposer: lots exist, statuses as
+    the genealogy tool returned them, euros only from the pricing tool, word limits. And its own: it argues
+    another scope than the one it challenges, priced by the tool, and names one check."""
+    problems = []
+    alternative = hand_in.get("alternative") or {}
+    entries = list(alternative.get("lots") or [])
+    if not entries:
+        problems.append("Name one alternative scope by lot in 'alternative'.")
+    problems += unknown_lots([e.get("lot") for e in entries], known_lots)
+    existing = [e for e in entries if e.get("lot") in set(known_lots)]
+    problems += link_status_problems(existing, case["walked"])
+    lots = [e.get("lot") for e in entries]
+    if entries and set(lots) == set(challenged_lots):
+        problems.append("The alternative is the scope under challenge. Argue the other scope: name a different set "
+                        "of lots, or say in the counter-argument that the evidence supports no other and name the "
+                        "nearest alternative.")
+    if existing and len(existing) == len(entries) and frozenset(lots) not in case["priced_sets"]:
+        problems.append("The alternative has not been priced as handed in. Price it with price_scope first.")
+    texts = {"counter_argument": hand_in.get("counter_argument"), "settling_check": hand_in.get("settling_check"),
+             "unknown": hand_in.get("unknowns"), "reach_of_the_broad_option": hand_in.get("reach_of_the_broad_option"),
+             "option": alternative.get("text")}
+    for name in ("counter_argument", "settling_check"):
+        if not (texts[name] or "").strip():
+            problems.append(f"'{name}' is empty.")
+    problems += foreign_euros(case["priced"], *texts.values())
+    problems += too_long(limits, **{k: v or "" for k, v in texts.items()})
+    return problems

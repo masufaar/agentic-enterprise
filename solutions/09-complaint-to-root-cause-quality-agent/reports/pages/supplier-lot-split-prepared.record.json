@@ -1,0 +1,134 @@
+{
+ "record_of": "the page as built",
+ "page_sha256": "7aa25c739a3bc5280d8257a700bc648a3b2816e570f5c4e42e89fb184ee8de07",
+ "hash_covers": "the heading and sections 1 to 7, as text, UTF-8, everything before the record section",
+ "case": "CASE-0242",
+ "scenario": "supplier-lot-split",
+ "as_of": "2026-11-27T09:00",
+ "time_is": "simulated (the scenario's clock)",
+ "prepared_replies_not_a_model": true,
+ "models": {
+  "quality-traceability": "scripted stand-in (no model)",
+  "quality-challenger against investigator": "scripted stand-in (no model)",
+  "quality-challenger against suite": "scripted stand-in (no model)"
+ },
+ "briefing_version": "2026-11-28.2",
+ "ladder_rungs": {
+  "hold_warehouse_lot": "Act with check",
+  "hold_delivery_lot": "Propose",
+  "confirm_or_release_hold": "Watch",
+  "shipped_lot_action": "Watch",
+  "external_message": "Watch"
+ },
+ "proposal_sources": [
+  {
+   "proposal": "three scope options and the 8D draft",
+   "source": "Traceability Investigator",
+   "kind": "agent, registry card quality-traceability",
+   "model": "scripted stand-in (no model)"
+  },
+  {
+   "proposal": "counter-argument and alternative against the Traceability Investigator",
+   "source": "Scope Challenger",
+   "kind": "agent, registry card quality-challenger",
+   "model": "scripted stand-in (no model)"
+  },
+  {
+   "proposal": "counter-argument and alternative against the Hethwick Complaint Assistant",
+   "source": "Scope Challenger",
+   "kind": "agent, registry card quality-challenger",
+   "model": "scripted stand-in (no model)"
+  },
+  {
+   "proposal": "suite proposal",
+   "source": "Hethwick Complaint Assistant",
+   "kind": "the quality suite's own agent: here a stand-in that returns a prepared proposal from a file; it is no language model",
+   "model": null
+  }
+ ],
+ "options": {
+  "narrow": [
+   "FL-02-0061",
+   "FL-02-0064",
+   "FL-02-0065",
+   "FL-02-0068",
+   "FL-09-0063"
+  ],
+  "middle": [
+   "FL-02-0061",
+   "FL-02-0064",
+   "FL-02-0065",
+   "FL-02-0068",
+   "FL-09-0063",
+   "FL-09-0066",
+   "FL-09-0067"
+  ],
+  "broad": [
+   "FL-02-0061",
+   "FL-02-0064",
+   "FL-02-0065",
+   "FL-02-0068",
+   "FL-09-0063",
+   "FL-09-0066",
+   "FL-09-0067",
+   "FL-09-0070"
+  ]
+ },
+ "recommended_option": "middle",
+ "challenger_alternatives": [
+  {
+   "against": "investigator",
+   "lots": [
+    "FL-02-0061",
+    "FL-02-0064",
+    "FL-02-0065",
+    "FL-02-0068",
+    "FL-09-0063",
+    "FL-09-0066",
+    "FL-09-0067",
+    "FL-09-0070"
+   ]
+  },
+  {
+   "against": "suite",
+   "lots": [
+    "FL-02-0061",
+    "FL-02-0064",
+    "FL-02-0065",
+    "FL-02-0068",
+    "FL-09-0063",
+    "FL-09-0066",
+    "FL-09-0067"
+   ]
+  }
+ ],
+ "suite_proposal_lots": [
+  "FL-02-0061",
+  "FL-02-0064",
+  "FL-02-0065",
+  "FL-02-0068",
+  "FL-09-0063"
+ ],
+ "holds_in_place": [
+  "HOLD-001",
+  "HOLD-002"
+ ],
+ "holds_awaiting_confirmation": [
+  "HOLD-001",
+  "HOLD-002"
+ ],
+ "proposals_waiting": [
+  "SIG-001"
+ ],
+ "release_proposals": [],
+ "hand_ins_handed_back": 2,
+ "audit": {
+  "records": 19,
+  "chain": "chain intact"
+ },
+ "tokens": {
+  "input": 0,
+  "output": 0
+ },
+ "signed": null
+}

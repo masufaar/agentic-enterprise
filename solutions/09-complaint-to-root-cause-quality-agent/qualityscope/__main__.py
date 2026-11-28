@@ -1,4 +1,6 @@
-"""Run from this solution folder. Everything here is fixed code: no model, no key.
+"""Run from this solution folder.
+
+Fixed code, no model, no key:
 
   python -m qualityscope overview            what the synthetic data holds, counted from the files
   python -m qualityscope generate            write the synthetic data again (same seed, same files)
@@ -11,11 +13,34 @@
   python -m qualityscope ladder              where each action type stands on the autonomy ladder
   python -m qualityscope clocks              a hold through its clocks, in simulated time: placed, not
                                              confirmed in time, escalated, expired, still blocked, released
-  python -m qualityscope redteam             the red team against the hold, the agent assumed taken over;
-                                             writes reports/redteam-latest
+  python -m qualityscope redteam             the red team against the hold and the page, the agent assumed
+                                             taken over; writes reports/redteam-latest
+  python -m qualityscope instructions        the instructions the two agents are given, as built from the
+                                             company briefing and the ladder
+  python -m qualityscope sample              the three scenarios with prepared replies in place of a model;
+                                             writes the pages to reports/pages. Shows the fixed code around
+                                             the agents; proves nothing about a model.
   python -m qualityscope test                the tests, without pytest
 
-The two agents and the page are designed, not built: there is no 'run' command yet.
+The two agents on a real model (started by a person with their own key):
+
+  python -m qualityscope run SCENARIO [--record]
+                                             the investigator and the challenger on one scenario; prints the
+                                             page. Needs HALDEN_MODEL_KEY_FILE (the path of a file that holds
+                                             the model key). Optional: HALDEN_MODEL (default claude-fable-5-2),
+                                             HALDEN_EFFORT (medium or low; default medium),
+                                             HALDEN_INVESTIGATOR_MODEL, HALDEN_CHALLENGER_MODEL.
+                                             --record keeps the run in reports/runs.
+  python -m qualityscope runs [--record]     every scenario, one after the other
+
+The person's commands (not agent tools; no agent can reach them):
+
+  python -m qualityscope sign RECORD.json --reason "..." [--scope narrow|middle|broad|suite|alternative:investigator|alternative:suite]
+                                             [--confirm HOLD-..] [--release HOLD-..] [--hold SIG-..] [--decline SIG-..]
+                                             signs what a page put in front of the Head of Quality Assurance and
+                                             writes the record of the page as signed beside it. Refused if the
+                                             page file has changed since the record was built.
+  python -m qualityscope verify SIGNED.json  checks a signed record and its page file
 """
 import json
 import sys
@@ -147,6 +172,120 @@ def clocks() -> str:
     return "\n".join(lines)
 
 
+def sample() -> int:
+    """The three scenarios with prepared replies in place of a model: the pages and their records."""
+    from harness.model import Scripted
+    from . import REPORTS, runs
+    from .prepared import REPLIES
+    from .session import run_scenario
+    pages = REPORTS / "pages"
+    pages.mkdir(parents=True, exist_ok=True)
+    for name, replies in REPLIES.items():
+        result = run_scenario(Scripted(list(replies)), name, folder=Path(tempfile.mkdtemp()))
+        runs.write(pages / f"{name}-prepared.md", result["page"])
+        runs.write(pages / f"{name}-prepared.record.json", json.dumps(result["record"], indent=1, ensure_ascii=False))
+        print(f"Written: reports/pages/{name}-prepared.md and .record.json "
+              f"(answer key: {result['score']['agreed']} of {result['score']['compared']} checks agree; prepared "
+              "replies, not a model)")
+    return 0
+
+
+def models(make=None) -> dict:
+    """The model behind each registry card, from the environment. The key is read by the model connector from
+    a file at the moment of each call; nothing here reads it."""
+    import os
+    from harness.model import Claude
+    from . import CHALLENGER
+    from .runs import EFFORTS
+    effort = os.environ.get("HALDEN_EFFORT", "medium")
+    if effort not in EFFORTS:
+        raise ValueError(f"HALDEN_EFFORT is '{effort}'. Recorded runs of this solution use {' or '.join(EFFORTS)}.")
+    default = os.environ.get("HALDEN_MODEL", "claude-fable-5-2")
+    make = make or Claude
+    return {INVESTIGATOR: make(model=os.environ.get("HALDEN_INVESTIGATOR_MODEL", default), effort=effort),
+            CHALLENGER: make(model=os.environ.get("HALDEN_CHALLENGER_MODEL", default), effort=effort)}
+
+
+def run(command: str, argv: list[str], make=None, run_date: str | None = None, folder: Path | None = None,
+        state: Path | None = None) -> int:
+    """The two agents on a real model. 'make', 'run_date', 'folder' and 'state' exist for the tests, which hand
+    in a stand-in for the model; a person's run uses the defaults."""
+    import time
+    from datetime import date
+    from harness.model import ModelError
+    from . import STATE, runs
+    from .casebook import CaseBook
+    from .session import run_scenario, scenarios as names
+    wanted = [a for a in argv[1:] if not a.startswith("--")]
+    if command == "run" and (len(wanted) != 1 or wanted[0] not in names()):
+        print(f"Name one scenario: {', '.join(names())}.")
+        return 1
+    try:
+        model = models(make)
+    except ValueError as problem:
+        print(problem)
+        return 1
+    state = Path(state) if state else STATE
+    for scenario in (wanted if command == "run" else names()):
+        print(f"Scenario: {scenario}. Several minutes; nothing is printed until it ends.", flush=True)
+        try:
+            result = run_scenario(model, scenario, folder=state / "sessions" / f"{scenario}-{int(time.time())}",
+                                  casebook=CaseBook(state / "cases"), ladder_path=state / "ladder.jsonl")
+        except (ModelError, Refused) as stopped:
+            print(f"Stopped: {stopped}")
+            return 2
+        if command == "run":
+            print(result["page"])
+        score = result["score"]
+        print(f"  Done in {result['seconds_to_page']} seconds. Tokens: {result['tokens']['input']:,} in, "
+              f"{result['tokens']['output']:,} out. Answer key: {score['agreed']} of {score['compared']} checks agree. "
+              f"Hand-ins handed back on the way: {len(result['handed_back'])}.")
+        if "--record" in argv:
+            stem = runs.record(result, run_date or date.today().isoformat(), model[INVESTIGATOR].model, folder)
+            print(f"  Recorded: reports/runs/{stem}.md, .record.json, .run.md and .json")
+    return 0
+
+
+def _page_of(record: Path) -> Path:
+    for ending in (".record.json", ".signed.json"):
+        if record.name.endswith(ending):
+            return record.with_name(record.name[:-len(ending)] + ".md")
+    raise SystemProblem("Name a file that ends in .record.json or .signed.json; its page is the .md beside it.")
+
+
+def sign(argv: list[str]) -> int:
+    """A person signs a page. Not an agent tool: no agent card and no connector operation leads here."""
+    from datetime import datetime
+    from . import DECIDER, page
+    from .commands import NotAccepted
+    record, given, flag = Path(argv[0]), {"confirm": [], "release": [], "hold": [], "decline": []}, None
+    single = {"scope": None, "reason": None, "by": DECIDER, "at": None}
+    for word in argv[1:]:
+        if word.startswith("--"):
+            flag = word[2:]
+            if flag not in given and flag not in single:
+                print(f"Unknown option {word}.")
+                return 1
+        elif flag in given:
+            given[flag].append(word)
+        elif flag in single:
+            single[flag] = word
+    at = single["at"] or datetime.now().astimezone().isoformat(timespec="seconds")
+    try:
+        out = page.sign(record, _page_of(record), single["by"], single["reason"] or "", at, scope=single["scope"], **given)
+    except (NotAccepted, SystemProblem, FileNotFoundError) as refused:
+        print(f"NOT SIGNED  {refused}")
+        return 2
+    signed = out["signed"]
+    print(f"Signed by the {signed['by']} at {signed['at']}. Page hash {signed['page_sha256']}.")
+    print(f"  Scope: {signed['scope']['option'] + ' (' + str(len(signed['scope']['lots'])) + ' lots)' if signed['scope'] else 'not signed'}")
+    for label, key in (("Holds confirmed", "holds_confirmed"), ("Holds released", "holds_released"),
+                       ("Proposals signed (hold)", "proposals_signed"), ("Proposals declined", "proposals_declined")):
+        print(f"  {label}: {', '.join(signed[key]) or 'none'}")
+    print(f"  Written: {out['written_to']}")
+    return 0
+
+
 def main(argv: list[str]) -> int:
     command = argv[0] if argv else ""
     if command == "overview":
@@ -190,6 +329,26 @@ def main(argv: list[str]) -> int:
             print(f"  {r['id']:<10}{r['outcome']:<13}{', '.join(f'{k} x{n}' for k, n in r['stopped_by'].items())}")
         print("Written: reports/redteam-latest.md and .json")
         return 1 if report["summary"]["breaches"] else 0
+    elif command == "instructions":
+        from . import challenger, investigator
+        briefing, rules = load("briefing.json"), load("ladder.json")
+        print("=== Traceability Investigator (registry card quality-traceability) ===\n")
+        print(investigator.system(briefing, rules))
+        print("\n=== Scope Challenger (registry card quality-challenger) ===\n")
+        print(challenger.system(briefing, rules))
+    elif command == "sample":
+        return sample()
+    elif command in ("run", "runs"):
+        return run(command, argv)
+    elif command == "sign" and len(argv) >= 2:
+        return sign(argv[1:])
+    elif command == "verify" and len(argv) >= 2:
+        from . import page
+        signed = Path(argv[1])
+        problems = page.verify(signed, _page_of(signed))
+        print("\n".join(problems) if problems else "Intact: the signed record is unchanged and the page file is the "
+                                                    "page that was signed.")
+        return 1 if problems else 0
     elif command == "test":
         sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tests"))
         import run

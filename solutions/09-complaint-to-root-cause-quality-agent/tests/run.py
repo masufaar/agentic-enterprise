@@ -9,7 +9,7 @@ import traceback
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-MODULES = ["test_foundations", "test_controls"]
+MODULES = ["test_foundations", "test_controls", "test_agents"]
 
 
 def main() -> int:

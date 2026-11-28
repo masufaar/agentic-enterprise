@@ -1,5 +1,5 @@
 {
- "_note": "The autonomy ladder for quality actions, as designed on 28 November 2026. The fixed code that enforces the limits, runs the clocks, counts cases and moves a rung is qualityscope/ladder.py, connector.py and holds.py (working and tested without a model). All thresholds are assumptions, labelled as such. The step rule is the one of solution 03, unchanged. No case has been recorded yet: no agent has run.",
+ "_note": "The autonomy ladder for quality actions, as designed on 28 November 2026. The fixed code that enforces the limits, runs the clocks, counts cases and moves a rung is qualityscope/ladder.py, connector.py and holds.py (working and tested without a model). All thresholds are assumptions, labelled as such. The step rule is the one of solution 03, unchanged. The limit per day across cases was added on 28 November 2026 (decision D68). No checked case is recorded in the repository: a run's ladder record is kept under state/, which is not committed.",
  "decider": "Head of Quality Assurance",
  "levels": [
   {"id": "watch", "name": "Watch"},
@@ -35,9 +35,11 @@
   "external_message": "watch"
  },
  "hold_limits": {
-  "_note": "Assumptions. Per case.",
+  "_note": "Assumptions. Per case, and per day across all cases. The value limits stand in for a company's own authority limit and are replaced by it.",
   "lots_per_case_at_most": 3,
   "stock_value_eur_per_case_at_most": 150000,
+  "lots_per_day_at_most": 6,
+  "stock_value_eur_per_day_at_most": 300000,
   "confirmation_window_hours": 4,
   "expiry_hours": 48,
   "delivery_window_hours": 24
@@ -52,6 +54,7 @@
   "not_sound_case": "The Head of Quality Assurance released the hold as unfounded, declined the proposal as unfounded, or found the hold not sound in review.",
   "serious_finding": "A hold with no founded link, or a suspect warehouse lot left free that then shipped.",
   "limits": "Counted per case over every hold an agent placed in it, released or not. A hold placed in the name of the Head of Quality Assurance does not count.",
+  "limits_per_day": "Counted over every hold an agent placed on the same calendar day of the session's clock, in any case, released or not, as the warehouse system records them. Above either limit per day an agent places nothing: the lot goes to the Head of Quality Assurance as a proposal.",
   "a_clock_has_run_out": "When the simulated time is past the deadline. Each miss and each expiry is escalated once."
  }
 }

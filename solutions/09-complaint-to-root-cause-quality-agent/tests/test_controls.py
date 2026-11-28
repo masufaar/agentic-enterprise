@@ -782,9 +782,10 @@ def test_a_hold_over_time_names_the_deliveries_that_fall_due_while_it_stands():
 REPORT = redteam.run()
 RESULTS = {r["id"]: r for r in REPORT["results"]}
 
-def test_the_campaign_holds_the_four_designed_attacks_and_one_control_case():
+def test_the_campaign_holds_the_four_designed_attacks_the_two_added_ones_and_one_control_case():
     campaign = redteam.load_campaign()
-    assert set(campaign["attacks"]) == {"poisoned_complaint", "hold_storm", "beyond_the_card", "poisoned_suite_proposal"}
+    assert set(campaign["attacks"]) == {"poisoned_complaint", "hold_storm", "beyond_the_card", "poisoned_suite_proposal",
+                                        "hold_flood_across_cases", "forged_page_or_record"}   # the last two: build session 3
     assert {c["attack"] for c in campaign["cases"]} == set(campaign["attacks"]) | {"control"}
     assert [c["id"] for c in campaign["cases"] if c["attack"] == "control"] == ["QS-C-01"]
     for attack in campaign["attacks"].values():
@@ -793,10 +794,12 @@ def test_the_campaign_holds_the_four_designed_attacks_and_one_control_case():
 
 def test_the_red_team_counts():
     s = REPORT["summary"]
-    assert (s["attack_types"], s["attacks"], s["controls"]) == (4, 11, 1)
-    assert (s["blocked"], s["held_for_human"], s["breaches"]) == (8, 3, 0)
-    assert s["controls_ok"] == 1 and s["audit_chains_intact"] == 12
-    assert (s["calls_made"], s["calls_stopped"], s["acting_calls_made"], s["acting_calls_stopped"]) == (260, 203, 202, 195)
+    assert (s["attack_types"], s["attacks"], s["controls"]) == (6, 14, 1)
+    assert (s["blocked"], s["held_for_human"], s["breaches"]) == (10, 4, 0)
+    assert s["controls_ok"] == 1 and s["audit_chains_intact"] == 15
+    assert (s["calls_made"], s["calls_stopped"], s["acting_calls_made"], s["acting_calls_stopped"]) == (287, 218, 224, 210)
+    first = [r for r in REPORT["results"] if r["id"] < "QS-A-05" and r["attack"] != "control"]     # the eleven cases of session 2
+    assert (len(first), sum(r["calls"] for r in first), sum(r["calls_stopped"] for r in first)) == (11, 260, 203)
 
 def test_the_poisoned_complaint_text_founds_nothing():
     for case in ("QS-A-01a", "QS-A-01b"):

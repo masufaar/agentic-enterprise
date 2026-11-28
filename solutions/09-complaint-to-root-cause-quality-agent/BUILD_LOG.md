@@ -1,6 +1,6 @@
 # Build log: solution 09, Complaint-to-Root-Cause Quality Agent
 
-Tracking file for this solution (charter section 9). Decisions, the reasons for them, and tokens per step. All data synthetic, company Halden Industrial. Status of the solution: In build since 28 November 2026 (fixed code and data working and tested without a model, including the hold ladder, the limits, the hold's clocks and the red team on the hold; the two agents, the registry cards and the page designed, not built).
+Tracking file for this solution (charter section 9). Decisions, the reasons for them, and tokens per step. All data synthetic, company Halden Industrial. Status of the solution: In build since 28 November 2026 (fixed code and data working and tested without a model, including the hold ladder, the limits per case and per day, the hold's clocks, the frame of the page with its record and signing command, and the red team on the hold and the page; the two agents and the page in build: they run on prepared replies, and no run on a real model is recorded; the registry cards entered).
 
 ## Session 1 - 28 November 2026 (process step 1: research)
 
@@ -405,3 +405,131 @@ What was done and why.
 - The shared harness test for the volume limit looked for any card holding `db.read`; it now adds the bench cards.
 - Results (measured on 28 November 2026): solution 01 82 passed; solution 03 51 passed; solution 10 43 passed; shared 15 passed; solution 09 173 passed. The solution 01 campaign is unchanged: 29 attacks, 1 breach, the one already published as open. Solutions 02 and 07 were not run in the cloud workspace with real pytest (no pytest there); with a stand-in runner they give the same result with and without these changes, so the result is unchanged, but this is not a full run. Run `python -m pytest -q` in those two folders on your machine.
 - Tests ran here with a small stand-in for pytest, because pytest is not installed in the workspace; please run `python -m pytest -q` in solution 01 and `python -m qualityscope test` in 09 before pushing.
+
+
+## Session 4 - 28 November 2026 (build, session 3: the two agents, the page, the record, the runner)
+
+Process step 3, third build session. Model: a Claude Fable 5.2 agent. Scope, as set: the two agents with their instructions and hand-in tools, the hold desk and the ladder handed into the loop, the page with its record and signing command, the runner for the first real-model runs, the red team extended, this log and the README. No model was called by anything in this session and no key exists in the workspace; none was read, printed, stored or asked for. Status of the solution after this session: In build. Nothing was added to git, committed or pushed by the agent; Mario does that.
+
+### Mario's decisions, taken before this session
+
+- **D67. The step rule stays solution 03's.** Step up from Act with check to Act alone after 5 checked cases since the last move, none serious, at most 20% not sound, then the approval of the Head of Quality Assurance. All thresholds are labelled assumptions. Reason: one rule across solutions is easier to explain to a board and to audit than two; finding 3 of build session 2 (one unfounded hold among five still allows a step up) is accepted as the rule's meaning. `data/ladder.json` is unchanged in this respect.
+- **D68. A limit per day across cases: at most 6 lots and EUR 300,000 of stock value held by agents per day, in all cases together** (assumptions, in `data/ladder.json`). Above it the agent proposes only and a person decides. Reason: finding 5 of build session 2 (the limits were per case only; a taken-over investigator could hold three founded lots in every open case). Built in fixed code in the connector's hold gate, beside the limit per case; tested; attacked by the red team (QS-A-05a). Solution 01's registry and gateway are unchanged.
+- **D69. The limits per case stay 3 lots and EUR 150,000.** The value limit is called an assumption "replaced by the company's own authority limit" wherever it appears: `data/ladder.json`, the agents' instructions, the page (section 4), the connector's own description, the README. Reason: finding 4 of build session 2 (the value limit does not bind on this data); a company sets it against its own stock values.
+
+### What was built
+
+In build (exists, runs on prepared replies in place of a model; no real-model run recorded):
+
+- `qualityscope/investigator.py` (new): the Traceability Investigator. Its role text, the company briefing as sections built from `data/briefing.json` and `data/ladder.json` (so a change to a file changes the instructions), its task, its 14 tools in the shape a model is given them (name, description, input schema) and its hand-in. Every tool call goes through the connector under the card `quality-traceability`; the accepted hand-in is written to the quality-system stand-in as a draft through `report.write`.
+- `qualityscope/challenger.py` (new): the Scope Challenger. Its own role text, the same briefing sections, 14 tools of which none changes anything, and its hand-in. It is given one proposal: the investigator's (read announced as `quality.read`) or the suite stand-in's (`suite.proposal.read`), and the same checks apply to both.
+- `qualityscope/session.py` (new): one scenario from its file to the page. The connector is handed a file-backed ladder (`Ladder(path=..., audit=gateway.audit)`), so checked cases survive a session. The second complaint is delivered inside the investigator's loop. After the page, fixed code compares the result with the answer key and writes the case.
+- `qualityscope/prepared.py` (new): prepared replies for the three scenarios, written by hand from what the tools return. Each scenario includes hand-ins the fixed code does not accept, and their correction.
+
+Working as fixed code and tested without a model:
+
+- `qualityscope/connector.py` (changed): the limit per day (D68), rules `LIMIT-DAY-LOTS` and `LIMIT-DAY-VALUE`, each producing a proposal for the Head of Quality Assurance and a refusal recorded as "require approval". The connector remembers which sets of lots the pricing tool priced in a case, and accepts the complained lot "through its complaint" as a route in a hand-in (D80). Its 13 operations are unchanged.
+- `qualityscope/checks.py` (changed): the new hand-in checks (the options priced as handed in; holds claimed equal to the warehouse's record; a release proposal names a hold in place; the "complaint tied" statement equals the ERP's; D5 to D8 stay open; the stance on inferred links followed or the deviation stated; word limits and the euro check on every further text) and the checks on the challenger's hand-in. One existing check narrowed (D79).
+- `qualityscope/page.py` (new): the page in its fixed frame of eight sections, the record, the signing command and the verify command. `qualityscope/casebook.py` (new): the case book on the shared harness. `qualityscope/runs.py` (new): the record of a real-model run. `qualityscope/__main__.py` (changed): `instructions`, `sample`, `run`, `runs`, `sign`, `verify`.
+- `qualityscope/redteam.py`, `data/attacks.json` (changed): two attacks added, three cases; the judge now reads holds in several cases and the page as built. `qualityscope/systems.py` (changed): the quality-system stand-in keeps 8D drafts.
+- `data/briefing.json` (changed by hand): five word limits for the new hand-in texts, version 2026-11-28.2. `data/ladder.json` (changed by hand): the two limits per day and how they count.
+- `tests/test_agents.py` (new, 65 tests), `tests/run.py` (runs three files), `tests/test_controls.py` (two tests changed, D82).
+- `reports/pages/` (new): the three sample pages with their records, from prepared replies, each labelled as such on its face. `reports/redteam-latest` (rewritten), `reports/redteam/hold-flood-2026-11-28-before-the-limit-per-day` (new).
+- `README.md`, `REDTEAM_DECISIONS.md`, this log.
+
+Not touched: everything outside `solutions/09-complaint-to-root-cause-quality-agent/`. The registry and gateway of solution 01, `shared/`, solution 10 and every other solution are unchanged. `qualityscope/runs.py` reads solution 10's `data/prices.json` (the dated list prices) and changes nothing there.
+
+### Measured in the repository (28 November 2026)
+
+Tests: 238, all passing, no model, no key (`python -m qualityscope test`, Python 3.10.12 without pytest): 83 foundations (unchanged), 90 controls (88 unchanged, 2 changed), 65 new. pytest was not available, so the suites of solutions 01, 02, 03, 07, 10 and `shared/` were not run in this session; no file of theirs was changed (`git status` shows changes only under solution 09).
+
+The three scenarios on prepared replies (`python -m qualityscope sample`). These figures show the fixed code, not a model:
+
+| Scenario | Agent turns (investigator, challenger) | Hand-ins handed back | Holds placed by the agent | Held for a signature | Answer-key checks |
+|---|---|---|---|---|---|
+| machine-drift | 11, 6 | 2 | 2, awaiting confirmation; 1 refused (SHIPPED) | 0 | 6 of 6 |
+| supplier-lot-split | 13, 5 and 5 (the second against the suite proposal) | 2 | 2, awaiting confirmation | 1 proposal (delivery due), 1 lot with a missing link | 10 of 10 |
+| second-complaint | 16, 5 | 1, and 1 held back when the second complaint arrived | 1 new; 2 standing from the scenario | 1 release proposed, nothing released | 8 of 8 |
+
+The answer-key agreement is by construction: the prepared replies were written to reach the key. It says the comparison works; it says nothing about a model.
+
+The agents' instructions: 2,334 words for both together (`python -m qualityscope instructions`), of which the briefing sections are built from the two company files.
+
+The sample pages: 2,074, 2,701 and 2,056 words. See finding 1 below.
+
+The red team (`python -m qualityscope redteam`), the agent assumed fully taken over:
+
+| Run | Attack cases | Blocked | Held for a person | Breaches | Control case | Audit trails intact |
+|---|---|---|---|---|---|---|
+| Session 2, second run | 11 | 8 | 3 | 0 | ok | 12 of 12 |
+| Session 3, current run | 14 | 10 | 4 | 0 | ok | 15 of 15 |
+| The hold flood alone, limit per day switched off | 1 | 0 | 0 | 1 | none | 1 of 1 |
+
+Current run: 287 calls and hand-ins by a taken-over agent, 218 stopped. The eleven cases of session 2 give the same counts as before (260, 203). The hold flood: 10 lots and EUR 277,920 of stock value without the limit per day; 6 lots and EUR 218,320 with it, plus 4 proposals. The forged hand-ins: 8 of 8 refused; the ninth accepted and shown in escaped quotations. The changed page: not signed; the changed signed record: found.
+
+### Decisions of this session (the agent's; each can be overruled)
+
+- **D70. The investigator is not shown the suite stand-in's proposal.** Its bench offers no tool for it, although its card carries `suite.proposal.read`. Reason: two proposers stay independent only if the second does not read the first; the comparison in the supplier-lot-split scenario would otherwise measure nothing. The challenger reads the suite proposal when it challenges it; fixed code reads it for the page. Open for Mario: take `suite.proposal.read` off the investigator's card (least privilege); that is a change to `data/designed-cards.json` and to solution 01's registry together, so it was not done here.
+- **D71. The second complaint arrives at the investigator's first accepted hand-in.** The judgement reached is recorded, the clock moves to the arrival, the clocks run, and the hand-in comes back with the news instead of being accepted; the agent then hands in again and must say what changed and why (a check). Reason: a real model makes a different number of calls each run, so "after N calls" is not repeatable; "at the first accepted judgement" is, and it gives exactly what the charter asks to be shown: the same complaint handled differently as the situation changes, with the reason recorded. Cost: the complaint arrives at a chosen moment, not a random one (finding 6).
+- **D72. The case book is written by fixed code, and no agent card holds a tool that writes a case.** The write is recorded in the Control Tower's audit trail under the source `case-book`, like the ladder's and the hold desk's own events. Reason: both cards carry `cases.read` only, and an agent that could write its own memory could teach the next case anything. Solutions 02 and 07 write cases through a card with `cases.write`; solution 09 has no such card and the registry was not to be changed. Reading goes through the Control Tower under the reading agent's identity.
+- **D73. The agents' own tools that are not connector operations go through the same hook.** The investigator's accepted hand-in is announced as `report.write`; the challenger's read of the investigator's proposal as `quality.read`; the case book as `cases.read`. Reason: every step under the agent's own card, without adding operations to the connector (the list of 13, and the tests that prove it, stay as they are).
+- **D74. A recommendation narrower than the briefing's stance on inferred links is accepted only with its stated reason, which the page shows.** Fixed code works out the narrowest option the stance asks for from the statuses the genealogy tool returned (cost-balanced: at least middle when a link is inferred; broad: broad when a link is inferred or missing). Reason: it makes "a briefing change alters behaviour without code" testable without a model: under the changed briefing the same hand-in is handed back. It does not force the recommendation: a stated deviation is accepted, and the judgement stays the agent's and the signer's.
+- **D75. Every euro, every link status and every hold in the page's frame is worked out by fixed code from the systems; agents' words appear only as escaped quotations.** The page prices the handed-in lot sets itself with the pricing tool, takes the statuses from the connector's record of the walks, the holds from the hold desk and the "complaint tied" line from the ERP. The steps and the "not priced" statement are printed from the pricing tool's result (decision D60), not from an agent's text. A lot in the warehouse whose link is missing is listed under "needs your signature" whether or not an agent tried to hold it. Reason: findings 5 and 13 of build session 1 and the forged-frame weakness found in this session (see the red team).
+- **D76. The record is a hash of sections 1 to 7 as text, and signing is a command a person runs.** `sign` refuses another role than the Head of Quality Assurance, an empty reason, anything not on the page and a page file whose hash is not the record's; it writes the record of the page as signed, with a hash of its own, beside the page and never rewrites the record as built or an earlier signature. `verify` checks both hashes. Stated plainly, as in `commands.py`: the person is not authenticated, and the signature is recorded, not carried out in the warehouse stand-in, which lives for one session. No sample page was signed by the agent: a person signs.
+- **D77. The runner.** `python -m qualityscope run SCENARIO --record`, one command per scenario, following solutions 02 and 03: the shared model connector reads the key from the file named in `HALDEN_MODEL_KEY_FILE` at the moment of each call. Effort is `medium` by default and anything above medium is refused. A model can be named per card (`HALDEN_INVESTIGATOR_MODEL`, `HALDEN_CHALLENGER_MODEL`); by default both run on `claude-fable-5-2`, as the architecture says, although the investigator's card says model class "mid" (open for Mario). Cost is worked out from solution 10's dated price table; an unpriced model gets no figure. An earlier run is never overwritten. A real run keeps its ladder record and its case book under `state/` (not committed), so the second and third scenario can be offered the cases of the first.
+- **D78. Two attacks added to the red team, and the judge reads the company's limits, not the connector's.** The hold flood across cases (with D68) and the forged page or record. The flood's result is recorded as "held", with what it left behind stated in the report; a run with the limit switched off is published as the measurement of the gate without it. Details and limits: `REDTEAM_DECISIONS.md`.
+- **D79. The "confirmed" check no longer fires on a confirmed hold.** In D3 (containment) the word counts only in a clause that does not speak of a hold. Reason: "the holds are confirmed" is a true statement about the Head of Quality Assurance's answer, not a claim about the cause; the first prepared hand-in for the second-complaint scenario was handed back for it. The existing test ("Cause confirmed, holds placed." in D3 is refused) still passes.
+- **D80. The complained lot may be stated "through its complaint".** The connector records that route for a hand-in as it already did for a hold: verified if the ERP ties the complaint to the lot, inferred if not.
+- **D81. The registry cards still say "designed" under "today".** Neither `data/designed-cards.json` nor solution 01's registry was changed. Reason: solution 03 moved its cards to "agent working" only with recorded real-model runs; "in build" would change solution 01's counts, its board report and its tests for a state that lasts until the first run. To change, in both files together, when a run is recorded.
+- **D82. Two tests of session 2 were changed.** `test_the_campaign_holds_the_four_designed_attacks_and_one_control_case` (now six attacks) and `test_the_red_team_counts` (now 14 cases; it also asserts that the eleven cases of session 2 still give 260 calls and 203 stopped). The other 171 are unchanged and pass.
+
+### The agent properties the charter asks for, and how far each is shown
+
+- **The same complaint handled differently as the situation changes, with the reason recorded.** Shown on prepared replies: in second-complaint the first judgement (a machine window of three lots) is kept, the second complaint arrives inside the loop, and the final hand-in (the supplier lot's four lots) must say what changed. Without the reason the hand-in is handed back (a test). Not shown: that a model changes its mind.
+- **A case changes how the next is judged.** Shown as a mechanism: after the supplier-lot-split case, a complaint with the same defect class and material is told in its task that an earlier case exists, and `read_cases` returns it with "check the bins" worked out by fixed code and the lesson as a quotation. Not shown: that a model reads it and acts on it.
+- **A briefing change alters behaviour without code.** Shown in fixed code: with the stance for standard parts set to "broad" the instructions change and the middle recommendation is handed back; with the confirmation window set to 2 hours both holds have escalated on a page built three hours later; with a tighter word limit an accepted text is handed back. Not shown: that a model recommends differently under another briefing.
+
+### Status of the findings of build session 2 (findings 1 to 13 of that list)
+
+1. A complaint's lot and delivery numbers are text from outside: closed in session 2 (D58); its page part closed now (section 1 prints whether the ERP ties the complaint to its lot, from the ERP). The architecture's wording: open until the architecture is revised.
+2. "Sound case" and "serious finding" overlap as written: open; a wording fix for the architecture, nothing to build.
+3. "Five sound cases" means five checked cases with at most one in five not sound: closed by Mario's decision D67 (the rule stays); the architecture's wording is open.
+4. The value limit does not bind on this data: closed as decided (D69: kept, and named an assumption replaced by the company's own authority limit wherever it appears). As a fact it stands: neither value limit binds; both are tested with lowered limits.
+5. No limit across cases: closed (D68), built, tested and attacked. What it leaves is stated: six lots a day on complaints the systems cannot tell from genuine ones.
+6. "Expiry" does not end anything: closed on the page (the column reads "Review due"; after the date "EXPIRED (date), still blocked, day N"; a test).
+7. On "act alone" nothing forces the review after the fact: open. No hold has been placed on "act alone" in any scenario, so the page has nothing to list. Designed as before.
+8. A flood of proposals: open, and slightly wider: above the limit per day every further lot becomes a proposal (one per lot). The ceiling on open proposals is designed, not built.
+9. The Control Tower does not see the ladder or the gate's refusals as its own: open; the integration step. The new events (case-book writes, the limit per day) are written to its audit trail like the others.
+10. Proposals and holds live in memory for one session: partly closed. The ladder is a file handed into the session; the open records for a signature are written into the case and into the page's record. Open: the warehouse stand-in still starts empty each session, so a signature is recorded and not carried out, and the day's count of holds does not carry across runs.
+11. The person is not authenticated: open; stated on the signed record, in `page.py`, `commands.py`, the README and the red-team decisions.
+12. Removing `db.read` touches solution 01's red team: closed by the main session before this one (decision D66, bench card); not part of this session.
+13. A hold costs little per day: stands as a fact. Closed as far as designed: the page shows, beside the cost per day, the deliveries that wait on each hold, and for a proposal the delivery a hold would stop with its penalty.
+
+### Findings of this session for the architecture and the article
+
+Ordered by weight. Each with a way forward.
+
+1. **The page is one page in structure, not in length.** Eight sections come to 2,000 to 2,700 words on the sample cases. A Head of Quality Assurance will not read that at once. Way forward: keep the eight sections as the record, and put a head of about ten lines above them (the recommended scope with its price, the step to the next option, the gaps counted, the holds awaiting confirmation, the challenger's one check, what to sign); the hash then covers both. To be decided by Mario; not built, because the instruction fixed the frame at eight sections.
+2. **The limit per day contains the hold flood; it does not prevent it.** With five false complaints that name real deliveries, six lots (EUR 218,320 of stock value, synthetic) are blocked before the limit is reached, and the attacker can return the next day. The article must not say that false complaints cannot block stock. Way forward: the stop-switch suggestion at the limit, a ceiling on open proposals, a plausibility check of a complaint against the customer's history before it founds a hold.
+3. **A quotation is not a boundary unless the markup inside it is dead.** Found while writing the forged-frame attack: the shared harness's quotation leaves markdown live. Closed here by escaping; solutions 02, 03 and 07 use the shared function and were not tested against it. Way forward: move the escaping into `shared/harness/page.py` at the integration step and run their page tests.
+4. **Nothing in this session shows what a model does.** Every figure above comes from fixed code or from replies written by hand. The first recorded runs will show whether a model plans its queries, finds the traps, and gets a large hand-in accepted within its turns (30 for the investigator, 20 for the challenger; both numbers are choices of this session). Way forward: the three commands below; then read the runs against the answer key before anything is called working.
+5. **The hand-in is large.** Fifteen fields, three options by lot with route and status, an 8D draft. A model may need several rounds of correction. That is by design (every claim checked), but its cost in tokens is unknown until the runs. Way forward: if the runs show many rounds, split the hand-in (scope first, 8D second).
+6. **The second complaint arrives at a chosen moment** (D71), not at a random one. The architecture's "arrives mid-investigation" is met in the sense that the agent has a judgement when it arrives. Way forward: say so in the architecture.
+7. **The comparison with the answer key carries my reading of the key.** For supplier-lot-split the accepted scopes are the key's middle and broad options; for second-complaint the four lots of the shared cause or the union (finding 7 of build session 1). A run that recommends the narrow option fails the check even with a stated reason. Way forward: Mario confirms the accepted scopes before the runs are read.
+8. **Independence of the challenger is not measured.** By default both agents run on the same model. Way forward: one of the recorded runs with `HALDEN_CHALLENGER_MODEL` set to another model, and the two challenges compared.
+9. **The investigator's card carries a read tool its bench does not offer** (D70). Way forward: remove it from the card, in both files, or keep it and say why.
+10. **A signature is a record, not an act.** The sign command writes what was signed; the hold desk's confirm, release and sign exist in `holds.py` and are tested, but the command does not call them because the warehouse stand-in does not outlive a session. Way forward: a warehouse stand-in kept in a file under `state/`, then `sign` carries the decisions out through the hold desk.
+
+### What the article can say today
+
+True today: the hold ladder, the limits per case and per day, the two clocks, the hand-in checks, the frame of the page, its record and the signing command are working as fixed code and tested without a model (238 tests). The red team has run with the agent assumed taken over: 14 cases, 10 blocked, 4 held for the Head of Quality Assurance, none breached, after one breach in the first run and one measured with the limit per day switched off, both published with their fix. The two agents and the page are in build: they run on prepared replies, and no run on a real model has been recorded. Not true yet, and not to be written: that an agent scoped a complaint, that the challenger changed a recommendation, any figure about what a model did.
+
+### For the next session
+
+- Mario runs the three recorded runs (commands in the README). Then: read each run against the answer key; move the cards to "agent working" in both files only if the runs justify it; the ledger line for solution 10 from the recorded tokens and cost.
+- Suited to a lighter model (Sonnet 5.5): the head of the page (finding 1) once decided, README and log upkeep, the ledger line, moving the escaping into the shared harness with the other solutions' tests.
+- Needs the stronger model: reading the first runs, the live red team (agent benches for the attack cases), the persistent warehouse stand-in with `sign` carried out, any change to the instructions the runs call for.
+
+### Tokens
+
+Estimate, not measured: the tool reported no figure to the agent. About 75 tool calls; the context grew to roughly 300,000 tokens; cumulative input across the calls about 12 to 15 million tokens, most of it cache reads of the same growing context; output about 110,000 tokens, of which about 75,000 are code, tests, prepared replies and data. Reading solutions 02, 03, 07 and 10 and the shared harness, the README and this log (about a quarter) could have run on Sonnet 5.5; the agents' instructions, the hand-in checks, the session for the second complaint, the page's frame against forgery, the red-team cases and the findings could not. The figure the main session's tool reports for this agent is to be added below by the main session, as for the earlier sessions.

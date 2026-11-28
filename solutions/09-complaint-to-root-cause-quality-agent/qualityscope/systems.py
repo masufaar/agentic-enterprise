@@ -66,6 +66,14 @@ class QualityRecords:
         self.final = {r["lot"]: r for r in records["final"]}
         self.incoming = {r["supplier_lot"]: r for r in records["incoming"]}
         self.assistant = assistant or ComplaintAssistant()
+        self.drafts: dict[str, dict] = {}     # 8D drafts by complaint: drafted by an agent, released by nobody yet
+
+    def keep_draft(self, complaint_id: str, draft: dict) -> dict:
+        """An 8D draft is kept with its complaint. A draft is not a released report: D5 to D8 stay open and
+        nothing is sent. Called by fixed code after the hand-in checks, never by an agent directly."""
+        self.complaint(complaint_id)
+        self.drafts[complaint_id] = {"complaint": complaint_id, "status": "draft, not released", **draft}
+        return self.drafts[complaint_id]
 
     def complaint(self, complaint_id: str) -> dict:
         if complaint_id not in self.complaints:

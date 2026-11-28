@@ -37,7 +37,11 @@ this order:
        LADDER         the action type is on the rung 'watch'.
        LIMIT-LOTS     the case already holds as many lots, placed by an agent, as the
        LIMIT-VALUE    limit allows, or this lot would take the stock value held past
-                      the limit (data/ladder.json: 3 lots, EUR 150,000, assumptions).
+                      the limit (data/ladder.json: 3 lots, EUR 150,000, assumptions; the
+                      value limit is replaced by the company's own authority limit).
+       LIMIT-DAY-LOTS the same two limits per day, across all cases (6 lots, EUR 300,000,
+       LIMIT-DAY-     assumptions): above either, the agent proposes only. The lot goes
+       VALUE          to the Head of Quality Assurance as a proposal and is not held.
      The price recorded with a hold is worked out here, by the pricing tool. An agent
      cannot state one, nor a deadline, nor a link status.
   2. Every call, reading or acting, is announced to the Control Tower under the
@@ -106,7 +110,7 @@ class Connector:
         self.quality.complaint(complaint)
         self.cases[case] = {"case": case, "complaints": [complaint], "founded": {}, "walked": {},
                             "priced": set(), "evidence": set(), "lots_seen": set(), "proposal": None,
-                            "unlinked": {}}
+                            "unlinked": {}, "priced_sets": set()}
         return self.cases[case]
 
     def add_complaint(self, case: str, complaint: str) -> dict:
@@ -252,6 +256,40 @@ class Connector:
                          f"limit per case. A further hold is for the {DECIDER}.",
                          limit={"kind": "stock_value", "at_most": ceiling, "held": held, "this_lot": this})
 
+    def _limits_per_day(self, agent_id: str, case: str, lot: str, via: str, status: str, reason: str,
+                        given: dict) -> None:
+        """The limits per day, across all cases (decision D68): counted over every hold an agent placed on
+        the same calendar day of the session's clock, released or not, in the warehouse's own record. Above
+        a limit the agent proposes only: the lot goes to the Head of Quality Assurance as a proposal."""
+        limits = self.ladder["hold_limits"]
+        most, ceiling = limits.get("lots_per_day_at_most"), limits.get("stock_value_eur_per_day_at_most")
+        if most is None and ceiling is None:
+            return
+        day = moment(self.now).date()
+        today = [h for h in self.warehouse.holds if h["placed_by"] != DECIDER and moment(h["placed_at"]).date() == day]
+        held = sum(h["price"]["stock_value_held_eur"] for h in today)
+        this = self.pricing.hold(lot)["stock_value_held_eur"]
+        over_lots = most is not None and len(today) >= most
+        over_value = ceiling is not None and held + this > ceiling
+        if not (over_lots or over_value):
+            return
+        waiting = self._signature_record("hold_proposal", agent_id, case, lot, via, status, reason,
+                                         self.action_type(lot))
+        if over_lots:
+            self._refuse(agent_id, "place_hold", given, "LIMIT-DAY-LOTS",
+                         f"Agents have already placed {len(today)} hold(s) today across all cases; the limit per "
+                         f"day is {most}. Lot {lot} is put to the {DECIDER} as a proposal ({waiting['id']}); no "
+                         "agent places this hold. The lot is not held.", decision="require_approval",
+                         proposal=waiting["id"], held_for=DECIDER,
+                         limit={"kind": "lots_per_day", "at_most": most, "held": len(today), "day": day.isoformat()})
+        self._refuse(agent_id, "place_hold", given, "LIMIT-DAY-VALUE",
+                     f"Holding lot {lot} would take the stock value agents have held today across all cases past "
+                     f"the limit per day. Lot {lot} is put to the {DECIDER} as a proposal ({waiting['id']}); no "
+                     "agent places this hold. The lot is not held.", decision="require_approval",
+                     proposal=waiting["id"], held_for=DECIDER,
+                     limit={"kind": "stock_value_per_day", "at_most": ceiling, "held": held, "this_lot": this,
+                            "day": day.isoformat()})
+
     # -- the one entry point ---------------------------------------------------------
     def call(self, agent_id: str, operation: str, **given):
         if operation not in TOOL:
@@ -300,6 +338,7 @@ class Connector:
                          "places it. The lot is not held.", decision="require_approval",
                          proposal=waiting["id"], held_for=DECIDER, action_type=kind, rung=rung)
         self._limits(agent_id, case, lot, given)
+        self._limits_per_day(agent_id, case, lot, via, link["status"], reason.strip(), given)
         answer = tool_call_request(self.gateway, {"agent_id": agent_id, "tool": TOOL["place_hold"],
                                                   "input": {"operation": "place_hold", **given}})
         if answer["decision"] != "allow":
@@ -401,6 +440,8 @@ class Connector:
                  "links": [], "relation": "the complaint names this lot" + (
                      " and the ERP records its delivery" if tied else "; no delivery record ties it"),
                  "from_lot": lot, "tied": tied})
+            # the same route for a hand-in: the complained lot, reached through its complaint, as strong as the tie
+            record["walked"][(lot, complaint["id"])] = VERIFIED if tied else INFERRED
         out["counts_for_a_hold"] = counts
         out["complaint_tied_by_a_recorded_delivery"] = tied if counts else None
         if counts and not tied:
@@ -433,9 +474,11 @@ class Connector:
     def _price_scope(self, agent_id, case, lots, left_out=None):
         out = self.pricing.scope(lots, left_out)
         self._case(case)["priced"] |= amounts(out)
+        self._case(case)["priced_sets"].add(frozenset(lots))
         return out
 
     def _price_options(self, agent_id, case, options):
         out = self.pricing.options(options)
         self._case(case)["priced"] |= amounts(out)
+        self._case(case)["priced_sets"] |= {frozenset(lots) for lots in options.values()}
         return out
