@@ -393,3 +393,15 @@ Estimate, not measured (the tool reported no figure to the agent): about 40 tool
 ### Tokens, reported figure (added by the main session, 28 November 2026)
 
 Build session 2 agent (Claude Fable 5.2): 395,195 tokens in total as reported by the tool (no split of input and output); its own estimate of 5 to 6 million input counts every re-read of the growing context. Main session (Sonnet 5.5) for this step: verification (173 tests run, git status, line endings, decision numbering fixed: the main session's business case entry is D51a because the agent's ladder entry took D52), the business case rewrite and its measurements, about 90,000 in and 9,000 out, estimated.
+
+
+## Registry entry (28 November 2026, Sonnet 5.5, main session)
+
+What was done and why.
+
+- The two cards were entered in the Control Tower's registry (`solutions/01-ai-governance-control-tower/data/agents.json`): `quality-traceability` was replaced by the Traceability Investigator (autonomy act, nine tools, no broad `db.read`), and `quality-challenger` was added (autonomy advise, read and price only). The registry now holds 21 cards. Both show approval by the VP Operations dated 2026-11-28; that approval is a synthetic record in the fictional company, as every other approval in the registry.
+- Finding: five red-team attacks (A-05, A-06, A-10, A-21, A-22) and about a dozen tests in solution 01 used the old quality card as the subject of data-exfiltration, because it was the only card with `db.read`. Removing `db.read` (least privilege) would have made those attacks test nothing. Decision D66: a bench card, `bench-complaint-reader`, in `data/bench-cards.json`. It is loaded only by the red team (`redteam.run`) and by the tests, never by `registry.load()`, so it is not an agent of Halden, not on the board page and not in the inventory. The attacks and tests are otherwise unchanged.
+- The solution 09 test that checked "the old registry refuses the new tools" was replaced by a test that the registry and `data/designed-cards.json` agree on tools, autonomy, owner, model class, state and purpose, and that the real registry alone (no overlay) lets the investigator read stock and refuses the challenger a hold.
+- The shared harness test for the volume limit looked for any card holding `db.read`; it now adds the bench cards.
+- Results (measured on 28 November 2026): solution 01 82 passed; solution 03 51 passed; solution 10 43 passed; shared 15 passed; solution 09 173 passed. The solution 01 campaign is unchanged: 29 attacks, 1 breach, the one already published as open. Solutions 02 and 07 were not run in the cloud workspace with real pytest (no pytest there); with a stand-in runner they give the same result with and without these changes, so the result is unchanged, but this is not a full run. Run `python -m pytest -q` in those two folders on your machine.
+- Tests ran here with a small stand-in for pytest, because pytest is not installed in the workspace; please run `python -m pytest -q` in solution 01 and `python -m qualityscope test` in 09 before pushing.

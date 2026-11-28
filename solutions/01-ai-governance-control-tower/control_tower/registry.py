@@ -42,3 +42,11 @@ def load(path: Path | None = None) -> dict[str, dict]:
             raise RegistryError(f"{card['id']}: every agent needs an accountable owner")
         registry[card["id"]] = card
     return registry
+
+
+def load_bench(path: Path | None = None) -> dict[str, dict]:
+    """Test-bench cards (data/bench-cards.json): stand-ins the red team and the tests attack.
+
+    They are never part of load(), so they are not on the board page and not in the inventory.
+    """
+    return load(path or DATA / "bench-cards.json")

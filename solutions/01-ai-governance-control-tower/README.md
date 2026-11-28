@@ -22,7 +22,7 @@ The board gets one page that answers three questions at any moment: how many age
 
 | Feature | Status | What it does in version 0 |
 |---|---|---|
-| Agent registry | Working | 20 cards from the ten solutions, each with an accountable owner, a named approver, an autonomy level, a permission list and what stands behind it today (agent working, agent in build, fixed code, or designed). See the [agent inventory](reports/agent-inventory.md). |
+| Agent registry | Working | 21 cards from the ten solutions, each with an accountable owner, a named approver, an autonomy level, a permission list and what stands behind it today (agent working, agent in build, fixed code, or designed). See the [agent inventory](reports/agent-inventory.md). |
 | Risk classification | Working (rule-based) | Proposes an EU AI Act tier and the ISO/IEC 42001 control areas for each card. A proposal for human sign-off, not legal advice. |
 | Reach of action | Working (rule-based) | A second rating beside the legal tier: how far a card's permissions go inside the company, in four levels from "reads only" to "can stop production", worked out from the permission list. The two ratings can disagree: an agent that suspends accounts on its own is "minimal" in the legal reading and level 3 of 4 in reach. The board report lists every card that reaches level 3 or more and is registered to act without a person. A tool nobody has classified counts as an action. A proposal for human sign-off. |
 | Policy as code | Working | 13 company rules and one volume limit in [data/policies.json](data/policies.json). Design target: 30 to 50. |

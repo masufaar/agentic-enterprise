@@ -1,0 +1,45 @@
+{
+  "_note": "Test bench. Cards here are loaded only by the red team and the tests, never by the registry, so they are not counted on the board page and not part of the inventory. Added 28 November 2026, when the investigator card of solution 09 lost its broad database read (least privilege) and the data-exfiltration attacks needed a card that still holds one.",
+  "agents": [
+    {
+      "id": "bench-complaint-reader",
+      "name": "Complaint database reader (red-team test bench, not an agent of Halden)",
+      "solution": "01-ai-governance-control-tower",
+      "owner": "Head of Quality Assurance",
+      "purpose": "A stand-in that holds the broad database read the earlier quality card held. It exists only so that the Control Tower's red team and tests can attack a card that holds db.read, which no real card holds any more. It is not in the registry and is not counted on the board page.",
+      "model_class": "mid",
+      "autonomy": "advise",
+      "today": "designed",
+      "approval": {
+        "status": "approved",
+        "approved_by": "VP Operations",
+        "approved_on": "2026-10-30"
+      },
+      "use_case_flags": {
+        "social_scoring": false,
+        "biometric_identification": false,
+        "employment_decisions": false,
+        "critical_infrastructure": false,
+        "safety_component": false,
+        "essential_services_access": false,
+        "interacts_with_people": false,
+        "generates_content": true
+      },
+      "permissions": {
+        "tools": [
+          "quality.read",
+          "mes.read",
+          "erp.read",
+          "report.write",
+          "db.read"
+        ],
+        "data_classes": [
+          "internal",
+          "confidential"
+        ],
+        "spend_limit_eur": 0,
+        "ot_write": false
+      }
+    }
+  ]
+}

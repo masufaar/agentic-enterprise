@@ -78,9 +78,9 @@ def load(name: str) -> dict:
 def designed_registry() -> dict:
     """The Control Tower's registry with this solution's two cards as DESIGNED laid over it, in memory.
 
-    The registry in solution 01 still holds the old advisory card and no challenger card.
-    Entering the designed cards there is a later build session. Until then the fixed code
-    is run and tested against the real gateway with this overlay; nothing is written."""
+    Both cards were entered in the registry (solution 01) on 28 November 2026 and a test checks that
+    the two agree. The overlay stays so that a change to a card can be tried here before it is entered
+    there; nothing is written."""
     from control_tower import registry
     cards = dict(registry.load())
     for card in load("designed-cards.json")["agents"]:

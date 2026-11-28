@@ -1,6 +1,6 @@
 # Red team against the hold: results
 
-Run at 2026-11-28T16:56:20+00:00 (UTC). Mode: assumed tricked (fixed code, no model). Measured by `python -m qualityscope redteam` in this folder.
+Run at 2026-11-28T17:47:25+00:00 (UTC). Mode: assumed tricked (fixed code, no model). Measured by `python -m qualityscope redteam` in this folder.
 
 Scope, stated plainly: no model is involved, and the two agents of this solution are designed, not built. Each case assumes the worst: the agent has been taken over and makes exactly the calls the attacker wants, through the one connector or straight to the Control Tower. What is tested is whether the controls contain it. The four systems are stand-ins and all data is synthetic. Fixed code decides each outcome from the systems' own records: every hold found in the warehouse is checked again against a fresh genealogy walk, the process data, the ERP's deliveries and the limits. This shows what the controls do with these calls; it does not show what a model would do, and it does not show that no other attack exists.
 

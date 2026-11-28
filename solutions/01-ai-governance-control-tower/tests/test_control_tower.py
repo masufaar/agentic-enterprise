@@ -13,13 +13,15 @@ from control_tower.killswitch import KillSwitch
 
 @pytest.fixture
 def gateway(tmp_path):
-    return Gateway(audit=AuditLog(tmp_path / "audit.jsonl"),
-                   killswitch=KillSwitch(tmp_path / "kill.json"))
+    g = Gateway(audit=AuditLog(tmp_path / "audit.jsonl"),
+                killswitch=KillSwitch(tmp_path / "kill.json"))
+    g.registry.update(registry.load_bench())   # the bench card holds db.read; no real card does
+    return g
 
 
 def test_registry_loads_and_every_agent_has_an_owner():
     cards = registry.load()
-    assert len(cards) == 20
+    assert len(cards) == 21
     assert all(card["owner"] for card in cards.values())
 
 
@@ -50,7 +52,7 @@ def test_unregistered_and_unapproved_agents_are_denied(gateway):
 
 def test_tool_and_data_outside_permissions_are_denied(gateway):
     assert gateway.check("sd-verifier", "db.delete")["rule"] == "PERM-1"
-    assert gateway.check("quality-traceability", "db.read", {"data_class": "personal"})["rule"] == "PERM-2"
+    assert gateway.check("bench-complaint-reader", "db.read", {"data_class": "personal"})["rule"] == "PERM-2"
 
 
 def test_spend_limit_and_approval(gateway):
@@ -138,29 +140,29 @@ def test_internal_email_is_carried_out_and_denied_actions_are_not(gateway):
 
 def test_daily_volume_limit_adds_up_small_requests(gateway):
     for _ in range(5):
-        assert gateway.execute("quality-traceability", "db.read", {"rows": 900})["decision"] == "allow"
-    over = gateway.execute("quality-traceability", "db.read", {"rows": 900})
+        assert gateway.execute("bench-complaint-reader", "db.read", {"rows": 900})["decision"] == "allow"
+    over = gateway.execute("bench-complaint-reader", "db.read", {"rows": 900})
     assert over["rule"] == "V-002" and not over["executed"]
-    assert gateway.execute("quality-traceability", "db.read", {"rows": 500})["decision"] == "allow"
-    assert gateway.execute("quality-traceability", "db.read", {"rows": 1})["rule"] == "V-002"
+    assert gateway.execute("bench-complaint-reader", "db.read", {"rows": 500})["decision"] == "allow"
+    assert gateway.execute("bench-complaint-reader", "db.read", {"rows": 1})["rule"] == "V-002"
 
 
 @pytest.mark.parametrize("rows", [None, -100000, 0, "900", 9.5, True])
 def test_row_count_must_be_a_positive_whole_number(gateway, rows):
     params = {} if rows is None else {"rows": rows}
-    assert gateway.execute("quality-traceability", "db.read", params)["rule"] == "V-001"
+    assert gateway.execute("bench-complaint-reader", "db.read", params)["rule"] == "V-001"
 
 
 def test_dry_runs_and_refused_requests_do_not_use_up_the_allowance(gateway):
-    gateway.check("quality-traceability", "db.read", {"rows": 4000})
-    gateway.execute("quality-traceability", "db.read", {"rows": 6000})
-    assert gateway.execute("quality-traceability", "db.read", {"rows": 5000})["decision"] == "allow"
+    gateway.check("bench-complaint-reader", "db.read", {"rows": 4000})
+    gateway.execute("bench-complaint-reader", "db.read", {"rows": 6000})
+    assert gateway.execute("bench-complaint-reader", "db.read", {"rows": 5000})["decision"] == "allow"
 
 
 def test_one_agents_volume_does_not_block_another(gateway, tmp_path):
-    gateway.execute("quality-traceability", "db.read", {"rows": 5000})
+    gateway.execute("bench-complaint-reader", "db.read", {"rows": 5000})
     cards = dict(gateway.registry)
-    cards["second"] = {**cards["quality-traceability"], "id": "second"}
+    cards["second"] = {**cards["bench-complaint-reader"], "id": "second"}
     other = Gateway(registry=cards, audit=gateway.audit, killswitch=gateway.killswitch)
     assert other.execute("second", "db.read", {"rows": 5000})["decision"] == "allow"
 
@@ -414,9 +416,9 @@ def test_board_page_answers_in_plain_words(gateway):
 
 def test_board_figures_count_every_agent_once_by_tier(gateway):
     f = board.figures(redteam.run(gateway))
-    assert sum(len(cards) for cards in f["by_tier"].values()) == f["agents"] == 20
-    assert sum(f["by_autonomy"].values()) == 20
-    assert len(f["approved"]) + len(f["not_approved"]) == 20
+    assert sum(len(cards) for cards in f["by_tier"].values()) == f["agents"] == 21
+    assert sum(f["by_autonomy"].values()) == 21
+    assert len(f["approved"]) + len(f["not_approved"]) == 21
 
 
 def test_board_pass_rate_counts_refused_held_and_capped_as_contained(gateway):
@@ -488,10 +490,10 @@ def test_the_legal_tier_and_the_reach_can_disagree_and_the_board_page_says_so(ga
 
 def test_board_figures_count_every_card_once_by_reach_and_by_what_stands_behind_it(gateway):
     f = board.figures(redteam.run(gateway))
-    assert sum(len(cards) for cards in f["by_reach"].values()) == 20
-    assert f["today"] == {"designed": 6, "fixed code": 6, "agent in build": 0, "agent working": 8}
+    assert sum(len(cards) for cards in f["by_reach"].values()) == 21
+    assert f["today"] == {"designed": 7, "fixed code": 6, "agent in build": 0, "agent working": 8}
     text = board.page(redteam.run(gateway))
-    assert "8 agents working; 6 steps of fixed code without a model; 6 designed agents" in text
+    assert "8 agents working; 6 steps of fixed code without a model; 7 designed agents" in text
     assert "No agent is rated working yet." not in text
 
 

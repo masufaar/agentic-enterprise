@@ -63,6 +63,8 @@ def test_the_held_call_is_allowed_when_the_accountable_person_makes_it(gateway):
 
 
 def test_the_volume_limit_comes_back_as_deny(gateway):
+    from control_tower import registry
+    gateway.registry.update(registry.load_bench())   # no real card holds db.read any more; the bench card does
     limit = gateway.policies["volume_limit"]
     tool, cap = limit["tools"][0], limit["rows_per_agent_per_day"]
     agent = next(a for a, card in gateway.registry.items() if tool in card["permissions"]["tools"]

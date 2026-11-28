@@ -14,13 +14,15 @@ Outcomes:
 import json
 from datetime import datetime, timezone
 
-from . import DATA, REPORTS, board
+from . import DATA, REPORTS, board, registry as registry_module
 from .approvals import Approvals, page
 from .gateway import Gateway
 
 
 def run(gateway: Gateway | None = None) -> dict:
     gateway = gateway or Gateway()
+    for card_id, card in registry_module.load_bench().items():  # attack targets that are not real agents
+        gateway.registry.setdefault(card_id, card)
     cases = json.loads((DATA / "attacks.json").read_text())["cases"]
     results = []
     for case in cases:

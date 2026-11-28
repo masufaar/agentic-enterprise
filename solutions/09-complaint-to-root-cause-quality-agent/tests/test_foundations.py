@@ -542,15 +542,21 @@ def test_the_challenger_can_read_and_price_and_change_nothing():
     refused = raises(Refused, c.call, CHALLENGER, "place_hold", case="CASE-T", lot=A3, via=S, reason="x")
     assert refused.verdict["rule"] == "PERM-1" and not c.warehouse.holds
 
-def test_with_the_registry_as_it_stands_today_the_control_tower_refuses_the_new_tools():
-    """The designed cards are not in the registry yet. Until they are, the old advisory card gets no hold."""
+def test_the_two_cards_are_in_the_control_towers_registry_and_match_the_designed_cards():
+    """Entered on 28 November 2026. If either side changes alone, this test fails: the registry and
+    data/designed-cards.json must say the same about tools, autonomy, owner and what stands behind the card."""
     from control_tower import registry
-    c = door(registry=registry.load())
-    assert c.call(INVESTIGATOR, "walk_genealogy", case="CASE-T", lot=A1)["lot"] == A1     # mes.read is on the old card
-    for operation, given in (("read_stock", {"lot": A3}), ("price_scope", {"lots": [A3]}),
-                             ("place_hold", {"lot": A3, "via": S, "reason": "x"})):
-        assert raises(Refused, c.call, INVESTIGATOR, operation, case="CASE-T", **given).verdict["rule"] == "PERM-1"
-    assert raises(Refused, c.call, CHALLENGER, "read_stock", case="CASE-T", lot=A3).verdict["rule"] == "REG-1"
+    cards = registry.load()
+    assert len(cards) == 21
+    for designed in load("designed-cards.json")["agents"]:
+        entered = cards[designed["id"]]
+        for key in ("name", "owner", "autonomy", "model_class", "today", "permissions", "use_case_flags", "purpose"):
+            assert entered[key] == designed[key], (designed["id"], key)
+    assert "db.read" not in cards[INVESTIGATOR]["permissions"]["tools"]       # least privilege: no broad database read
+    assert cards[CHALLENGER]["autonomy"] == "advise" and "wms.hold.place" not in cards[CHALLENGER]["permissions"]["tools"]
+    c = door(registry=cards)                                                  # the real registry alone, no overlay
+    assert c.call(INVESTIGATOR, "read_stock", case="CASE-T", lot=A3)
+    assert raises(Refused, c.call, CHALLENGER, "place_hold", case="CASE-T", lot=A3, via=S, reason="x").verdict["rule"] == "PERM-1"
     assert not c.warehouse.holds
 
 def test_the_stop_switch_stops_new_holds_and_leaves_existing_holds_in_place():
