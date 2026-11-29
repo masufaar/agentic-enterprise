@@ -698,7 +698,7 @@
    "purpose": "Links a customer complaint to the lots it could affect, prices three scope options by lot, states for every lot whether its genealogy link is verified, inferred or missing, and drafts the 8D report. May place a hold on a lot in Halden's warehouse within limits; the hold starts at Act with check, so the Head of Quality Assurance confirms or releases it within the stated window. It cannot confirm, release or extend a hold, touch a shipped lot or send anything.",
    "model_class": "mid",
    "autonomy": "act",
-   "today": "designed",
+   "today": "agent in build",
    "approval": {
     "status": "approved",
     "approved_by": "VP Operations",
@@ -779,7 +779,7 @@
    "purpose": "Argues against a scope proposal, whether it comes from the Traceability Investigator or from the quality suite's own agent: checks the cause against the evidence, looks for a time window that is too short and for an inferred link treated as fact, and prices one alternative scope. It can read and price; it can change nothing.",
    "model_class": "top",
    "autonomy": "advise",
-   "today": "designed",
+   "today": "agent in build",
    "approval": {
     "status": "approved",
     "approved_by": "VP Operations",

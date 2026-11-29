@@ -581,7 +581,7 @@ def test_the_designed_cards_hold_one_acting_tool_between_them():
     assert acting == ["wms.hold.place"]
     assert "wms.hold.place" not in cards[CHALLENGER]["permissions"]["tools"] and cards[CHALLENGER]["autonomy"] == "advise"
     for card in cards.values():
-        assert card["today"] == "designed" and card["owner"] == DECIDER
+        assert card["today"] == "agent in build" and card["owner"] == DECIDER
         assert not [t for t in card["permissions"]["tools"] if any(w in t for w in ("confirm", "release", "extend", "send", "email"))]
         if card["id"] == CHALLENGER:
             assert set(TOOL.values()) - {"wms.hold.place"} <= set(card["permissions"]["tools"])
