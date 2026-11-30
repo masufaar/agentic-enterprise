@@ -4,7 +4,7 @@
 
 Who signs the recall that an AI agent scoped?
 
-Background article: in draft, not published.
+Background article: [Who signs the recall that AI agent scoped?](https://www.linkedin.com/pulse/who-signs-recall-ai-agent-scoped-mario-gracia-jtzmf/) (published 30 November 2026).
 
 ## The management issue
 
@@ -60,7 +60,7 @@ In build (runs on prepared replies and has one recorded run on a real model per 
 
 - **The Traceability Investigator.** An agent: a language model in a loop, steered by the company briefing. It reads the complaint, plans its own queries, judges the likely cause and the time window, places a hold on a suspect lot still in the warehouse through the one acting tool, prices three scope options by lot (narrow, middle, broad), states each lot's link status as the genealogy tool returned it, and hands in a recommendation, what it does not know, and an 8D draft (D1 to D4). `python -m qualityscope instructions` prints what it is told.
 - **The Scope Challenger.** An agent with its own registry card and no tool that changes anything. It is given one proposal, the investigator's or the one of the suite's own assistant, and treats both alike: it checks it with the same read tools, argues the other scope, prices one alternative and names the single check that would settle the disagreement. Independence is of role and tools; in a run it sits on the same model as the investigator unless another is named for its card.
-- **The page for the Head of Quality Assurance.** Sample pages from prepared replies are in [reports/pages](reports/pages); each says on its face that it was not produced by a model. They are one page in structure and 2,000 to 2,700 words long, which is more than a signer reads at once; shortening it is open.
+- **The page for the Head of Quality Assurance.** Sample pages from prepared replies are in [reports/pages](reports/pages); each says on its face that it was not produced by a model. The pages of the three recorded real-model runs are in [reports/runs](reports/runs). Both kinds are one page in structure and long: 2,585, 2,676 and 3,436 words for the recorded pages, which is more than a signer reads at once; shortening it is open.
 - **What the prepared replies show, and what they do not.** They show the fixed code around the agents: a refused hold handed back with its rule, a hand-in handed back and corrected, a second complaint delivered inside the investigator's loop with the first judgement kept and the reason for the change recorded, a case offered to the next complaint, and a changed briefing or ladder file changing what is accepted and which holds escalate, without a code change. They were written by hand from what the tools return. Whether a model finds these answers is for the recorded runs: in the three runs of 29 November 2026 the answer key agreed on every check, and the recorded pages differ from the prepared ones in the agents' own words and paths, not in the euro figures, which come from the fixed pricing tool.
 
 Designed, not built:
@@ -113,10 +113,10 @@ python -m qualityscope redteam             # the red team on the hold and the pa
 python -m qualityscope instructions        # what the two agents are told, built from the briefing and the ladder
 python -m qualityscope sample              # the three scenarios on prepared replies; writes reports/pages
 python -m qualityscope generate            # write the synthetic data again (same seed, same files)
-python -m qualityscope test                # 238 tests, no model, no key, no pytest needed
+python -m qualityscope test                # 240 tests, no model, no key, no pytest needed
 ```
 
-The tests are plain functions; `pytest -q` runs the same 238 where pytest is installed.
+The tests are plain functions; `pytest -q` runs the same 240 where pytest is installed.
 
 With a real model. It needs the environment variable `HALDEN_MODEL_KEY_FILE`, the path of a file that holds the model key; the key is read by the shared model connector at the moment of each call and is never logged, printed or stored. Optional: `HALDEN_MODEL` (default `claude-fable-5-2`), `HALDEN_EFFORT` (`medium` or `low`; anything higher is refused), `HALDEN_INVESTIGATOR_MODEL` and `HALDEN_CHALLENGER_MODEL` to put a different model behind one card.
 
@@ -126,7 +126,7 @@ python -m qualityscope run supplier-lot-split --record
 python -m qualityscope run second-complaint --record
 ```
 
-Each recorded run writes four files: the page, the page's record, the run in short (model, date, tokens, cost at dated list prices, hand-in checks, comparison with the answer key) and the full record of every turn. No run has been recorded yet.
+Each recorded run writes four files: the page, the page's record, the run in short (model, date, tokens, cost at dated list prices, hand-in checks, comparison with the answer key) and the full record of every turn. Three runs are recorded, one per scenario, in [reports/runs](reports/runs) (29 November 2026, Claude Fable 5.2, medium effort).
 
 The person's commands, not agent tools:
 

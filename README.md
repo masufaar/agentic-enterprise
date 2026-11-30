@@ -14,6 +14,8 @@ Background articles:
 - [Who decides to stop the plant?](https://www.linkedin.com/pulse/who-decides-stop-plant-mario-gracia-blhnf/) on the OT/IT Convergence Sentinel
 - [Who checks what that AI agent earned?](https://www.linkedin.com/pulse/who-checks-what-ai-agent-earned-mario-gracia-kso3f/) on the AI Value Ledger
 - [Who checks the ticket that AI agent closed?](https://www.linkedin.com/pulse/who-checks-ticket-ai-agent-closed-mario-gracia-qux1f/) on the Self-Healing Service Desk
+- [Who signs off when that AI agent reroutes your supply chain?](https://www.linkedin.com/pulse/who-signs-off-when-ai-agent-reroutes-your-supply-chain-mario-gracia-nqrwf/) on the Supply Chain Disruption War Room
+- [Who signs the recall that AI agent scoped?](https://www.linkedin.com/pulse/who-signs-recall-ai-agent-scoped-mario-gracia-jtzmf/) on the Complaint-to-Root-Cause Quality Agent
 
 ## The ten solutions
 
@@ -27,7 +29,7 @@ Background articles:
 | 6 | [Portfolio Truth Agent](solutions/06-portfolio-truth-agent/README.md) | Executives receive filtered, optimistic reporting and learn about failing projects too late. | [Business case](solutions/06-portfolio-truth-agent/BUSINESS_CASE.md) | Designed |
 | 7 | [Self-Healing Service Desk](solutions/07-self-healing-service-desk/README.md) | Service desk suites now ship agents that close tickets without a person, and the closed ticket is graded by the system that closed it. Nobody independent checks that the problem is gone, for the right person. Which ticket types may be closed alone is decided on confidence, not on evidence. | [Business case](solutions/07-self-healing-service-desk/BUSINESS_CASE.md) | Working |
 | 8 | [Network Digital Twin](solutions/08-network-digital-twin/README.md) | Outages caused by changes, and slow fault isolation across time zones. | [Business case](solutions/08-network-digital-twin/BUSINESS_CASE.md) | Designed |
-| 9 | [Complaint-to-Root-Cause Quality Agent](solutions/09-complaint-to-root-cause-quality-agent/README.md) | Quality investigations take weeks and recalls are scoped too broadly. | [Business case](solutions/09-complaint-to-root-cause-quality-agent/BUSINESS_CASE.md) | Designed |
+| 9 | [Complaint-to-Root-Cause Quality Agent](solutions/09-complaint-to-root-cause-quality-agent/README.md) | Quality investigations take weeks and recalls are scoped too broadly. | [Business case](solutions/09-complaint-to-root-cause-quality-agent/BUSINESS_CASE.md) | In build (one recorded real-model run per scenario) |
 | 10 | [AI Value Ledger](solutions/10-ai-value-ledger/README.md) | The company spends on AI and cannot say what it gets back. | [Business case](solutions/10-ai-value-ledger/BUSINESS_CASE.md) | Working (blueprint) |
 
 ## How the solutions fit together

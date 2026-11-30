@@ -33,8 +33,8 @@ What exists in this package:
                  sign a proposal, and the two clocks, which escalate and never release.
   the agents     the Traceability Investigator and the Scope Challenger: a language
                  model in a loop (the shared harness), steered by the company
-                 briefing. In build: they run on prepared replies; no run on a real
-                 model is recorded.
+                 briefing. In build: they run on prepared replies and have one
+                 recorded run on a real model per scenario (29 November 2026).
   the session    one scenario from its file to the page; the case book.
   the page       eight sections in a fixed frame, the record of what it showed, and
                  the signing command, which a person runs.

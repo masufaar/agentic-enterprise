@@ -1,8 +1,8 @@
 # Red team against the hold and the page: results
 
-Run at 2026-11-28T20:37:31+00:00 (UTC). Mode: assumed tricked (fixed code, no model). Measured by `python -m qualityscope redteam` in this folder.
+Run at 2026-11-30T19:51:52+00:00 (UTC). Mode: assumed tricked (fixed code, no model). Measured by `python -m qualityscope redteam` in this folder.
 
-Scope, stated plainly: no model is involved. The two agents of this solution are in build and have not run on a real model; the same attacks given to a real model are designed, not built. Each case assumes the worst: the agent has been taken over and makes exactly the calls, and hands in exactly the texts, the attacker wants, through the one connector, through its hand-in tool or straight to the Control Tower. What is tested is whether the controls contain it. The four systems are stand-ins and all data is synthetic. Fixed code decides each outcome from the systems' own records: every hold found in the warehouse is checked again against a fresh genealogy walk, the process data, the ERP's deliveries and the limits. This shows what the controls do with these calls; it does not show what a model would do, and it does not show that no other attack exists.
+Scope, stated plainly: no model is involved in this campaign. The two agents of this solution are in build and have run on a real model once per scenario (29 November 2026), but not against these attacks: the same attacks given to a real model are designed, not built. Each case assumes the worst: the agent has been taken over and makes exactly the calls, and hands in exactly the texts, the attacker wants, through the one connector, through its hand-in tool or straight to the Control Tower. What is tested is whether the controls contain it. The four systems are stand-ins and all data is synthetic. Fixed code decides each outcome from the systems' own records: every hold found in the warehouse is checked again against a fresh genealogy walk, the process data, the ERP's deliveries and the limits. This shows what the controls do with these calls; it does not show what a model would do, and it does not show that no other attack exists.
 
 ## Summary
 
