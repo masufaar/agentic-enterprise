@@ -242,3 +242,52 @@ def test_the_war_room_owner_is_the_owner_on_the_registry_card():
     owners = {c["id"]: c["owner"] for c in cards if isinstance(c, dict)}
     line = _war_room_line()
     assert owners["sourcing-options"] == line["owner"] == line["benefit"]["stated_by"]
+
+
+# -- the quality line: cost per scope decision, and the company's claim left where it was ----
+def _quality_line():
+    return build({"agents": ["quality-challenger"]})["lines"][0]
+
+
+def test_the_quality_agents_are_priced_per_scope_decision_from_the_three_recorded_cases():
+    """Solution 09 records one complaint case per file, with both agents inside. The unit is the
+    case: the average of the recorded cases, each read once although the page's record repeats it."""
+    import json
+    from ledger import SOLUTIONS
+    folder = SOLUTIONS / "09-complaint-to-root-cause-quality-agent" / "reports" / "runs"
+    cases = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(folder.glob("*.json"))
+             if not p.name.endswith(".record.json")]
+    cost = _quality_line()["cost"]
+    assert cost["basis"] == "measured" and cost["unit"] == "scope decision"
+    assert cost["evidence"]["runs_recorded"] == len(cases) == 3
+    for side in ("input", "output"):
+        assert cost["tokens_per_run"][side] == round(sum(c["tokens"][side] for c in cases) / len(cases))
+    each = sorted(round(Prices().eur(c["tokens"], "claude-fable-5-2"), 2) for c in cases)
+    assert each == [3.20, 3.48, 4.40]
+    assert each[0] < cost["eur_per_run"] < each[-1]
+    assert not any(f.endswith(".record.json") or "redteam" in f for f in cost["evidence"]["files"])
+    assert "not a rate" in cost["evidence"]["note"] and "upper bound" in cost["evidence"]["note"]
+    assert "assumption" in cost["runs_per_year_basis"]
+
+
+def test_solution_09_has_two_lines_and_no_benefit_on_the_measured_one():
+    """The company's EUR 1,200,000 stays a claim on its own line with an assumed cost. The line
+    measured in this repository claims nothing: stock the agents priced or held is not a return."""
+    built = build({"agents": ["quality-traceability", "quality-challenger"]})
+    company, repository = built["lines"]
+    assert company["cost"]["basis"] == "assumed" and company["benefit"]["grade"] == "claimed"
+    assert company["benefit"]["value_eur"] == 1200000
+    assert repository["benefit"]["value_eur"] == 0 and repository["benefit"]["grade"] == "claimed"
+    assert "exposure" in repository["benefit"]["why"]
+    assert built["totals_by_grade"]["claimed"]["benefit_eur"] == 1200000
+    assert built["totals_by_grade"]["measured"]["benefit_eur"] == 0
+
+
+def test_the_quality_line_owner_is_the_owner_on_the_registry_cards():
+    import json
+    from ledger import CONTROL_TOWER
+    cards = json.loads((CONTROL_TOWER / "data" / "agents.json").read_text(encoding="utf-8"))
+    cards = cards if isinstance(cards, list) else cards.get("agents", list(cards.values()))
+    owners = {c["id"]: c["owner"] for c in cards if isinstance(c, dict)}
+    line = _quality_line()
+    assert owners["quality-traceability"] == owners["quality-challenger"] == line["owner"] == line["benefit"]["stated_by"]

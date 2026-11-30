@@ -116,8 +116,9 @@ def line(entry: dict, prices: Prices, portfolio: dict) -> dict:
         per_run_tokens = {side: round(seen["tokens"][side] / seen["runs"]) for side in ("input", "output")}
         model, basis = seen["model"], "measured"
         evidence = {"runs_recorded": seen["runs"], "files": seen["files"],
-                    "note": "Measured from the run records of this repository. Cache reads are counted at the "
-                            "full input price, so this is an upper bound."}
+                    "note": "Measured from the run records of this repository. "
+                            + (f"{unit['basis']} " if unit and unit.get("basis") else "")
+                            + "Cache reads are counted at the full input price, so this is an upper bound."}
     else:
         per_run_tokens, model, basis = cost["tokens_per_run"], cost["model"], "assumed"
         evidence = {"runs_recorded": 0, "files": [],

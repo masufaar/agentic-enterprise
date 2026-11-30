@@ -21,11 +21,20 @@ import json
 from . import SOLUTIONS
 
 
+def _agent_id(name: str) -> str:
+    """The registry id inside the name a record gives an agent. Solution 09 writes which
+    proposal its challenger worked against ('quality-challenger against investigator');
+    the id is the first word, and an id never holds a space."""
+    return name.split(" ")[0]
+
+
 def records(solution: str) -> list[dict]:
     """Every recorded run of one solution, oldest file name first."""
     folder = SOLUTIONS / solution / "reports" / "runs"
     found = []
     for path in sorted(folder.glob("*.json")) if folder.exists() else []:
+        if path.name.endswith(".record.json"):
+            continue  # the record of the signed page (solution 09): the same case a second time
         try:
             run = json.loads(path.read_text(encoding="utf-8"))
         except json.JSONDecodeError:
@@ -33,7 +42,7 @@ def records(solution: str) -> list[dict]:
         if "tokens" in run and "models" in run:
             found.append({"file": f"{solution}/reports/runs/{path.name}", "tokens": run["tokens"],
                           "models": sorted(set(run["models"].values())), "seconds": run.get("seconds_to_page"),
-                          "agents": sorted(run["models"])})
+                          "agents": sorted({_agent_id(name) for name in run["models"]})})
     return found
 
 

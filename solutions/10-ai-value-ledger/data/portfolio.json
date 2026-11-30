@@ -1,5 +1,5 @@
 {
-  "_note": "Synthetic. The AI portfolio of Halden Industrial as the ledger reads it: one entry per registered agent that costs money. 'state_in_the_company' is what the fictional company says that agent does today; it is not the same as what this repository has behind the agent's card, which the Control Tower registry states. The ledger shows both, because a benefit measured in a company system can only belong to an agent that was running when it was measured. All figures are the fictional company's, except the cost of the Sentinel line, of the service desk line and of the war room line (sourcing-options), which is read from the real run records in this repository. The service desk line carries two registered agents, the resolution agent and the verifier that checks its closures, priced together per verified resolution. Solution 03 has two lines on purpose: disruption-monitor is the company's own claim about a monitor it says it runs, with an assumed cost; sourcing-options carries the two agents this repository has built and run, the disruption monitor and the sourcing options agent, priced together per feed signal assessed from their recorded runs, with no benefit claimed. People appear by role only.",
+  "_note": "Synthetic. The AI portfolio of Halden Industrial as the ledger reads it: one entry per registered agent that costs money. 'state_in_the_company' is what the fictional company says that agent does today; it is not the same as what this repository has behind the agent's card, which the Control Tower registry states. The ledger shows both, because a benefit measured in a company system can only belong to an agent that was running when it was measured. All figures are the fictional company's, except the cost of the Sentinel line, of the service desk line and of the war room line (sourcing-options), which is read from the real run records in this repository. The service desk line carries two registered agents, the resolution agent and the verifier that checks its closures, priced together per verified resolution. Solution 03 has two lines on purpose: disruption-monitor is the company's own claim about a monitor it says it runs, with an assumed cost; sourcing-options carries the two agents this repository has built and run, the disruption monitor and the sourcing options agent, priced together per feed signal assessed from their recorded runs, with no benefit claimed. Solution 09 has two lines for the same reason: quality-traceability is the company's own claim, made in the budget round before anything ran, with an assumed cost; quality-challenger carries the two agents this repository has built and run, the traceability investigator and the scope challenger, priced together per scope decision from the three recorded cases of 29 November 2026, with no benefit claimed. People appear by role only.",
   "year": 2026,
   "build_hour_eur": 95,
   "build_hour_basis": "assumption: fully loaded internal cost of one engineering hour",
@@ -189,6 +189,29 @@
         "note": "No benefit is claimed on this line. The agents behind it have run in this repository on synthetic data only, so no company system can have measured a return. The EUR 1,143,000 of open orders mapped in the recorded single-source halt is an exposure the agents made visible, not a benefit. The company's own claim for supply chain monitoring stays on the disruption-monitor line."
       },
       "state_in_the_company": "Not running in the company. Working as a blueprint in this repository: three recorded runs with a real model on 2026-11-25, nothing connected to a real system."
+    },
+    {
+      "id": "quality-challenger",
+      "name": "Complaint to root cause: traceability investigator with scope challenger, as built in this repository",
+      "solution": "09-complaint-to-root-cause-quality-agent",
+      "owner": "Head of Quality Assurance",
+      "cost": {
+        "from_run_records": "09-complaint-to-root-cause-quality-agent",
+        "unit": {
+          "name": "scope decision",
+          "basis": "One scope decision is one complaint case taken to the page a person signs: the investigator's proposal and every challenge by the challenger, as recorded in one case file. Three cases are recorded, one per scenario, so this is the average of three examples, not a rate. Both agents ran on the top model although the investigator's card says model class mid, so this is the cost on the top model."
+        },
+        "runs_per_year": 60,
+        "runs_per_year_basis": "assumption: 1,200 complaints a year, 5% of them needing a scope decision (solutions/09-complaint-to-root-cause-quality-agent/BUSINESS_CASE.md)",
+        "build_hours": 80,
+        "build_hours_basis": "assumption: the upper end of the thin working slice in solution 09's business case"
+      },
+      "claim": {
+        "value_eur": 0,
+        "stated_by": "Head of Quality Assurance",
+        "note": "No benefit is claimed on this line. The agents behind it have run in this repository on synthetic data only, so no company system can have measured a return. The stock value the agents priced or held in the recorded cases is an exposure they made visible, not a benefit. The levers in solution 09's business case are assumptions. The company's own claim of EUR 1,200,000 stays on the quality-traceability line, as a claim."
+      },
+      "state_in_the_company": "Not running in the company. In build in this repository: three recorded cases with a real model on 2026-11-29, one per scenario, nothing connected to a real system."
     }
   ],
   "measurements": {

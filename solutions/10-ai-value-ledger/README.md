@@ -90,6 +90,24 @@ At 2,400 signals a year (assumption: one a month for each of the top 200 supplie
 
 The live red-team record of solution 03 is in `reports/redteam/` and is not read, for the same reason as above.
 
+The quality agents have a measured line too, since 30 November 2026, and solution 09 has **two lines for the same reason**. `quality-traceability` is unchanged: the fictional company's claim of EUR 1,200,000, made in a budget round before anything ran, graded "claimed only", with an assumed cost. `quality-challenger` is what this repository has built and run: the traceability investigator and the scope challenger, priced together **per scope decision**, one complaint case taken to the page a person signs. The ledger reads the three case records of 29 November 2026 in `solutions/09-complaint-to-root-cause-quality-agent/reports/runs/`, on Claude Fable 5.2 at medium effort:
+
+| Recorded case | Tokens in / out | EUR per case |
+|---|---|---|
+| machine-drift | 409,314 / 12,808 | 3.48 |
+| supplier-lot-split | 352,462 / 16,353 | 3.20 |
+| second-complaint | 513,941 / 16,748 | 4.40 |
+| **One scope decision (average of the three)** | 425,239 / 15,303 | **3.69** |
+
+At 60 scope decisions a year (assumption: 1,200 complaints, 5% of them needing a scope decision, from solution 09's business case) that is EUR 222 of model cost. Build effort, 80 hours at EUR 95 (assumption), brings the first year to EUR 7,822. Four things to read with it:
+
+- Three cases, one per scenario, are examples, not a rate. The average is shown because the ledger needs one figure per unit; the three single figures stand beside it.
+- It is an upper bound: cache reads are counted at the full input price. The euro rate, 0.92 per USD, is an assumption.
+- Both agents ran on the top model, although the investigator's registry card says model class mid. The figure is the cost on the top model.
+- **No benefit is claimed on this line.** The agents have run on synthetic data only, so no company system can have measured a return. The stock the agents priced or held in the recorded cases is an exposure made visible, not a benefit, and the levers in solution 09's business case are assumptions. The page shows EUR 0, graded "claimed only", and a net first year of minus EUR 7,822. The EUR 1,200,000 stays where it was, on the company's line, as a claim without evidence.
+
+Each case leaves two files, the run and the record of the page a person signs. The ledger reads the run and skips the record, so a case is counted once. The red-team records of solution 09 are in `reports/redteam/` and are not read.
+
 The benefit side of that line is still the company's measurement of tickets **closed** without a person. The page says so on the line: a closure that comes back within seven days is not a saving. Designed: from the next quarter the measurement record counts verified resolutions only, from the verifier's findings.
 
 ## The three scenarios
@@ -126,7 +144,7 @@ A review needs a model key: put it in a file and set `HALDEN_MODEL_KEY_FILE` to 
 | `data/prices.json` | Model list prices, with the date they were read and their source |
 | `data/portfolio.json` | The synthetic AI portfolio of Halden Industrial, and the measurements the company holds |
 | `data/scenarios/` | The three scenarios |
-| `tests/` | 43 tests, on the scripted stand-in: no key, no cost |
+| `tests/` | 46 tests, on the scripted stand-in: no key, no cost |
 | `BUILD_LOG.md` | Decisions, alternatives set aside, and tokens per step |
 
 ## The recorded runs of 20 November 2026
@@ -164,7 +182,7 @@ The runs that found this were made before the fix and are not published: their f
 
 ## Limits
 
-- All data is synthetic and belongs to the fictional company Halden Industrial, except the cost of the Sentinel line, of the service desk line and of the war room line (`sourcing-options`).
+- All data is synthetic and belongs to the fictional company Halden Industrial, except the cost of the Sentinel line, of the service desk line, of the war room line (`sourcing-options`) and of the quality line (`quality-challenger`).
 - The ledger prices tokens. It does not price the people who run the agents, the systems they call or the licences underneath; build effort is in, as an assumption.
 - The euro rate is an assumption stated in `data/prices.json`.
 - The grade says how good the evidence is, not whether the measurement was well designed. A badly designed measurement still grades as `measured`; the analyst agent is asked to say what was measured and over what period, so a reader can judge it.

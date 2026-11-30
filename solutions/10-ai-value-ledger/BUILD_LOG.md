@@ -162,3 +162,43 @@ Choosing the unit and keeping the benefit side honest needed the main model. The
 
 - A review by the analyst agent on a scenario that holds the new line (needs Mario's key; a scenario file would be added first). Designed.
 - The synthetic line's owner reads "Head of Supply Chain"; the registry card of `disruption-monitor` reads "Head of Supply Chain Planning". Not changed here.
+
+
+## Session 5, 30 November 2026: the quality line is measured (solution 09, process step 3c)
+
+Asked by Mario: the ledger line for solution 09, unit "scope decision", cost measured from the three recorded runs of 29 November, benefit EUR 0 "claimed only".
+
+### Decisions
+
+- **Two lines for solution 09, as for solution 03.** `quality-traceability` stays as it was: the company's claim of EUR 1,200,000, claimed only, cost assumed. Reason: the scenario `benefit-without-evidence` and its recorded run of 20 November rest on that line; setting it to EUR 0 would have changed what a recorded run says. The new line `quality-challenger` carries what this repository built and ran, with no benefit claimed. Alternative set aside: one line with the claim replaced.
+- **The unit is the case file, not a mix of agent runs.** `from_run_records` with a unit name: one recorded case is one scope decision, with every agent run inside it. Reason: the challenger runs once or twice a case depending on the scenario (against the investigator, and against the suite proposal where there is one); a share per agent would have been a second assumption. Alternative set aside: `from_agent_runs` with shares, as for solutions 03 and 07.
+- **The ledger shows the average of the three cases (EUR 3.69) and the README shows the three single figures beside it.** The ledger needs one figure per unit. The basis text on the line says "the average of three examples, not a rate".
+- **Volume 60 scope decisions a year and 80 build hours**, both assumptions taken from solution 09's business case and labelled as such on the line.
+- **Two changes in the fixed code of `ledger/runs.py`, one in `ledger/ledger.py`.** (1) An agent's id is read as the first word of the name a record gives it, because solution 09 writes "quality-challenger against investigator". (2) Files ending `.record.json` are skipped: solution 09 writes the record of the signed page beside the run, with the same tokens; reading both counted each case twice (found on the first try: 6 records instead of 3; the average was the same, the count was wrong). (3) A line built from run records now prints the basis of its unit, as a line built from agent runs already did. The Sentinel line was re-read after the change: 5 records, EUR 0.72 a run, unchanged.
+
+### What was measured
+
+- One scope decision: 425,239 tokens in and 15,303 out on average, EUR 3.69, upper bound (cache reads at the full input price), euro at 0.92 per USD (assumption). Single cases: EUR 3.48, 3.20, 4.40.
+- At 60 a year (assumption): EUR 222 of model cost. With 80 build hours at EUR 95 (assumption): EUR 7,822 in the first year. Benefit EUR 0, net minus EUR 7,822.
+- Whole portfolio, seven lines: first-year cost EUR 126,728, of which EUR 75,777 measured.
+
+### What was checked
+
+- Before the change Mario ran the suites after the registry change of solution 09: solution 02 92 passed, 03 51, 07 79, 10 43, shared 15.
+- Three new tests (46 in this solution). The assistant's workspace has no pytest: it ran all 46 test functions with a small stand-in for `pytest.raises`, all passed; Mario runs the real suite.
+- `reports/ledger-latest.md` is the `pays-back` scenario, which does not hold the new line; not regenerated. The three scenarios and their recorded runs are unchanged.
+
+### Tokens
+
+| Step | What | Model | Tokens |
+|---|---|---|---|
+| 1 | Charter, process, handover, solution 09 log, ledger code and run records read | Main (Claude Fable 5.2, medium effort) | About 95,000 in, 5,000 out, estimated |
+| 2 | The line, the code changes, tests, pages, roadmap, both logs | Main | About 60,000 in, 12,000 out, estimated |
+
+No tool reports the main session's tokens; both rows are estimates. The whole step is lighter-model work (Sonnet 5.5); it ran on Fable 5.2 because the chat was opened on it.
+
+### Open
+
+- The company line names the owner "Head of Quality"; the registry cards of solution 09 say "Head of Quality Assurance". Not changed, because the recorded run of 20 November quotes the old line. The new line uses the registry's title, and a test holds it there.
+- A review by the analyst agent on a scenario that holds the new line (needs Mario's key; a scenario file first). Designed.
+- When solution 09 runs on a second model class, the line will mix models unless the portfolio names which runs it reads. To decide then.
