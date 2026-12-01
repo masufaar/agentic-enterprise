@@ -9,7 +9,8 @@ The issue: each solution scores its agents in its own way, so a board cannot com
 | `record.py` | Working, tested | The one run record: who ran, on which model, how it ended, tokens, seconds, tool calls, every yes/no check, and what the control layer refused or handed back. It names the recorded file with a hash and copies no tool input or result. |
 | `adapters/solution_09.py` | Working, tested | Reads the three recorded real-model runs of solution 09 into run records. |
 | `adapters/solution_03.py`, `adapters/solution_07.py` | Working, tested | Read the three recorded runs of solution 03 and the four of solution 07. Each turns the run's own score against the answer key into one yes/no check per item, and stops if its count is not the run's count. |
-| Adapters for solutions 02 and 10 | Designed | |
+| `adapters/solution_02.py`, `adapters/solution_10.py` | Working, tested | Read the five recorded nights of solution 02 and the four runs of solution 10. Their run files hold no answer key, so these adapters check only what the file can support (how each part ended; for 02 also that every isolation waited for a named person). Whether the plan or the verdict was right is not checked: an answer key for both is designed. |
+| `adapters.read_all` | Working, tested | All 19 recorded real-model runs of the repository as run records. |
 | Trace export (OpenTelemetry generative-AI conventions v0.1.0, status Development) | Designed | |
 | Frozen sets with a hash, first baseline | Designed | |
 | Scorecard per agent on the registry card and the board report | Designed | |
@@ -39,4 +40,4 @@ The last two lines are the same case run twice on the same day: 4 of 6, then 6 o
 
 Limits. Reading recorded runs proves the checks, not the model. All data is synthetic and belongs to the fictional company Halden Industrial; nothing is connected to a real system.
 
-Tests: `cd shared; python -m pytest` (the 14 evaluation tests run with the 15 harness tests; no model and no key).
+Tests: `cd shared; python -m pytest` (the 19 evaluation tests run with the 15 harness tests; no model and no key).
