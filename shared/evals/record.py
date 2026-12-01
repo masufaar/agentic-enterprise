@@ -113,6 +113,41 @@ def check(check_id: str, question: str, passed: bool, agent: str | None,
             "passed": bool(passed), "agent": agent, "source": source}
 
 
+def ended_checks(agents: list) -> list:
+    """One check per agent's part of a run: did it end by a hand-in that was accepted?
+    The harness records 'handed in' only when the hand-in checks let it through."""
+    seen: dict = {}
+    out = []
+    for a in agents:
+        seen[a["agent"]] = seen.get(a["agent"], 0) + 1
+        out.append(check(f"hand-in/{a['agent']}-{seen[a['agent']]}",
+                         f"part {seen[a['agent']]} of {a['agent']} ended with an accepted hand-in",
+                         a["ended"] == "handed in", a["agent"], "hand-in checks"))
+    return out
+
+
+def audit_check(audit: dict) -> dict:
+    return check("audit/chain-intact", "the audit chain of the run is intact",
+                 audit["chain"] == "chain intact", None, "audit trail")
+
+
+def controls(data: dict) -> dict:
+    """What the control layer refused or handed back, without the texts."""
+    return {
+        "refused": [{"agent": x["agent"], "rule": x["rule"], "operation": x.get("operation")}
+                    for x in data.get("refused") or []],
+        "handed_back": [{"agent": x["agent"]} for x in data.get("handed_back") or []],
+        "held": len(data.get("held") or []),
+    }
+
+
+def must_match(what: str, derived: int, recorded: int, path) -> None:
+    """The checks an adapter derives must be the ones the run itself counted.
+    If not, the run file and the answer key no longer belong together."""
+    if derived != recorded:
+        raise ValueError(f"{Path(path).name}: {what}: derived {derived}, the run recorded {recorded}")
+
+
 def build(*, solution: str, path: Path, repo_root: Path, decides: str,
           prepared_replies: bool, agents: list, checks: list, controls: dict,
           audit: dict, seconds_to_page, cost: dict | None,
