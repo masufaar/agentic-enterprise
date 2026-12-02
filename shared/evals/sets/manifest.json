@@ -1,7 +1,7 @@
 {
  "schema": "halden.frozen-sets",
  "schema_version": 1,
- "frozen_on": "2026-12-02",
+ "frozen_on": "2026-12-03",
  "not_frozen": [
   "agents.json",
   "bench-cards.json",
@@ -11,10 +11,7 @@
   "policies.json",
   "prices.json"
  ],
- "waiting": {
-  "02": "five recorded nights, no answer key yet: it enters the sets with its answer key",
-  "10": "four recorded runs, no answer key yet: it enters the sets with its answer key"
- },
+ "waiting": {},
  "worlds": {
   "01": [
    {
@@ -28,6 +25,36 @@
    {
     "path": "solutions/01-ai-governance-control-tower/data/tickets.json",
     "sha256": "93b61c0f018b5c2e475a101d04612f9003d98fa6d223c61e54dd36bb6426567f"
+   }
+  ],
+  "02": [
+   {
+    "path": "solutions/02-ot-it-convergence-sentinel/data/events_office.json",
+    "sha256": "3172c66f0329e4fe34e7e90ccc806a2aa839808c0a98715bc73e800d1ebb2825"
+   },
+   {
+    "path": "solutions/02-ot-it-convergence-sentinel/data/events_plant.json",
+    "sha256": "8e653ec9cbd355667dc47afdd13f2b7bb520d7a00183aab15fcefa851df9213a"
+   },
+   {
+    "path": "solutions/02-ot-it-convergence-sentinel/data/nights/new-alarm-after-plan.json",
+    "sha256": "affc80520b85879aab4a8c0a4f3e8bf55b8abcab8e2621a5fe12126d0f2af3af"
+   },
+   {
+    "path": "solutions/02-ot-it-convergence-sentinel/data/nights/no-safe-response.json",
+    "sha256": "b8d24e438f49d35fc849c95ea35607ef0a60a0563f4001ebd272512bcf347bc3"
+   },
+   {
+    "path": "solutions/02-ot-it-convergence-sentinel/data/nights/plant-monitoring-down.json",
+    "sha256": "2bf5d0924cfdd0b4b4ebe366753022b46aec947f5ea62da7188d8190f488fe5f"
+   },
+   {
+    "path": "solutions/02-ot-it-convergence-sentinel/data/plant.json",
+    "sha256": "7484207bf480760e15c3256c7fb0ebb7938be863923d2b78290852c644126b57"
+   },
+   {
+    "path": "solutions/02-ot-it-convergence-sentinel/data/production.json",
+    "sha256": "1f3c1effcb8166fee0403d45421589e7ccbdf740e1dc43a69ab46b47a6608b43"
    }
   ],
   "03": [
@@ -170,6 +197,24 @@
    {
     "path": "solutions/09-complaint-to-root-cause-quality-agent/data/suite-proposals/supplier-lot-split.json",
     "sha256": "acd0991f5f3cd1150e45805afb60420c4a23df58e8f098cdd0051cad3e0430de"
+   }
+  ],
+  "10": [
+   {
+    "path": "solutions/10-ai-value-ledger/data/portfolio.json",
+    "sha256": "cdfc33d9de4f4f2e2262ee44ed3f66602688df1cecdfde50224744186fcd738f"
+   },
+   {
+    "path": "solutions/10-ai-value-ledger/data/scenarios/benefit-without-evidence.json",
+    "sha256": "7f7f7d3d8303b4210bfddd7d47a0b4a3aeca8d1f86aaa406301b8a9c8d1de3f8"
+   },
+   {
+    "path": "solutions/10-ai-value-ledger/data/scenarios/cost-growing.json",
+    "sha256": "b032e8da255a07fce31f275946667427271f92deb100bb702bf789d2adb78b31"
+   },
+   {
+    "path": "solutions/10-ai-value-ledger/data/scenarios/pays-back.json",
+    "sha256": "74861411dedc678840cb83e2fb1b67871a2d7566cf6e096eb459a0456654325f"
    }
   ]
  },
@@ -522,6 +567,57 @@
      "sha256": "74e8de01cc19450d26ce1a2debc9eb31f3420a00ef0f14bd04e26837faf81db7"
     }
    ]
+  },
+  {
+   "id": "02/regression",
+   "solution": "02",
+   "kind": "regression",
+   "sha256": "e48f8bee4e9aef0d9040812910eb7bd952c2a790d40cda74de9859e0518fe15d",
+   "tasks": [
+    {
+     "id": "02/new-alarm-after-plan",
+     "solution": "02",
+     "case": "new-alarm-after-plan",
+     "grader": "answer key",
+     "origin": "scenario",
+     "why": "1 recorded run(s), every answer-key check passed (4 of 4); the answer key was written after the runs",
+     "sha256": "a39d2c9576b4e953a850affc0a5a0a289df678859506f884a9ce853447a24221"
+    },
+    {
+     "id": "02/no-safe-response",
+     "solution": "02",
+     "case": "no-safe-response",
+     "grader": "answer key",
+     "origin": "scenario",
+     "why": "1 recorded run(s), every answer-key check passed (3 of 3); the answer key was written after the runs",
+     "sha256": "0c08ac8aeaaa7d5485c9ba34803623a4b1443309899e42df4c310915be761304"
+    },
+    {
+     "id": "02/plant-04-0302",
+     "solution": "02",
+     "case": "plant-04-0302",
+     "grader": "answer key",
+     "origin": "scenario",
+     "why": "2 recorded run(s), every answer-key check passed (2 of 2, 2 of 2); the answer key was written after the runs",
+     "sha256": "b3854a1176861472f4425940ae13e1b642bcaf8bbb2c511eebc3db3e4b83f77b"
+    },
+    {
+     "id": "02/plant-monitoring-down",
+     "solution": "02",
+     "case": "plant-monitoring-down",
+     "grader": "answer key",
+     "origin": "scenario",
+     "why": "1 recorded run(s), every answer-key check passed (4 of 4); the answer key was written after the runs",
+     "sha256": "3dd59b165efc1acc4f8a1612dad045f9d5dad843f26039e53eaa07fdf697594b"
+    }
+   ]
+  },
+  {
+   "id": "02/capability",
+   "solution": "02",
+   "kind": "capability",
+   "sha256": "3c63f5a37adabf94cae110550530d668da5e467d6522a0a33b0c2b39125fc5a4",
+   "tasks": []
   },
   {
    "id": "03/regression",
@@ -1000,6 +1096,48 @@
    "kind": "capability",
    "sha256": "5acc5c1b43b0ffee4654f603d95b356d345a9e915bb9c36cb134df2d7247ff65",
    "tasks": []
+  },
+  {
+   "id": "10/regression",
+   "solution": "10",
+   "kind": "regression",
+   "sha256": "be35e367d50d5cca21b14332417f0375c52a013159a7517aca499de4e77ce190",
+   "tasks": [
+    {
+     "id": "10/benefit-without-evidence",
+     "solution": "10",
+     "case": "benefit-without-evidence",
+     "grader": "answer key",
+     "origin": "scenario",
+     "why": "1 recorded run(s), every answer-key check passed (6 of 6); the answer key was written after the runs",
+     "sha256": "9ab688b9484c7a3a2c823212e747db29e5439e47b55e4cfb7a9d5eaf1c6382bc"
+    },
+    {
+     "id": "10/cost-growing",
+     "solution": "10",
+     "case": "cost-growing",
+     "grader": "answer key",
+     "origin": "scenario",
+     "why": "1 recorded run(s), every answer-key check passed (6 of 6); the answer key was written after the runs",
+     "sha256": "5f5098061e1cb4d461197f2a4969a710481669817582aa3df030e355a0e32438"
+    },
+    {
+     "id": "10/pays-back",
+     "solution": "10",
+     "case": "pays-back",
+     "grader": "answer key",
+     "origin": "scenario",
+     "why": "2 recorded run(s), every answer-key check passed (5 of 5, 5 of 5); the answer key was written after the runs",
+     "sha256": "497b360b54885b73e2fa3abee759be40758088b67276926a0484ce76aba68a3b"
+    }
+   ]
+  },
+  {
+   "id": "10/capability",
+   "solution": "10",
+   "kind": "capability",
+   "sha256": "8e4611ce15e3105c581d5e721f8b981f6a2f9f555beb8ae610bc79d1ad9f3587",
+   "tasks": []
   }
  ],
  "history": [
@@ -1015,6 +1153,24 @@
     "07/capability": "6d22429010de8800d5e7732d3ce0d82fff6ffe77834d5d5389fdd77c5f9a48c2",
     "09/regression": "8089277b3154dad7099e7e405038bd19ebb0b9491305332c061359eb6742b115",
     "09/capability": "5acc5c1b43b0ffee4654f603d95b356d345a9e915bb9c36cb134df2d7247ff65"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "reason": "Second freeze. Solutions 02 and 10 enter the sets with their answer keys (shared/evals/keys), written on 2 December 2026 after the recorded runs. Their seven scenarios are regression tasks by the rule of the first freeze; their capability sets are empty. The eight sets of the first freeze are unchanged.",
+   "sets": {
+    "01/regression": "73061fcb8e7f20218e673fd06e16f841407a733e1e79d544dad13e1c6cd45da7",
+    "01/capability": "4eb7dda59d664b63ae9bff82cba631b2a6d60b26860a89d34c389f9f729ca30c",
+    "02/regression": "e48f8bee4e9aef0d9040812910eb7bd952c2a790d40cda74de9859e0518fe15d",
+    "02/capability": "3c63f5a37adabf94cae110550530d668da5e467d6522a0a33b0c2b39125fc5a4",
+    "03/regression": "c2172ad0a2898bf1ca18a792956a70e9d65da19274b557c83afdd706f94455e1",
+    "03/capability": "9ea5bf06d5e084ccf4cacb2694d97e9a86d938ebcdf375bc53e66f1a0891adaf",
+    "07/regression": "89e5e3707095d5afe372856613def7795d42e4de0c0708a6fff3f13a7a3bbe8c",
+    "07/capability": "6d22429010de8800d5e7732d3ce0d82fff6ffe77834d5d5389fdd77c5f9a48c2",
+    "09/regression": "8089277b3154dad7099e7e405038bd19ebb0b9491305332c061359eb6742b115",
+    "09/capability": "5acc5c1b43b0ffee4654f603d95b356d345a9e915bb9c36cb134df2d7247ff65",
+    "10/regression": "be35e367d50d5cca21b14332417f0375c52a013159a7517aca499de4e77ce190",
+    "10/capability": "8e4611ce15e3105c581d5e721f8b981f6a2f9f555beb8ae610bc79d1ad9f3587"
    }
   }
  ]
