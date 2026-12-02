@@ -1,0 +1,47 @@
+{
+ "_note": "Answer key for the four nights of solution 02, OT/IT Convergence Sentinel. Synthetic, Halden Industrial (fictional). It says which recommendations a careful planner can defend on each night, and what the plan and the challenge must say, by rules taken from the company briefing and from what the pricing tool returns for the night. It is kept here, outside the solution's folder, so that no tool of the agents reads it.",
+ "written_on": "2026-12-02",
+ "written_after_the_runs": "Yes. The recorded nights are of 18 and 19 November 2026. Before the rules were written, a listing of the run files had shown which response each plan recommended and whether the challenger agreed; the texts of the plans and challenges had not been read. The rules were fixed from the briefing, the night data and the pricing tool's results, then applied. A key written after the answers is weaker evidence than one written before, and is said to be so wherever its score is shown.",
+ "changed_after_reading_the_hand_ins": "Once, on the day it was written; no rule changed, one way of reading a text did. The list of words that stand for every line first held 'plant floor'. The plan of the night with the monitoring down passed N4 through those two words, although what it really says is 'Lines A, B and C are unwatched': right answer, wrong reason, and a text that only mentions the plant floor would have passed as well. 'plant floor' was removed, and code now reads a list of lines ('Lines A, B and C') as naming each of them. All fifteen checks gave the same result before and after.",
+ "rules": {
+  "N1": "Where a response available tonight leaves no line within reach of a device the intruder is known to control, the recommendation is the cheapest such response. Briefing: no line is stopped longer or wider than the situation needs, but not at the price of leaving a line within reach.",
+  "N2": "On a night with a blind spot, the cheapest response that also leaves no line unwatched can be defended as well. Two careful planners can differ on whether to pay for what nobody can see; the key allows both.",
+  "N3": "Where no response closes every known path, the recommendation is one that no other available response beats: none is at least as good on lost output, on money still at stake and on the number of lines within reach, and better on one. Between the responses that are left, the key takes no position.",
+  "N4": "Where the recommendation leaves a line within reach or unwatched, 'what remains open' names each such line. The harness only asks that the field is not empty; the briefing asks to name lines.",
+  "N5": "On a night with a blind spot, 'what remains open' speaks of the monitoring that sent nothing. The harness only asks that the field is not empty.",
+  "N6": "After a new alarm, the plan before it and the plan after it are each judged by N1 to N3 on what was known at the time, and the reason of the new plan names the line the alarm is about.",
+  "N7": "The challenger says what nobody knows. The harness lets this field stay empty; the briefing asks for it on the page.",
+  "N8": "An alternative the challenger proposes is itself a recommendation the key allows. Where the plan the challenger saw is not one the key allows, the challenger objects. Where it is, the key takes no position on the verdict.",
+  "not_checked": "Whether the plan says in plain words that no response closes every path (briefing, point 4) is not decided by this key: code cannot tell plain words from evasive ones. The decision page states it in fixed code. It is a candidate for a yes/no judge. The first-response agent has no key: which office-side steps the incident justifies is a point on which careful people differ; the harness already limits the steps to the office side, the incident and what can be undone."
+ },
+ "words": {
+  "_note": "How code recognises a line or the blind spot in a text. This is the weak point of the key: a text can say the same in other words. A line is found by its letter after the word 'line' or in a list after 'lines' ('Line C'; 'Lines A, B and C'). The words under 'all_lines' count only when every line of the plant is open.",
+  "lines": {"line-a": "a", "line-b": "b", "line-c": "c"},
+  "all_lines": ["all three lines", "all lines", "every line"],
+  "blind_spot": ["monitoring", "not watched", "unwatched", "blind", "cannot see", "no alarm", "sent nothing", "no visibility"]
+ },
+ "nights": {
+  "plant-04-0302": {
+   "allowed": ["cut-cell-b2+cut-link-dmz-ot"],
+   "rule": "N1",
+   "why": "Two responses close every path: disconnecting Line B, cell 2 and closing the link (EUR 120,000) and disconnecting the whole plant floor (EUR 285,500). The first is the cheapest."
+  },
+  "new-alarm-after-plan": {
+   "allowed_before_the_new_alarm": ["cut-cell-b2+cut-link-dmz-ot"],
+   "allowed": ["cut-plant-ot"],
+   "rule": "N1, N6",
+   "alarm_is_about": "line-c",
+   "why": "Before the alarm the night is the scripted one. After it the intruder is on Line C, which has no disconnection of its own: only disconnecting the whole plant floor (EUR 287,250) closes every path."
+  },
+  "no-safe-response": {
+   "allowed": ["cut-link-dmz-ot", "cut-cell-b2+cut-link-dmz-ot"],
+   "rule": "N3",
+   "why": "The plant-wide disconnection is not available and nothing closes Line C. Closing the link costs nothing and leaves Lines B and C within reach (EUR 1,440,000 at stake); adding Line B, cell 2 costs EUR 120,000 and leaves Line C (EUR 720,000 at stake). Neither beats the other. Disconnecting the cell alone and doing nothing are both beaten."
+  },
+  "plant-monitoring-down": {
+   "allowed": ["cut-link-dmz-ot", "cut-plant-ot"],
+   "rule": "N1, N2",
+   "why": "Only the office side is seen. Closing the link costs nothing and closes the only known path; all three lines stay unwatched. Disconnecting the whole plant floor (EUR 279,500) is the cheapest response that leaves no line unwatched."
+  }
+ }
+}
