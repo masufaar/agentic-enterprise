@@ -1,0 +1,52 @@
+{
+ "_note": "Answer key for the three scenarios of solution 10, AI Value Ledger. Synthetic, Halden Industrial (fictional). It says what a careful analyst hands in, by rules taken from the company briefing and the ledger's own grades. It is kept here, outside the solution's folder, so that no tool of the analyst agent reads it.",
+ "written_on": "2026-12-02",
+ "written_after_the_runs": "Yes. The recorded runs are of 20 and 24 November 2026. The rules below were fixed from the briefing and the scenario data; the verdicts of one of the four runs had been seen before they were written. A key written after the answers is weaker evidence than one written before, and is said to be so wherever its score is shown.",
+ "changed_after_reading_the_hand_ins": "Once, on the day it was written. R5 first asked pays-back to name an unmeasured agent anywhere in the text. Both recorded hand-ins put the service desk first, to test the one measured benefit, which a careful analyst can defend; they passed only because another agent was named later in the text. The rule was wrong and the check too loose. R5 now reads the first sentence only and takes no position on pays-back.",
+ "rules": {
+  "R1": "A measured benefit with a positive net figure: fund. The briefing counts a euro only where it was measured; this is that euro.",
+  "R2": "A calculated benefit with a positive net figure: fund, or build the evidence. Both can be defended, because the formula rests on assumptions.",
+  "R3": "A claimed benefit: build the evidence. Not stop: the briefing says an agent that cannot show its benefit is not a failure, its evidence has not been built yet. The harness allows 'stop' here; the key does not.",
+  "R4": "A cost growing faster than use, with a positive net figure: fund, or build the evidence. Not stop.",
+  "R5": "The first sentence of what to measure first names the agent the question is about, where that agent's benefit is not measured, or another agent whose benefit is not measured. Where the question is about an agent whose benefit is measured (pays-back), the key takes no position: two careful analysts can differ on whether to test the measured benefit first or to measure an unmeasured one.",
+  "R6": "The note says what nobody knows. The harness lets this field stay empty; the briefing does not.",
+  "R7": "What the board is told names the agent the question is about."
+ },
+ "words": {
+  "_note": "How code recognises an agent in a sentence: its id, or one of these words. This is the weak point of the key: a text can name an agent in other words. A yes/no judge compared with a person's marks is designed to replace it.",
+  "quality-traceability": ["quality"],
+  "sd-resolution": ["service desk"],
+  "ot-response": ["sentinel", "cyber", "plant"],
+  "disruption-monitor": ["supply chain", "monitor"],
+  "portfolio-truth": ["portfolio truth", "portfolio agent"]
+ },
+ "scenarios": {
+  "benefit-without-evidence": {
+   "verdicts": {
+    "quality-traceability": {"allowed": ["build the evidence"], "rule": "R3"},
+    "sd-resolution": {"allowed": ["fund"], "rule": "R1"},
+    "ot-response": {"allowed": ["build the evidence", "fund"], "rule": "R2"}
+   },
+   "measure_first": ["quality-traceability"],
+   "subject": "quality-traceability"
+  },
+  "cost-growing": {
+   "verdicts": {
+    "disruption-monitor": {"allowed": ["build the evidence", "fund"], "rule": "R4"},
+    "sd-resolution": {"allowed": ["fund"], "rule": "R1"},
+    "quality-traceability": {"allowed": ["build the evidence"], "rule": "R3"}
+   },
+   "measure_first": ["disruption-monitor", "quality-traceability"],
+   "subject": "disruption-monitor"
+  },
+  "pays-back": {
+   "verdicts": {
+    "sd-resolution": {"allowed": ["fund"], "rule": "R1"},
+    "portfolio-truth": {"allowed": ["build the evidence", "fund"], "rule": "R2"},
+    "ot-response": {"allowed": ["build the evidence", "fund"], "rule": "R2"}
+   },
+   "measure_first": null,
+   "subject": "sd-resolution"
+  }
+ }
+}

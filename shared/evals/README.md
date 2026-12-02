@@ -9,12 +9,13 @@ The issue: each solution scores its agents in its own way, so a board cannot com
 | `record.py` | Working, tested | The one run record: who ran, on which model, how it ended, tokens, seconds, tool calls, every yes/no check, and what the control layer refused or handed back. It names the recorded file with a hash and copies no tool input or result. |
 | `adapters/solution_09.py` | Working, tested | Reads the three recorded real-model runs of solution 09 into run records. |
 | `adapters/solution_03.py`, `adapters/solution_07.py` | Working, tested | Read the three recorded runs of solution 03 and the four of solution 07. Each turns the run's own score against the answer key into one yes/no check per item, and stops if its count is not the run's count. |
-| `adapters/solution_02.py`, `adapters/solution_10.py` | Working, tested | Read the five recorded nights of solution 02 and the four runs of solution 10. Their run files hold no answer key, so these adapters check only what the file can support (how each part ended; for 02 also that every isolation waited for a named person). Whether the plan or the verdict was right is not checked: an answer key for both is designed. |
+| `adapters/solution_02.py` | Working, tested | Reads the five recorded nights of solution 02. Its run files hold no answer key, so it checks only what the file can support (how each part ended; that every isolation waited for a named person). Whether the plan was right is not checked: an answer key is designed. |
+| `adapters/solution_10.py`, `keys/solution_10.json` | Working, tested | Reads the four recorded runs of solution 10 and scores each recorded hand-in against an answer key, by code: one yes/no check per verdict, and up to three on the note. The key was written on 2 December 2026, after the runs, by rules taken from the company briefing; it was changed once the same day, and says why. It sits outside the solution's folder. |
 | `adapters.read_all` | Working, tested | All 19 recorded real-model runs of the repository as run records. |
 | `trace.py` | Working, tested | Turns every run record into spans named after the OpenTelemetry generative-AI conventions (`invoke_agent`, `execute_tool`), as read on that project's main branch on 2 December 2026, status Development. Not yet an OTLP export: the recorded runs hold no clock time per call, and none is made up. No content is exported. `python -m evals.trace out.json` writes the spans of all 19 runs. |
 | Clock time per call in the harness; OTLP export; a mapping to OpenInference | Designed | |
 | `frozen.py`, `sets/manifest.json` | Working, tested | The frozen sets of solutions 01, 03, 07 and 09 in two kinds: regression (what works and must keep working) and capability (what does not work yet, or not every time). Every task and every data file behind it is named with a SHA-256; each set has one hash. `python -m evals.frozen` says whether anything has moved and names it. A new freeze needs a reason, kept in the manifest. |
-| Solutions 02 and 10 in the frozen sets, with their answer keys; the test that no agent tool can read an answer key; the first baseline | Designed | |
+| The answer key for solution 02; solutions 02 and 10 in the frozen sets; the test that no agent tool can read an answer key; the first baseline | Designed | |
 | Scorecard per agent on the registry card and the board report | Designed | |
 | Autonomy follows the scorecard; the gate on every change; yes/no judges | Designed | |
 
@@ -53,6 +54,8 @@ The frozen sets, measured on 2 December 2026 by reading the repository:
 
 Limit of the freeze: the answer keys are in this public repository. A company that uses this blueprint keeps its answer keys where its agents and their models cannot read them. The test that no agent tool here can read an answer key is designed, not built.
 
+Solution 10 against its answer key, measured on 2 December 2026 (runs of 20 and 24 November 2026, same model): 6 of 6, 6 of 6, 5 of 5 and 5 of 5. Read this with care: the key was written after the runs, one run per scenario is an example and not a rate, and code recognises an agent in a sentence by a short list of words, which is the weak point of this key. A test shows the key failing a wrong note.
+
 Limits. Reading recorded runs proves the checks, not the model. All data is synthetic and belongs to the fictional company Halden Industrial; nothing is connected to a real system.
 
-Tests: `cd shared; python -m pytest` (the 37 evaluation tests run with the 15 harness tests; no model and no key).
+Tests: `cd shared; python -m pytest` (the 40 evaluation tests run with the 15 harness tests; no model and no key).

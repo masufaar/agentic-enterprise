@@ -34,14 +34,51 @@ def test_solution_02_does_not_judge_the_plan():
     assert not any(c["source"] == "answer key" for c in night["checks"])
 
 
-def test_solution_10_four_runs_with_the_one_check_the_file_supports():
+def _key_checks(record):
+    return {c["id"]: c["passed"] for c in record["checks"] if c["source"] == "answer key"}
+
+
+def test_solution_10_four_runs_scored_against_the_answer_key():
     records = solution_10.read_all(REPO)
     assert len(records) == 4
     for r in records:
         assert rr.validate(r) == []
-        assert [c["id"] for c in r["checks"]] == ["hand-in/value-ledger-1"]
+        assert r["extra"]["answer_key"] == "shared/evals/keys/solution_10.json"
+        assert r["extra"]["answer_key_written_after_the_runs"] is True
+        assert all(c["agent"] == "value-ledger" for c in r["checks"])
         source = rr.read_json(REPO / r["source"]["path"])
         assert r["totals"]["tokens_input"] == source["tokens"]["input"]
+    assert [len(_key_checks(r)) for r in records] == [6, 6, 5, 5]
+    assert all(all(_key_checks(r).values()) for r in records)
+
+
+def test_solution_10_key_takes_no_position_where_two_analysts_can_differ():
+    key = rr.read_json(solution_10.KEY)
+    assert key["scenarios"]["pays-back"]["measure_first"] is None
+    assert key["written_after_the_runs"].startswith("Yes")
+    assert "changed_after_reading_the_hand_ins" in key
+
+
+def test_solution_10_key_can_fail_a_wrong_note():
+    key = rr.read_json(solution_10.KEY)
+    expected = key["scenarios"]["benefit-without-evidence"]
+    wrong = {"verdicts": [{"agent": "quality-traceability", "verdict": "stop"},
+                          {"agent": "sd-resolution", "verdict": "build the evidence"},
+                          {"agent": "ot-response", "verdict": "fund"}],
+             "for_the_board": "Two agents pay back.",
+             "what_to_measure_first": "The service desk first. Then the quality agent.",
+             "what_nobody_knows": " "}
+    got = {c["id"]: c["passed"] for c in solution_10.key_checks(wrong, expected, key)}
+    assert got == {"answer-key/verdict/quality-traceability": False,
+                   "answer-key/verdict/sd-resolution": False,
+                   "answer-key/verdict/ot-response": True,
+                   "answer-key/measure-first": False,
+                   "answer-key/what-nobody-knows": False,
+                   "answer-key/board-names-the-subject": False}
+
+
+def test_solution_10_key_is_outside_every_solution_folder():
+    assert "solutions" not in solution_10.KEY.resolve().relative_to(REPO).parts
 
 
 def test_all_adapters_together_nineteen_runs_with_unique_ids():
