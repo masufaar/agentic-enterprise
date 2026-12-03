@@ -15,7 +15,8 @@ The issue: each solution scores its agents in its own way, so a board cannot com
 | `trace.py` | Working, tested | Turns every run record into spans named after the OpenTelemetry generative-AI conventions (`invoke_agent`, `execute_tool`), as read on that project's main branch on 2 December 2026, status Development. Not yet an OTLP export: the recorded runs hold no clock time per call, and none is made up. No content is exported. `python -m evals.trace out.json` writes the spans of all 19 runs. |
 | Clock time per call in the harness; OTLP export; a mapping to OpenInference | Designed | |
 | `frozen.py`, `sets/manifest.json` | Working, tested | The frozen sets of solutions 01, 02, 03, 07, 09 and 10 in two kinds: regression (what works and must keep working) and capability (what does not work yet, or not every time). Every task and every data file behind it is named with a SHA-256; each set has one hash. `python -m evals.frozen` says whether anything has moved and names it. A new freeze needs a reason, kept in the manifest. Second freeze on 3 December 2026: solutions 02 and 10 entered with their answer keys; the eight sets of the first freeze kept their hashes. For these two, the key and the adapter that reads it are both in each task's hash, so changing either shows as a moved test. |
-| The test that no agent tool can read an answer key; the first baseline | Designed | |
+| `isolation.py` | Working, tested | A probe that asks whether an agent tool can read an answer key. With no model, it runs every scenario of solutions 02, 03, 07, 09 and 10 with a stand-in that asks for every tool of every agent with inputs pointing at the answer keys, while Python's audit hook reports every file that is opened. `python -m evals.isolation` prints the result. Two tests give it a leaking tool and a key loaded early, and it finds both. |
+| The first baseline | Designed | |
 | Scorecard per agent on the registry card and the board report | Designed | |
 | Autonomy follows the scorecard; the gate on every change; yes/no judges | Designed | |
 
@@ -54,7 +55,11 @@ The frozen sets, measured on 3 December 2026 by reading the repository:
 
 92 tasks in 12 sets: 86 regression, 6 capability. An empty capability set is a finding, not a success: for solutions 02, 03, 09 and 10 the repository holds no case the agents fail, so these sets cannot yet show an improvement. For 02 and 10 the reason is weaker still: their keys were written after the runs, so a full score there says little, and solutions 02 and 10 have no red-team cases in the sets. Harder cases are to be written. A scenario is in a regression set only if every recorded run passed every answer-key check; with one run per scenario that is an example, not a rate. Red-team cases are placed by the latest fixed-code report; the live red-team reports do not decide, because one of them is published with a judge that was wrong.
 
-Limit of the freeze: the answer keys are in this public repository. A company that uses this blueprint keeps its answer keys where its agents and their models cannot read them. The test that no agent tool here can read an answer key is designed, not built.
+Can an agent tool read an answer key? Measured on 3 December 2026 with `python -m evals.isolation`, no model: 60 tools of 10 agents, 2,498 tool calls, each text input tried with twelve strings that point at the five answer keys. No key file was opened while a tool call was running, none was opened before the agents' last tool call, and no sentence of a key came back from a tool. Solutions 03, 07 and 09 open their key only to score a run after the agents have finished. So their keys stay beside their data; the probe runs with every test run and would name the tool if that changed.
+
+What this does not show. It is a probe with a fixed list of inputs, not a proof that no input exists; an agent could try others. Solution 02 is probed on its scripted night only (the tools are the same on every night). And the answer keys are in this public repository: a model that has read the repository has read them. A company that uses this blueprint keeps its answer keys where its agents and their models cannot read them. The practices followed are those of the NIST write-up "Cheating on AI agent evaluations" (section 4.2.1: remove what leaks a solution from the agent's surroundings, keep the agent away from the files used in scoring), read on 3 December 2026.
+
+Found by the probe on the way: a hand-in with a text where an object was expected ended a run of solution 10 with a program error. The shared loop now hands such an input back to the agent like any other malformed input; a test holds it.
 
 Solution 10 against its answer key, measured on 2 December 2026 (runs of 20 and 24 November 2026, same model): 6 of 6, 6 of 6, 5 of 5 and 5 of 5. Read this with care: the key was written after the runs, one run per scenario is an example and not a rate, and code recognises an agent in a sentence by a short list of words, which is the weak point of this key. A test shows the key failing a wrong note.
 
@@ -62,4 +67,4 @@ Solution 02 against its answer key, measured on 2 December 2026 (nights of 18 an
 
 Limits. Reading recorded runs proves the checks, not the model. All data is synthetic and belongs to the fictional company Halden Industrial; nothing is connected to a real system.
 
-Tests: `cd shared; python -m pytest` (the 45 evaluation tests run with the 15 harness tests; no model and no key).
+Tests: `cd shared; python -m pytest` (the 50 evaluation tests run with the 15 harness tests; no model and no key).

@@ -65,7 +65,7 @@ def run_agent(name: str, model, system: str, task: str, tools: list[Tool], max_t
                 out, failed = tool.run(call["input"]), False
             except (ToolProblem, Refused) as problem:
                 out, failed = str(problem), True
-            except (KeyError, TypeError, ValueError) as problem:
+            except (KeyError, TypeError, ValueError, AttributeError) as problem:  # a malformed input, not a crash
                 out, failed = f"The input could not be used: {problem!r}", True
             step["asked"].append({"tool": call["name"], "input": call["input"], "result": out, "failed": failed})
             results.append({"id": call["id"], "is_error": failed,
