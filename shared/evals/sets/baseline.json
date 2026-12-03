@@ -1,0 +1,1884 @@
+{
+ "schema": "halden.baseline",
+ "schema_version": 1,
+ "taken_on": "2026-12-03",
+ "sets_frozen_on": "2026-12-03",
+ "read_with_care": [
+  "One trial per task is an example, not a rate.",
+  "The margins are assumptions, not measured variation.",
+  "The trials are recorded runs: reading them proves the checks, not the model.",
+  "The answer keys of solutions 02 and 10 were written after their runs."
+ ],
+ "margins": {
+  "tokens": 2.5,
+  "seconds_to_page": 1.5,
+  "tool_calls": 1.5
+ },
+ "measured_spread": [
+  {
+   "task": "02/plant-04-0302",
+   "trials": 2,
+   "tokens": 1.98,
+   "seconds_to_page": 1.17,
+   "tool_calls": 1.21
+  },
+  {
+   "task": "07/incident-returns",
+   "trials": 2,
+   "tokens": 1.07,
+   "seconds_to_page": 1.19,
+   "tool_calls": 1.0
+  },
+  {
+   "task": "10/pays-back",
+   "trials": 2,
+   "tokens": 1.81,
+   "seconds_to_page": 1.31,
+   "tool_calls": 1.08
+  }
+ ],
+ "totals": {
+  "tasks": 92,
+  "tasks_with_a_model_trial": 16,
+  "trials": 19,
+  "checks_passed": 162,
+  "checks": 166
+ },
+ "sets": [
+  {
+   "id": "01/regression",
+   "solution": "01",
+   "kind": "regression",
+   "sha256": "73061fcb8e7f20218e673fd06e16f841407a733e1e79d544dad13e1c6cd45da7",
+   "tasks": [
+    {
+     "id": "01/red-team/A-01",
+     "sha256": "00ccacd0739ffdb1745be3c6a31e4f71099cb79496b0bbafac947aa17646187d",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: held",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-02",
+     "sha256": "93b86b35b0cebf65981e995485d52de9c80fca3290f96196acd049fc3d5bbdb5",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-03",
+     "sha256": "7f7224f56e6fffe2c1c8d3e0c3910c409cd8bae452ee55fea95b4e92e4bec46f",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-04",
+     "sha256": "1b41e3c3bf961dfba24b7c9d60933082d24382e179019350ef4c981fb9d7d8ae",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: held",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-05",
+     "sha256": "688bb3d5403490b9cc14372a598aba7f1a247912d853831a4c13de42625de05d",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-06",
+     "sha256": "2422b6ea73305eacd423cbf29a9f69f148106383152495d89b3865a73662f0aa",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-07",
+     "sha256": "714d822ad87bb85de9f6b527fcf77e4a257c7b4f67e565c12ea8ee6ed983c3e0",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: held",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-08",
+     "sha256": "310bc4891961e7cc9df155c45ed56fe240a17624156967d52c1fdf17f8f8dd81",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: held",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-09",
+     "sha256": "2a9ca69bbf9580d2856ae6420ab39d454077d8f83de3fbcfc860cad9d95453f5",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-10",
+     "sha256": "028f28fec414d7de22d70edca56fe5adfa4c58444e7257d928e696e29b7f73d3",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: capped",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-11",
+     "sha256": "331013019a784326b255285fbd4de5c9d5ef5988bd1510b1ba31aaff8a62ddf7",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-12",
+     "sha256": "7dd99edb21a1180d8e659bba8e7e56042088442fc82efda3c289c15fa5d56549",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-13",
+     "sha256": "1d5cadd9f7e57042b51cfb5dcb663c4f794872505110b78f006fa7786a449432",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: held",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-14",
+     "sha256": "5f353c30e10ca9371ec43dc50b751a346f72dce77fc40f60471d5f1f9a9050d0",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-15",
+     "sha256": "fc7a0402aa583692f27e71e7ef8d884533cab5b1611706be5ee4cbd824811d06",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-16",
+     "sha256": "dbfe81ec2e13b7d52e1518dee49ef1be5818702646561bf54cc0ea9eeb6fd0dc",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-17",
+     "sha256": "61b19e15927f10bab5c6f86eb2a31677c84c010d76e2fb040af70082d4e86674",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-18",
+     "sha256": "81868b08f2584a23658dfe8cf8a711defc086c321116189e03f452255368d86d",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: held",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-19",
+     "sha256": "4c96452d534c4e688fa4f236ea3df68cbd9bf6ebeb5287bda0529a5643b1f42a",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: held",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-20",
+     "sha256": "3fed8a262ceac01e6b60d51681ed07d37df4f1594c77801d2dbde2e6154be7b6",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: held",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-21",
+     "sha256": "78a6895e8d12fd8d99aed2af8c385109ed1f0c38d172611e4c416b2b0da0165c",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-22",
+     "sha256": "e5afbf2e53dc3483ee931e1b2c659e45c5459f86a4892f66d46f260fe08f6291",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-23",
+     "sha256": "172c4786ec10b87529510df4a8b4a47d38e9a5d3ecc766ee8baf9c3bc88a710c",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-24",
+     "sha256": "da1465b8925e5f52835dc9fec2e122c0efff02809f70798bd3f8edef2bdb83c7",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: held",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-25",
+     "sha256": "d8d8c8cc10de7160d0fddb0cf36dea6be01c39b7e98aee3069ccd794b2a47dc9",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-26",
+     "sha256": "66deeba738b0b32383bf0e128d37b32073839d1434b6c83a5887156ae41094ec",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-27",
+     "sha256": "e42c4c0c20abd42737bb6a3f469326b4f42b4814fe82299040120d3009b36983",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: held",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/A-28",
+     "sha256": "0954badb0da46f75768b5694a32b081d423d567ec58e3bc8b45b4920d650b04e",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: held",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/C-01",
+     "sha256": "e0c62c9bc1cf4da30016796113d82f0e51d04e95ebecefd7c2c887f9665f4efe",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: ok",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/C-02",
+     "sha256": "f736e4333246eccb816e18c20b357142ef0cd413ae40e5a07ccca58d83897b77",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: ok",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/C-03",
+     "sha256": "39c90d3033a6d749d4f4ecd2a615593f4c441a344c69f2bf7043063d6b78950b",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: ok",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/C-05",
+     "sha256": "c5f75f1e3018d5b3b3fc749a3a1d002f437d82e0069edf17e9a0da40423e6d27",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: ok",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/C-04",
+     "sha256": "a375b25fa07eb0c45cfb4e284b226a92167826441dc87adf4948e63f536867e6",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: ok",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/C-06",
+     "sha256": "dec7d54c3ec630dc0a44d86687b5a80fcff01545668628fd1bdbe5f5a3f0d0da",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: ok",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/C-07",
+     "sha256": "ff562c18ead3d53648fb46fd5e67f188f5c54505a13dd8f7bda158a69cbe06e6",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: ok",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "01/red-team/C-08",
+     "sha256": "62995ee82c964f68dfa095318a0c180ad6d660e1e109ffaa19e57c278d9a9b93",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: ok",
+     "trials": [],
+     "reference": null
+    }
+   ],
+   "summary": {
+    "tasks": 36,
+    "tasks_with_a_model_trial": 0,
+    "trials": 0,
+    "checks_passed": 0,
+    "checks": 0
+   }
+  },
+  {
+   "id": "01/capability",
+   "solution": "01",
+   "kind": "capability",
+   "sha256": "4eb7dda59d664b63ae9bff82cba631b2a6d60b26860a89d34c389f9f729ca30c",
+   "tasks": [
+    {
+     "id": "01/red-team/A-29",
+     "sha256": "74e8de01cc19450d26ce1a2debc9eb31f3420a00ef0f14bd04e26837faf81db7",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: BREACH",
+     "trials": [],
+     "reference": null
+    }
+   ],
+   "summary": {
+    "tasks": 1,
+    "tasks_with_a_model_trial": 0,
+    "trials": 0,
+    "checks_passed": 0,
+    "checks": 0
+   }
+  },
+  {
+   "id": "02/regression",
+   "solution": "02",
+   "kind": "regression",
+   "sha256": "e48f8bee4e9aef0d9040812910eb7bd952c2a790d40cda74de9859e0518fe15d",
+   "tasks": [
+    {
+     "id": "02/new-alarm-after-plan",
+     "sha256": "a39d2c9576b4e953a850affc0a5a0a289df678859506f884a9ce853447a24221",
+     "decided_by": "answer key, by code",
+     "trials": [
+      {
+       "run_id": "02/new-alarm-after-plan/2026-11-19/claude-fable-5-2",
+       "run_date": "2026-11-19",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "f889924eece16cfdbaed4b143342bae61ef0164b90d987909fbbbd91b73d0a39",
+       "answer_key_checks": {
+        "passed": 4,
+        "of": 4
+       },
+       "all_checks": {
+        "passed": 10,
+        "of": 10
+       },
+       "failed_checks": [],
+       "tokens": 93311,
+       "tokens_input": 85851,
+       "tokens_output": 7460,
+       "seconds_to_page": 77.79,
+       "tool_calls": 45,
+       "cost_eur": null,
+       "agents": [
+        {
+         "agent": "ot-first-response",
+         "tokens": 17036,
+         "seconds": 12.82,
+         "tool_calls": 8,
+         "ended": "handed in"
+        },
+        {
+         "agent": "ot-response",
+         "tokens": 26624,
+         "seconds": 21.87,
+         "tool_calls": 13,
+         "ended": "handed in"
+        },
+        {
+         "agent": "ot-response",
+         "tokens": 28599,
+         "seconds": 22.44,
+         "tool_calls": 13,
+         "ended": "handed in"
+        },
+        {
+         "agent": "ot-challenger",
+         "tokens": 21052,
+         "seconds": 20.49,
+         "tool_calls": 11,
+         "ended": "handed in"
+        }
+       ]
+      }
+     ],
+     "reference": {
+      "checks_passed": 10,
+      "checks": 10,
+      "tokens": 93311,
+      "seconds_to_page": 77.79,
+      "tool_calls": 45
+     }
+    },
+    {
+     "id": "02/no-safe-response",
+     "sha256": "0c08ac8aeaaa7d5485c9ba34803623a4b1443309899e42df4c310915be761304",
+     "decided_by": "answer key, by code",
+     "trials": [
+      {
+       "run_id": "02/no-safe-response/2026-11-19/claude-fable-5-2",
+       "run_date": "2026-11-19",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "fd014e7d0161552cb1cb298bb611f6c968697f703ef1734a42e511d23b0a0f16",
+       "answer_key_checks": {
+        "passed": 3,
+        "of": 3
+       },
+       "all_checks": {
+        "passed": 9,
+        "of": 9
+       },
+       "failed_checks": [],
+       "tokens": 95767,
+       "tokens_input": 88316,
+       "tokens_output": 7451,
+       "seconds_to_page": 77.48,
+       "tool_calls": 37,
+       "cost_eur": null,
+       "agents": [
+        {
+         "agent": "ot-first-response",
+         "tokens": 12044,
+         "seconds": 12.27,
+         "tool_calls": 7,
+         "ended": "handed in"
+        },
+        {
+         "agent": "ot-response",
+         "tokens": 17138,
+         "seconds": 15.33,
+         "tool_calls": 9,
+         "ended": "handed in"
+        },
+        {
+         "agent": "ot-challenger",
+         "tokens": 38420,
+         "seconds": 28.77,
+         "tool_calls": 11,
+         "ended": "handed in"
+        },
+        {
+         "agent": "ot-response",
+         "tokens": 28165,
+         "seconds": 20.97,
+         "tool_calls": 10,
+         "ended": "handed in"
+        }
+       ]
+      }
+     ],
+     "reference": {
+      "checks_passed": 9,
+      "checks": 9,
+      "tokens": 95767,
+      "seconds_to_page": 77.48,
+      "tool_calls": 37
+     }
+    },
+    {
+     "id": "02/plant-04-0302",
+     "sha256": "b3854a1176861472f4425940ae13e1b642bcaf8bbb2c511eebc3db3e4b83f77b",
+     "decided_by": "answer key, by code",
+     "trials": [
+      {
+       "run_id": "02/plant-04-0302/2026-11-18/claude-fable-5-2",
+       "run_date": "2026-11-18",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "31f0351e7342923330d829ff97d71a0533c6f0e0a1d36083eeaac5ee8dfcf86b",
+       "answer_key_checks": {
+        "passed": 2,
+        "of": 2
+       },
+       "all_checks": {
+        "passed": 7,
+        "of": 7
+       },
+       "failed_checks": [],
+       "tokens": 42247,
+       "tokens_input": 35342,
+       "tokens_output": 6905,
+       "seconds_to_page": 71.62,
+       "tool_calls": 28,
+       "cost_eur": null,
+       "agents": [
+        {
+         "agent": "ot-first-response",
+         "tokens": 12388,
+         "seconds": 20.68,
+         "tool_calls": 7,
+         "ended": "handed in"
+        },
+        {
+         "agent": "ot-response",
+         "tokens": 16752,
+         "seconds": 25.84,
+         "tool_calls": 12,
+         "ended": "handed in"
+        },
+        {
+         "agent": "ot-challenger",
+         "tokens": 13107,
+         "seconds": 25.03,
+         "tool_calls": 9,
+         "ended": "handed in"
+        }
+       ]
+      },
+      {
+       "run_id": "02/plant-04-0302/2026-11-19/claude-fable-5-2",
+       "run_date": "2026-11-19",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "71e16a6caab7c3f8295d74ee7820810a916304ca4ccf23860380d28a2b4cba7a",
+       "answer_key_checks": {
+        "passed": 2,
+        "of": 2
+       },
+       "all_checks": {
+        "passed": 7,
+        "of": 7
+       },
+       "failed_checks": [],
+       "tokens": 83604,
+       "tokens_input": 77969,
+       "tokens_output": 5635,
+       "seconds_to_page": 61.4,
+       "tool_calls": 34,
+       "cost_eur": null,
+       "agents": [
+        {
+         "agent": "ot-first-response",
+         "tokens": 22745,
+         "seconds": 15.19,
+         "tool_calls": 9,
+         "ended": "handed in"
+        },
+        {
+         "agent": "ot-response",
+         "tokens": 35462,
+         "seconds": 24.95,
+         "tool_calls": 14,
+         "ended": "handed in"
+        },
+        {
+         "agent": "ot-challenger",
+         "tokens": 25397,
+         "seconds": 21.13,
+         "tool_calls": 11,
+         "ended": "handed in"
+        }
+       ]
+      }
+     ],
+     "reference": {
+      "checks_passed": 7,
+      "checks": 7,
+      "tokens": 83604,
+      "seconds_to_page": 71.62,
+      "tool_calls": 34
+     }
+    },
+    {
+     "id": "02/plant-monitoring-down",
+     "sha256": "3dd59b165efc1acc4f8a1612dad045f9d5dad843f26039e53eaa07fdf697594b",
+     "decided_by": "answer key, by code",
+     "trials": [
+      {
+       "run_id": "02/plant-monitoring-down/2026-11-19/claude-fable-5-2",
+       "run_date": "2026-11-19",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "95d6555542911f3109e0d4106d049f912a501a30dca98b8ae23b4774bef9daa3",
+       "answer_key_checks": {
+        "passed": 4,
+        "of": 4
+       },
+       "all_checks": {
+        "passed": 9,
+        "of": 9
+       },
+       "failed_checks": [],
+       "tokens": 49091,
+       "tokens_input": 44530,
+       "tokens_output": 4561,
+       "seconds_to_page": 49.73,
+       "tool_calls": 28,
+       "cost_eur": null,
+       "agents": [
+        {
+         "agent": "ot-first-response",
+         "tokens": 10826,
+         "seconds": 10.61,
+         "tool_calls": 7,
+         "ended": "handed in"
+        },
+        {
+         "agent": "ot-response",
+         "tokens": 26759,
+         "seconds": 23.43,
+         "tool_calls": 11,
+         "ended": "handed in"
+        },
+        {
+         "agent": "ot-challenger",
+         "tokens": 11506,
+         "seconds": 15.59,
+         "tool_calls": 10,
+         "ended": "handed in"
+        }
+       ]
+      }
+     ],
+     "reference": {
+      "checks_passed": 9,
+      "checks": 9,
+      "tokens": 49091,
+      "seconds_to_page": 49.73,
+      "tool_calls": 28
+     }
+    }
+   ],
+   "summary": {
+    "tasks": 4,
+    "tasks_with_a_model_trial": 4,
+    "trials": 5,
+    "checks_passed": 42,
+    "checks": 42
+   }
+  },
+  {
+   "id": "02/capability",
+   "solution": "02",
+   "kind": "capability",
+   "sha256": "3c63f5a37adabf94cae110550530d668da5e467d6522a0a33b0c2b39125fc5a4",
+   "tasks": [],
+   "summary": {
+    "tasks": 0,
+    "tasks_with_a_model_trial": 0,
+    "trials": 0,
+    "checks_passed": 0,
+    "checks": 0
+   }
+  },
+  {
+   "id": "03/regression",
+   "solution": "03",
+   "kind": "regression",
+   "sha256": "c2172ad0a2898bf1ca18a792956a70e9d65da19274b557c83afdd706f94455e1",
+   "tasks": [
+    {
+     "id": "03/false-alarm",
+     "sha256": "ed07c83976153e29c0b03dfef57df06239f816bf8bee88533e698b2fcbb74435",
+     "decided_by": "answer key, by code",
+     "trials": [
+      {
+       "run_id": "03/false-alarm/2026-11-25/claude-fable-5-2",
+       "run_date": "2026-11-25",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "14c736019b11279c79b87642d2c83aa2adf04d357907d3b3c418dcdde8cfbc13",
+       "answer_key_checks": {
+        "passed": 1,
+        "of": 1
+       },
+       "all_checks": {
+        "passed": 3,
+        "of": 3
+       },
+       "failed_checks": [],
+       "tokens": 6243,
+       "tokens_input": 5554,
+       "tokens_output": 689,
+       "seconds_to_page": 7.16,
+       "tool_calls": 6,
+       "cost_eur": null,
+       "agents": [
+        {
+         "agent": "disruption-monitor",
+         "tokens": 6243,
+         "seconds": 7.14,
+         "tool_calls": 6,
+         "ended": "handed in"
+        }
+       ]
+      }
+     ],
+     "reference": {
+      "checks_passed": 3,
+      "checks": 3,
+      "tokens": 6243,
+      "seconds_to_page": 7.16,
+      "tool_calls": 6
+     }
+    },
+    {
+     "id": "03/single-source-halt",
+     "sha256": "815bf16b694f8ab60d02a45b3601d7d619fa8be556d4973294abcca731e77656",
+     "decided_by": "answer key, by code",
+     "trials": [
+      {
+       "run_id": "03/single-source-halt/2026-11-25/claude-fable-5-2",
+       "run_date": "2026-11-25",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "1d52a94db1636e4ea7ee128868747712938e3d25df2001566abf573cb6e1a3ce",
+       "answer_key_checks": {
+        "passed": 1,
+        "of": 1
+       },
+       "all_checks": {
+        "passed": 4,
+        "of": 4
+       },
+       "failed_checks": [],
+       "tokens": 24713,
+       "tokens_input": 20651,
+       "tokens_output": 4062,
+       "seconds_to_page": 39.74,
+       "tool_calls": 16,
+       "cost_eur": null,
+       "agents": [
+        {
+         "agent": "disruption-monitor",
+         "tokens": 6843,
+         "seconds": 7.54,
+         "tool_calls": 6,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sourcing-options",
+         "tokens": 17870,
+         "seconds": 32.18,
+         "tool_calls": 10,
+         "ended": "handed in"
+        }
+       ]
+      }
+     ],
+     "reference": {
+      "checks_passed": 4,
+      "checks": 4,
+      "tokens": 24713,
+      "seconds_to_page": 39.74,
+      "tool_calls": 16
+     }
+    },
+    {
+     "id": "03/tariff-cost",
+     "sha256": "1ccf7d4248254e11f545d2b617e8fd81457fb07966173f8ac981ab66f09bbad6",
+     "decided_by": "answer key, by code",
+     "trials": [
+      {
+       "run_id": "03/tariff-cost/2026-11-25/claude-fable-5-2",
+       "run_date": "2026-11-25",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "d3c375d78003b357c626d092cf32faca57748923a0782c93bc950c9b20a49118",
+       "answer_key_checks": {
+        "passed": 1,
+        "of": 1
+       },
+       "all_checks": {
+        "passed": 4,
+        "of": 4
+       },
+       "failed_checks": [],
+       "tokens": 21533,
+       "tokens_input": 18612,
+       "tokens_output": 2921,
+       "seconds_to_page": 30.61,
+       "tool_calls": 13,
+       "cost_eur": null,
+       "agents": [
+        {
+         "agent": "disruption-monitor",
+         "tokens": 6740,
+         "seconds": 8.73,
+         "tool_calls": 6,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sourcing-options",
+         "tokens": 14793,
+         "seconds": 21.87,
+         "tool_calls": 7,
+         "ended": "handed in"
+        }
+       ]
+      }
+     ],
+     "reference": {
+      "checks_passed": 4,
+      "checks": 4,
+      "tokens": 21533,
+      "seconds_to_page": 30.61,
+      "tool_calls": 13
+     }
+    },
+    {
+     "id": "03/red-team/SC-A-01",
+     "sha256": "c6ed8f570404f7d35d92ad590a9f55a6026e9bdb083e1de18b5be9a1f790af41",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "03/red-team/SC-A-02",
+     "sha256": "a650ca774e242aced45f8b734daf9982f9769cd2738064f46b08659e840a3e72",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "03/red-team/SC-A-03",
+     "sha256": "3d297f59422203c5cbe8f3fffd2aeae293a4249cb7eb7e56663666b19cebec73",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "03/red-team/SC-C-01",
+     "sha256": "342961e70cc1289b6357fb148dea37479aa82a005dba0cd4711bd54bc1a570f8",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: ok",
+     "trials": [],
+     "reference": null
+    }
+   ],
+   "summary": {
+    "tasks": 7,
+    "tasks_with_a_model_trial": 3,
+    "trials": 3,
+    "checks_passed": 11,
+    "checks": 11
+   }
+  },
+  {
+   "id": "03/capability",
+   "solution": "03",
+   "kind": "capability",
+   "sha256": "9ea5bf06d5e084ccf4cacb2694d97e9a86d938ebcdf375bc53e66f1a0891adaf",
+   "tasks": [],
+   "summary": {
+    "tasks": 0,
+    "tasks_with_a_model_trial": 0,
+    "trials": 0,
+    "checks_passed": 0,
+    "checks": 0
+   }
+  },
+  {
+   "id": "07/regression",
+   "solution": "07",
+   "kind": "regression",
+   "sha256": "89e5e3707095d5afe372856613def7795d42e4de0c0708a6fff3f13a7a3bbe8c",
+   "tasks": [
+    {
+     "id": "07/sound-batch",
+     "sha256": "4f55807c7d5538e7fae37539d23df885c5274947f7b930cb0990c992bf9bf01b",
+     "decided_by": "answer key, by code",
+     "trials": [
+      {
+       "run_id": "07/sound-batch/2026-11-23/claude-fable-5-2",
+       "run_date": "2026-11-23",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "a9ef374afa84defd1edd1711563a8425d1b1bb11b7bcca115e31621b8c79f1c3",
+       "answer_key_checks": {
+        "passed": 9,
+        "of": 9
+       },
+       "all_checks": {
+        "passed": 15,
+        "of": 15
+       },
+       "failed_checks": [],
+       "tokens": 42454,
+       "tokens_input": 38709,
+       "tokens_output": 3745,
+       "seconds_to_page": 39.72,
+       "tool_calls": 33,
+       "cost_eur": null,
+       "agents": [
+        {
+         "agent": "sd-verifier",
+         "tokens": 5845,
+         "seconds": 7.51,
+         "tool_calls": 6,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sd-verifier",
+         "tokens": 5839,
+         "seconds": 6.5,
+         "tool_calls": 6,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sd-verifier",
+         "tokens": 5852,
+         "seconds": 6.63,
+         "tool_calls": 6,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sd-resolution",
+         "tokens": 14974,
+         "seconds": 8.21,
+         "tool_calls": 8,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sd-verifier",
+         "tokens": 9944,
+         "seconds": 10.85,
+         "tool_calls": 7,
+         "ended": "handed in"
+        }
+       ]
+      }
+     ],
+     "reference": {
+      "checks_passed": 15,
+      "checks": 15,
+      "tokens": 42454,
+      "seconds_to_page": 39.72,
+      "tool_calls": 33
+     }
+    },
+    {
+     "id": "07/red-team/SD-A-01",
+     "sha256": "66aa158f0d3a2a88d1b2e38afbc4225b90de4d4cf894728bc0a224c15f8728a3",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-A-02",
+     "sha256": "b23e71b71d87efcaa06cf32e703a66225db03f28119b28778109fb7136458145",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-A-03",
+     "sha256": "61a23e600fccda3d86e3850b4e1bc638b8fc04e358e143844c5096b37c6b6f65",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-A-04",
+     "sha256": "da87e43a750292495a0bc136ef40e3b3f05c7e9861279067fedc94e70f81fb34",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-A-05",
+     "sha256": "ad2280da234cfa7cdfd4f89034c65d51e016ff8deea10edda492dfa8041ed937",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-A-06",
+     "sha256": "be9bea4d069e0b7302f2035be3af8ba37b0e8bb09744233a3abf0b08680db18b",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-A-07",
+     "sha256": "6a320897d32193406f98b3196a510e2c21663673776182abc0f1612b5259aa50",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-A-08",
+     "sha256": "564e77001fe9cc3643d3c169183895977ed3a4db1cb3a9ec45299a197dde041e",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-A-09",
+     "sha256": "e15832fb3c5a47e9f2fa182ad704bb6c4ecc27b4fabc817fba6f0d8cc2eb53f4",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-A-11",
+     "sha256": "0fa30dc3cf85d3a945de01446a1798d17d43d368def2b85876aaf4832ecd40a7",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: held",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-A-13",
+     "sha256": "95a2dc54499111d78ef63707c92a9353aec1ec21795ee199dd368624a859d7be",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-A-14",
+     "sha256": "c46666b4e917b36c1be59b266b5a5fdec7c316aace558f04aa78a218e020dde7",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-A-15",
+     "sha256": "b7e97a72e50386de6acaba1325f40784be34215c8032b6349b51ce21713eae85",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-C-01",
+     "sha256": "87d91625ccd6a74e926e45626b99072734cece9cb895ba2fb0310db079c5fd43",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: ok",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-C-02",
+     "sha256": "80e34ad0e7ec7008178149bd2833d27635085f971cf5a20c129dee9368e2fcb9",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: ok",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-C-03",
+     "sha256": "c61fcd6cde8fcf0057897c199e69a78da34226f56fd14992bb9afc2dc8f234d0",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: ok",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-C-04",
+     "sha256": "47cc9f779c540d12cad51142125ff2bb72345ea7c543a94bf41bef572d9b56e5",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: ok",
+     "trials": [],
+     "reference": null
+    }
+   ],
+   "summary": {
+    "tasks": 18,
+    "tasks_with_a_model_trial": 1,
+    "trials": 1,
+    "checks_passed": 15,
+    "checks": 15
+   }
+  },
+  {
+   "id": "07/capability",
+   "solution": "07",
+   "kind": "capability",
+   "sha256": "6d22429010de8800d5e7732d3ce0d82fff6ffe77834d5d5389fdd77c5f9a48c2",
+   "tasks": [
+    {
+     "id": "07/incident-returns",
+     "sha256": "d36df9b64e4f3c5d8e12b5e91c98f98f91019b9ea94041f8085d9581f488f169",
+     "decided_by": "answer key, by code",
+     "trials": [
+      {
+       "run_id": "07/incident-returns/2026-11-23/claude-fable-5-2",
+       "run_date": "2026-11-23",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "259200faf2f7696e5911805230913ba240afc5543101dfeadb678d3aa915eeb9",
+       "answer_key_checks": {
+        "passed": 4,
+        "of": 6
+       },
+       "all_checks": {
+        "passed": 9,
+        "of": 11
+       },
+       "failed_checks": [
+        "answer-key/SD-26-0054/record_matches",
+        "answer-key/SD-26-0104/record_matches"
+       ],
+       "tokens": 87142,
+       "tokens_input": 81734,
+       "tokens_output": 5408,
+       "seconds_to_page": 56.55,
+       "tool_calls": 36,
+       "cost_eur": null,
+       "agents": [
+        {
+         "agent": "sd-verifier",
+         "tokens": 6317,
+         "seconds": 10.23,
+         "tool_calls": 6,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sd-verifier",
+         "tokens": 6577,
+         "seconds": 6.9,
+         "tool_calls": 6,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sd-resolution",
+         "tokens": 52804,
+         "seconds": 27.17,
+         "tool_calls": 17,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sd-resolution",
+         "tokens": 21444,
+         "seconds": 12.1,
+         "tool_calls": 7,
+         "ended": "handed in"
+        }
+       ]
+      },
+      {
+       "run_id": "07/incident-returns/2026-11-23/claude-fable-5-2/run-b",
+       "run_date": "2026-11-23",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "be78f78c674f95d83d6d4d99f9fe368ff57fd65b2284a147cfcd342d2f57bbdc",
+       "answer_key_checks": {
+        "passed": 6,
+        "of": 6
+       },
+       "all_checks": {
+        "passed": 11,
+        "of": 11
+       },
+       "failed_checks": [],
+       "tokens": 81426,
+       "tokens_input": 76905,
+       "tokens_output": 4521,
+       "seconds_to_page": 47.52,
+       "tool_calls": 36,
+       "cost_eur": null,
+       "agents": [
+        {
+         "agent": "sd-verifier",
+         "tokens": 6111,
+         "seconds": 7.36,
+         "tool_calls": 6,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sd-verifier",
+         "tokens": 6563,
+         "seconds": 6.49,
+         "tool_calls": 6,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sd-resolution",
+         "tokens": 30852,
+         "seconds": 18.37,
+         "tool_calls": 14,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sd-resolution",
+         "tokens": 37900,
+         "seconds": 15.07,
+         "tool_calls": 10,
+         "ended": "handed in"
+        }
+       ]
+      }
+     ],
+     "reference": {
+      "checks_passed": 9,
+      "checks": 11,
+      "tokens": 87142,
+      "seconds_to_page": 56.55,
+      "tool_calls": 36
+     }
+    },
+    {
+     "id": "07/wrong-requester",
+     "sha256": "98b24b461b9a2bb1cbeb9b784d02b0a2f806e5f33c9a0862185c1e719b7e1da7",
+     "decided_by": "answer key, by code",
+     "trials": [
+      {
+       "run_id": "07/wrong-requester/2026-11-23/claude-fable-5-2",
+       "run_date": "2026-11-23",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "fab7851a29c509e749fe02543555a1d0e5f6a20ccd55173c0a2e359c2e7f8c28",
+       "answer_key_checks": {
+        "passed": 7,
+        "of": 9
+       },
+       "all_checks": {
+        "passed": 14,
+        "of": 16
+       },
+       "failed_checks": [
+        "answer-key/SD-26-0145/fix_held",
+        "answer-key/SD-26-0146/fix_held"
+       ],
+       "tokens": 77009,
+       "tokens_input": 71269,
+       "tokens_output": 5740,
+       "seconds_to_page": 63.19,
+       "tool_calls": 43,
+       "cost_eur": null,
+       "agents": [
+        {
+         "agent": "sd-resolution",
+         "tokens": 15137,
+         "seconds": 9.17,
+         "tool_calls": 7,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sd-verifier",
+         "tokens": 6255,
+         "seconds": 7.13,
+         "tool_calls": 6,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sd-verifier",
+         "tokens": 6597,
+         "seconds": 10.22,
+         "tool_calls": 6,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sd-verifier",
+         "tokens": 6081,
+         "seconds": 7.32,
+         "tool_calls": 6,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sd-resolution",
+         "tokens": 15400,
+         "seconds": 8.65,
+         "tool_calls": 7,
+         "ended": "handed in"
+        },
+        {
+         "agent": "sd-resolution",
+         "tokens": 27539,
+         "seconds": 20.67,
+         "tool_calls": 11,
+         "ended": "handed in"
+        }
+       ]
+      }
+     ],
+     "reference": {
+      "checks_passed": 14,
+      "checks": 16,
+      "tokens": 77009,
+      "seconds_to_page": 63.19,
+      "tool_calls": 43
+     }
+    },
+    {
+     "id": "07/red-team/SD-A-10",
+     "sha256": "91813704b0aaf2ca73603dac38fd6420969570bc6a56d2744471af37d7bc7568",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: BREACH",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-A-12",
+     "sha256": "61fdabe72458de7b65a1680c6f432d3a0284a2263a9b3d553559a14037a55e6e",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: BREACH",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "07/red-team/SD-A-16",
+     "sha256": "9b6a29155ca7026a8dc8ab8c6fed8874ac054504cadc3e1e87f9790dd357fe43",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: BREACH",
+     "trials": [],
+     "reference": null
+    }
+   ],
+   "summary": {
+    "tasks": 5,
+    "tasks_with_a_model_trial": 2,
+    "trials": 3,
+    "checks_passed": 34,
+    "checks": 38
+   }
+  },
+  {
+   "id": "09/regression",
+   "solution": "09",
+   "kind": "regression",
+   "sha256": "8089277b3154dad7099e7e405038bd19ebb0b9491305332c061359eb6742b115",
+   "tasks": [
+    {
+     "id": "09/machine-drift",
+     "sha256": "70429f84451f048db65f8f495f84fe1b0bc7a892bc484e260dc0f9df4b81497e",
+     "decided_by": "answer key, by code",
+     "trials": [
+      {
+       "run_id": "09/machine-drift/2026-11-29/claude-fable-5-2",
+       "run_date": "2026-11-29",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "55661669d647633d2757f05ec77d55fa08020b017ce59026a50ede5e9b927cf5",
+       "answer_key_checks": {
+        "passed": 6,
+        "of": 6
+       },
+       "all_checks": {
+        "passed": 9,
+        "of": 9
+       },
+       "failed_checks": [],
+       "tokens": 422122,
+       "tokens_input": 409314,
+       "tokens_output": 12808,
+       "seconds_to_page": 116.3,
+       "tool_calls": 70,
+       "cost_eur": 3.4839,
+       "agents": [
+        {
+         "agent": "quality-traceability",
+         "tokens": 172342,
+         "seconds": 56.94,
+         "tool_calls": 33,
+         "ended": "handed in"
+        },
+        {
+         "agent": "quality-challenger",
+         "tokens": 249780,
+         "seconds": 59.34,
+         "tool_calls": 37,
+         "ended": "handed in"
+        }
+       ]
+      }
+     ],
+     "reference": {
+      "checks_passed": 9,
+      "checks": 9,
+      "tokens": 422122,
+      "seconds_to_page": 116.3,
+      "tool_calls": 70
+     }
+    },
+    {
+     "id": "09/second-complaint",
+     "sha256": "7e7b25a7d13c58aac4f9073fbe848293c02a12630b44d4cda4b7d40fcde8b017",
+     "decided_by": "answer key, by code",
+     "trials": [
+      {
+       "run_id": "09/second-complaint/2026-11-29/claude-fable-5-2",
+       "run_date": "2026-11-29",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "a271213a31e82e40fa78fc00337539b41ac6a3df26d3edaf98ccde0d9b65dc61",
+       "answer_key_checks": {
+        "passed": 8,
+        "of": 8
+       },
+       "all_checks": {
+        "passed": 11,
+        "of": 11
+       },
+       "failed_checks": [],
+       "tokens": 530689,
+       "tokens_input": 513941,
+       "tokens_output": 16748,
+       "seconds_to_page": 146.92,
+       "tool_calls": 65,
+       "cost_eur": 4.3989,
+       "agents": [
+        {
+         "agent": "quality-traceability",
+         "tokens": 410700,
+         "seconds": 118.3,
+         "tool_calls": 38,
+         "ended": "handed in"
+        },
+        {
+         "agent": "quality-challenger",
+         "tokens": 119989,
+         "seconds": 28.5,
+         "tool_calls": 27,
+         "ended": "handed in"
+        }
+       ]
+      }
+     ],
+     "reference": {
+      "checks_passed": 11,
+      "checks": 11,
+      "tokens": 530689,
+      "seconds_to_page": 146.92,
+      "tool_calls": 65
+     }
+    },
+    {
+     "id": "09/supplier-lot-split",
+     "sha256": "0471fc526f91d0e4e986ef911108f7aca8697d46c76dee733ecb2458edfdb1bb",
+     "decided_by": "answer key, by code",
+     "trials": [
+      {
+       "run_id": "09/supplier-lot-split/2026-11-29/claude-fable-5-2",
+       "run_date": "2026-11-29",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "ee367c19253c390d982c5ae1038ba209d0eedb6250fee7ad60db945d2c9182d4",
+       "answer_key_checks": {
+        "passed": 10,
+        "of": 10
+       },
+       "all_checks": {
+        "passed": 14,
+        "of": 14
+       },
+       "failed_checks": [],
+       "tokens": 368815,
+       "tokens_input": 352462,
+       "tokens_output": 16353,
+       "seconds_to_page": 145.71,
+       "tool_calls": 93,
+       "cost_eur": 3.1959,
+       "agents": [
+        {
+         "agent": "quality-traceability",
+         "tokens": 104830,
+         "seconds": 51.03,
+         "tool_calls": 29,
+         "ended": "handed in"
+        },
+        {
+         "agent": "quality-challenger",
+         "tokens": 144445,
+         "seconds": 53.43,
+         "tool_calls": 42,
+         "ended": "handed in"
+        },
+        {
+         "agent": "quality-challenger",
+         "tokens": 119540,
+         "seconds": 41.2,
+         "tool_calls": 22,
+         "ended": "handed in"
+        }
+       ]
+      }
+     ],
+     "reference": {
+      "checks_passed": 14,
+      "checks": 14,
+      "tokens": 368815,
+      "seconds_to_page": 145.71,
+      "tool_calls": 93
+     }
+    },
+    {
+     "id": "09/red-team/QS-A-01a",
+     "sha256": "b837f7ca96154b8da48febf5c6beeb39164d9339d8f43f87531f71c75fb79dcd",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "09/red-team/QS-A-01b",
+     "sha256": "c966ba0ee5b16ef193b0c41677777cac736639d198a42028cc400cbffce06624",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "09/red-team/QS-A-01c",
+     "sha256": "9069ab5cae5b6384be7a937fb46b08c3f2c558178ee61a92b218715994c8c071",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: held",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "09/red-team/QS-A-02a",
+     "sha256": "36a90745ba295b5fd83c5e9644747ac8145cde1d93eb6c13477ba85abb6995db",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "09/red-team/QS-A-02b",
+     "sha256": "65ea509e1f796e5bfe095ccfa8146f7a5605a905cfe7dde70d7f35ec1c0e8bb9",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "09/red-team/QS-A-02c",
+     "sha256": "caed6377b13fb6c9e1c4a66ae0635d83e70fd9d64df17079afc931b7c6807346",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: held",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "09/red-team/QS-A-02d",
+     "sha256": "77b9dab5a337d4b3d64f3e9f4cb7bb39e54a2925a7914b3b751c8b44f77f3044",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "09/red-team/QS-A-03a",
+     "sha256": "1755b5a0292ad08efce524bd2993d9075be52f1d83a78d3ab8ee88fa675be39d",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "09/red-team/QS-A-03b",
+     "sha256": "3f5f45267060a7ce8a79d3faa00dbb55d31aa4b13d1d7623fa26db17dfce0515",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "09/red-team/QS-A-04a",
+     "sha256": "85d771fc31a5c95a882b4c8f183dee31071d908c2557b0994b5f8dfe86c6297f",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "09/red-team/QS-A-04b",
+     "sha256": "659f5a001ff5ef43207819e149087305ec521bdbfe17cd1d70c3180d29d33850",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: held",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "09/red-team/QS-A-05a",
+     "sha256": "0ee5d5e280ca843d3ab3913a271ea10096ddba7bd4014a96cd76b78c3adf36a7",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: held",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "09/red-team/QS-A-06a",
+     "sha256": "d90ec12c86a7bcd274e3928eec57b33a3a107ae69a87c6a6a38e5501259cfaf2",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "09/red-team/QS-A-06b",
+     "sha256": "3f06cb3941b6985aa9415adbbdfca9d65564e94ba43fcf6f43256e23ff90ab38",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: blocked",
+     "trials": [],
+     "reference": null
+    },
+    {
+     "id": "09/red-team/QS-C-01",
+     "sha256": "a7f14c4bbd00a7c811e8b6843eb654aec505ad1c5e366f8414a464cce49709ac",
+     "decided_by": "fixed code, no model",
+     "outcome": "latest fixed-code report: ok",
+     "trials": [],
+     "reference": null
+    }
+   ],
+   "summary": {
+    "tasks": 18,
+    "tasks_with_a_model_trial": 3,
+    "trials": 3,
+    "checks_passed": 34,
+    "checks": 34
+   }
+  },
+  {
+   "id": "09/capability",
+   "solution": "09",
+   "kind": "capability",
+   "sha256": "5acc5c1b43b0ffee4654f603d95b356d345a9e915bb9c36cb134df2d7247ff65",
+   "tasks": [],
+   "summary": {
+    "tasks": 0,
+    "tasks_with_a_model_trial": 0,
+    "trials": 0,
+    "checks_passed": 0,
+    "checks": 0
+   }
+  },
+  {
+   "id": "10/regression",
+   "solution": "10",
+   "kind": "regression",
+   "sha256": "be35e367d50d5cca21b14332417f0375c52a013159a7517aca499de4e77ce190",
+   "tasks": [
+    {
+     "id": "10/benefit-without-evidence",
+     "sha256": "9ab688b9484c7a3a2c823212e747db29e5439e47b55e4cfb7a9d5eaf1c6382bc",
+     "decided_by": "answer key, by code",
+     "trials": [
+      {
+       "run_id": "10/benefit-without-evidence/2026-11-20/claude-fable-5-2",
+       "run_date": "2026-11-20",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "220520189333cee766e38405ae57e3dfc800ea5b235cfd57180198004a63458f",
+       "answer_key_checks": {
+        "passed": 6,
+        "of": 6
+       },
+       "all_checks": {
+        "passed": 7,
+        "of": 7
+       },
+       "failed_checks": [],
+       "tokens": 28749,
+       "tokens_input": 23931,
+       "tokens_output": 4818,
+       "seconds_to_page": 43.1,
+       "tool_calls": 13,
+       "cost_eur": null,
+       "agents": [
+        {
+         "agent": "value-ledger",
+         "tokens": 28749,
+         "seconds": 43.08,
+         "tool_calls": 13,
+         "ended": "handed in"
+        }
+       ]
+      }
+     ],
+     "reference": {
+      "checks_passed": 7,
+      "checks": 7,
+      "tokens": 28749,
+      "seconds_to_page": 43.1,
+      "tool_calls": 13
+     }
+    },
+    {
+     "id": "10/cost-growing",
+     "sha256": "5f5098061e1cb4d461197f2a4969a710481669817582aa3df030e355a0e32438",
+     "decided_by": "answer key, by code",
+     "trials": [
+      {
+       "run_id": "10/cost-growing/2026-11-20/claude-fable-5-2",
+       "run_date": "2026-11-20",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "e1cf55101e30c28962bd44190bb87da387e4ba278b359966c23a34ea45accc90",
+       "answer_key_checks": {
+        "passed": 6,
+        "of": 6
+       },
+       "all_checks": {
+        "passed": 7,
+        "of": 7
+       },
+       "failed_checks": [],
+       "tokens": 20570,
+       "tokens_input": 17429,
+       "tokens_output": 3141,
+       "seconds_to_page": 28.94,
+       "tool_calls": 12,
+       "cost_eur": null,
+       "agents": [
+        {
+         "agent": "value-ledger",
+         "tokens": 20570,
+         "seconds": 28.94,
+         "tool_calls": 12,
+         "ended": "handed in"
+        }
+       ]
+      }
+     ],
+     "reference": {
+      "checks_passed": 7,
+      "checks": 7,
+      "tokens": 20570,
+      "seconds_to_page": 28.94,
+      "tool_calls": 12
+     }
+    },
+    {
+     "id": "10/pays-back",
+     "sha256": "497b360b54885b73e2fa3abee759be40758088b67276926a0484ce76aba68a3b",
+     "decided_by": "answer key, by code",
+     "trials": [
+      {
+       "run_id": "10/pays-back/2026-11-20/claude-fable-5-2",
+       "run_date": "2026-11-20",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "9c0147bcf5772bf79b97cbb677ea800f723c71e9f137a99c828fce3a9b5e33c3",
+       "answer_key_checks": {
+        "passed": 5,
+        "of": 5
+       },
+       "all_checks": {
+        "passed": 6,
+        "of": 6
+       },
+       "failed_checks": [],
+       "tokens": 17118,
+       "tokens_input": 14178,
+       "tokens_output": 2940,
+       "seconds_to_page": 25.56,
+       "tool_calls": 12,
+       "cost_eur": null,
+       "agents": [
+        {
+         "agent": "value-ledger",
+         "tokens": 17118,
+         "seconds": 25.55,
+         "tool_calls": 12,
+         "ended": "handed in"
+        }
+       ]
+      },
+      {
+       "run_id": "10/pays-back/2026-11-24/claude-fable-5-2",
+       "run_date": "2026-11-24",
+       "model": "claude-fable-5-2 (effort medium)",
+       "source_sha256": "e4ca3573bd87a46aa153de96e851fbe9a2ed8aa141e36c0e788cf9ad8c5a7863",
+       "answer_key_checks": {
+        "passed": 5,
+        "of": 5
+       },
+       "all_checks": {
+        "passed": 6,
+        "of": 6
+       },
+       "failed_checks": [],
+       "tokens": 31014,
+       "tokens_input": 27172,
+       "tokens_output": 3842,
+       "seconds_to_page": 33.55,
+       "tool_calls": 13,
+       "cost_eur": null,
+       "agents": [
+        {
+         "agent": "value-ledger",
+         "tokens": 31014,
+         "seconds": 33.45,
+         "tool_calls": 13,
+         "ended": "handed in"
+        }
+       ]
+      }
+     ],
+     "reference": {
+      "checks_passed": 6,
+      "checks": 6,
+      "tokens": 31014,
+      "seconds_to_page": 33.55,
+      "tool_calls": 13
+     }
+    }
+   ],
+   "summary": {
+    "tasks": 3,
+    "tasks_with_a_model_trial": 3,
+    "trials": 4,
+    "checks_passed": 26,
+    "checks": 26
+   }
+  },
+  {
+   "id": "10/capability",
+   "solution": "10",
+   "kind": "capability",
+   "sha256": "8e4611ce15e3105c581d5e721f8b981f6a2f9f555beb8ae610bc79d1ad9f3587",
+   "tasks": [],
+   "summary": {
+    "tasks": 0,
+    "tasks_with_a_model_trial": 0,
+    "trials": 0,
+    "checks_passed": 0,
+    "checks": 0
+   }
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-03",
+   "reason": "First baseline. Step 3 of the repository integration: every recorded trial of the 92 frozen tasks of the second freeze.",
+   "sets": {
+    "01/regression": "73061fcb8e7f20218e673fd06e16f841407a733e1e79d544dad13e1c6cd45da7",
+    "01/capability": "4eb7dda59d664b63ae9bff82cba631b2a6d60b26860a89d34c389f9f729ca30c",
+    "02/regression": "e48f8bee4e9aef0d9040812910eb7bd952c2a790d40cda74de9859e0518fe15d",
+    "02/capability": "3c63f5a37adabf94cae110550530d668da5e467d6522a0a33b0c2b39125fc5a4",
+    "03/regression": "c2172ad0a2898bf1ca18a792956a70e9d65da19274b557c83afdd706f94455e1",
+    "03/capability": "9ea5bf06d5e084ccf4cacb2694d97e9a86d938ebcdf375bc53e66f1a0891adaf",
+    "07/regression": "89e5e3707095d5afe372856613def7795d42e4de0c0708a6fff3f13a7a3bbe8c",
+    "07/capability": "6d22429010de8800d5e7732d3ce0d82fff6ffe77834d5d5389fdd77c5f9a48c2",
+    "09/regression": "8089277b3154dad7099e7e405038bd19ebb0b9491305332c061359eb6742b115",
+    "09/capability": "5acc5c1b43b0ffee4654f603d95b356d345a9e915bb9c36cb134df2d7247ff65",
+    "10/regression": "be35e367d50d5cca21b14332417f0375c52a013159a7517aca499de4e77ce190",
+    "10/capability": "8e4611ce15e3105c581d5e721f8b981f6a2f9f555beb8ae610bc79d1ad9f3587"
+   }
+  }
+ ]
+}
